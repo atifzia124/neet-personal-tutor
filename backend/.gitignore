@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Local SQLite dev databases (created by run_dev.sh / seed)
+*.db
+
+# Eval run reports (keep the harness + datasets, not the outputs)
+eval/reports/
+
+# Environment
+.env
+.env*

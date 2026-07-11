@@ -1,0 +1,121 @@
+[project]
+name = "aarambh-backend"
+version = "0.1.0"
+description = "AI-powered NEET preparation platform — modular monolith backend"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.111",
+    "uvicorn[standard]>=0.30",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "sqlalchemy[asyncio]>=2.0",
+    "asyncpg>=0.29",
+    "aiosqlite>=0.20",
+    "alembic>=1.13",
+    "argon2-cffi>=23.1",
+    "pyjwt>=2.8",
+    "structlog>=24.1",
+    "redis>=5.0",
+    "httpx>=0.27",
+    "email-validator>=2.1",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "pytest-asyncio>=0.23",
+    "pytest-cov>=5.0",
+    "import-linter>=2.0",
+    "ruff>=0.4",
+    "mypy>=1.10",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "ASYNC"]
+
+[tool.ruff.lint.per-file-ignores]
+# FastAPI's `Depends()` / `Query()` in argument defaults is the framework's
+# intended pattern; B008 (function-call-in-default) is a known false positive here.
+"**/interface/router.py" = ["B008"]
+"**/interface/dependencies.py" = ["B008"]
+"**/modules/*/router.py" = ["B008"]
+"**/modules/*/ops.py" = ["B008"]
+"**/modules/assessment/notebook.py" = ["B008"]
+"app/shared/deps.py" = ["B008"]
+# Seed content and ORM column definitions carry intentionally long data lines.
+"app/db/seed_data.py" = ["E501"]
+"app/db/models/*.py" = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+plugins = ["pydantic.mypy"]
+
+# Enforces Clean Architecture boundaries in CI (Phase 2 ADR-2).
+[tool.importlinter]
+root_package = "app"
+include_external_packages = true
+
+[[tool.importlinter.contracts]]
+name = "Domain layer must not import frameworks or infrastructure"
+type = "forbidden"
+source_modules = ["app.modules.*.domain"]
+forbidden_modules = ["fastapi", "sqlalchemy", "redis", "app.core.database"]
+
+[[tool.importlinter.contracts]]
+# The AI layer is the one sanctioned shared module dependency: every learning
+# surface calls it (Phase 2 §2 — LRN/ASMT/ADMIN → AI). It is excluded from the
+# independence set and instead constrained to be a leaf (contract below).
+name = "Modules must not import each other's internals"
+type = "independence"
+modules = [
+    "app.modules.auth",
+    "app.modules.student",
+    "app.modules.content",
+    "app.modules.assessment",
+    "app.modules.learning",
+    "app.modules.progress",
+    "app.modules.analytics",
+    "app.modules.revision",
+    "app.modules.planner",
+    "app.modules.notification",
+    "app.modules.feedback",
+    "app.modules.parent",
+    "app.modules.admin",
+]
+
+[[tool.importlinter.contracts]]
+name = "AI layer is a leaf: it may not import other modules"
+type = "forbidden"
+source_modules = ["app.modules.ai"]
+forbidden_modules = [
+    "app.modules.auth",
+    "app.modules.student",
+    "app.modules.content",
+    "app.modules.assessment",
+    "app.modules.learning",
+    "app.modules.progress",
+    "app.modules.analytics",
+    "app.modules.revision",
+    "app.modules.planner",
+    "app.modules.notification",
+    "app.modules.feedback",
+    "app.modules.parent",
+    "app.modules.admin",
+]
