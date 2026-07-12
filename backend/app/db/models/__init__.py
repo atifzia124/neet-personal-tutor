@@ -76,8 +76,16 @@ from app.db.models.learning import (
     TutorConversation,
     TutorMessage,
 )
+from app.db.models.reading import (
+    Annotation,
+    ReadingBlock,
+    ReadingProgress,
+)
 
 __all__ = [
+    "Annotation",
+    "ReadingBlock",
+    "ReadingProgress",
     "AccountStatus",
     "AnalyticsSnapshot",
     "AppUser",

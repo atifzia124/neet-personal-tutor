@@ -120,6 +120,7 @@ def _register_routers(app: FastAPI, settings: Settings) -> None:
     from app.modules.parent.router import router as parent_router
     from app.modules.planner.router import router as planner_router
     from app.modules.progress.router import router as progress_router
+    from app.modules.reader.router import router as reader_router
     from app.modules.revision.router import router as revision_router
     from app.modules.student.router import router as student_router
 
@@ -132,6 +133,7 @@ def _register_routers(app: FastAPI, settings: Settings) -> None:
         notebook_router,
         revision_router,
         planner_router,
+        reader_router,
         progress_router,
         analytics_router,
         notification_router,

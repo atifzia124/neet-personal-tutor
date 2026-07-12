@@ -316,6 +316,50 @@ async def seed() -> None:
                     )
                 )
 
+        # ---- Reader (Books): full-text reading blocks ----
+        import json as _json
+        from pathlib import Path as _Path
+
+        from app.db.models import ReadingBlock
+
+        reading_dir = _Path(__file__).parent / "reading_data"
+        reading_manifest = [
+            ("biotechnology-principles-and-processes", "ch09_blocks.json"),
+            ("biotechnology-and-its-applications", "ch10_blocks.json"),
+        ]
+        for chap_slug, fname in reading_manifest:
+            chapter = (
+                await session.execute(select(Chapter).where(Chapter.slug == chap_slug))
+            ).scalar_one_or_none()
+            if chapter is None or not (reading_dir / fname).exists():
+                continue
+            already = (
+                await session.execute(
+                    select(ReadingBlock.id).where(ReadingBlock.chapter_id == chapter.id).limit(1)
+                )
+            ).scalar_one_or_none()
+            if already is not None:
+                continue
+            concepts_map = {
+                c.slug: c.id
+                for c in (
+                    await session.execute(select(Concept).where(Concept.chapter_id == chapter.id))
+                ).scalars().all()
+            }
+            for blk in _json.loads((reading_dir / fname).read_text(encoding="utf-8")):
+                session.add(
+                    ReadingBlock(
+                        chapter_id=chapter.id,
+                        order_index=blk["order_index"],
+                        block_type=blk["type"],
+                        level=blk.get("level"),
+                        text=blk["text"],
+                        page=blk.get("page"),
+                        section_ref=blk.get("section_ref"),
+                        concept_id=concepts_map.get(blk.get("concept_slug")),
+                    )
+                )
+
         await session.flush()
 
     await db.dispose()

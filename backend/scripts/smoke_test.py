@@ -168,6 +168,32 @@ async def main() -> None:
         print(f"✓ weekly report: {wk['totals']['questions']} Qs this week, "
               f"goal {wk['daily_goal']['done_today']}/{wk['daily_goal']['target_questions']} today")
 
+        # Reader (Books): library → full-text content → highlight/note → progress → search
+        books = (await c.get(f"{P}/books", headers=h)).json()
+        assert books and books[0]["chapters"], "no readable books"
+        bch = books[0]["chapters"][0]["id"]
+        rc = (await c.get(f"{P}/books/chapters/{bch}/content", headers=h)).json()
+        assert len(rc["blocks"]) > 30 and any(b["type"] == "heading" for b in rc["blocks"]), rc
+        print(f"✓ reader: '{rc['chapter']['title']}' — {len(rc['blocks'])} blocks (full chapter)")
+        para = next(b for b in rc["blocks"] if b["type"] == "paragraph")
+        hl = await c.post(f"{P}/books/chapters/{bch}/annotations", headers=h, json={
+            "kind": "highlight", "color": "yellow", "start_block_id": para["id"],
+            "start_offset": 0, "end_block_id": para["id"], "end_offset": 18, "quote": para["text"][:18]})
+        note = (await c.post(f"{P}/books/chapters/{bch}/annotations", headers=h, json={
+            "kind": "note", "start_block_id": para["id"], "note_text": "revise", "quote": para["text"][:15]})).json()
+        assert hl.status_code == 201
+        anns = (await c.get(f"{P}/books/chapters/{bch}/annotations", headers=h)).json()
+        assert {a["kind"] for a in anns} == {"highlight", "note"}
+        await c.put(f"{P}/books/chapters/{bch}/progress", headers=h, json={"block_index": 8, "percent": 20.0})
+        again = (await c.get(f"{P}/books/chapters/{bch}/content", headers=h)).json()
+        assert again["progress"]["percent"] == 20.0
+        hits = (await c.get(f"{P}/books/chapters/{bch}/search", headers=h, params={"q": "DNA"})).json()
+        assert len(hits) > 0
+        await c.delete(f"{P}/books/annotations/{note['id']}", headers=h)
+        after = (await c.get(f"{P}/books/chapters/{bch}/annotations", headers=h)).json()
+        assert len(after) == 1
+        print(f"✓ reader annotations + progress + search ({len(hits)} hits); note delete works")
+
         # analytics dashboard + prediction
         dash = (await c.get(f"{P}/analytics/dashboard", headers=h)).json()
         pred = dash["prediction"]

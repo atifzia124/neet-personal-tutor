@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { apiGet, apiPost, api, ApiError } from "@/lib/api";
@@ -43,14 +43,20 @@ function Practice() {
   const bookmarks = useQuery({ queryKey: ["bookmarks"], queryFn: () => apiGet("/bookmarks") });
   const bookmarkedIds = new Set((bookmarks.data ?? []).map((b: any) => b.question_id));
 
-  async function start(mode: string, subjectId?: string) {
+  // Deep-link from Books/reader: /practice?concept=<id> auto-starts that concept.
+  useEffect(() => {
+    const cid = new URLSearchParams(window.location.search).get("concept");
+    if (cid) start("concept", undefined, cid);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  async function start(mode: string, subjectId?: string, conceptId?: string) {
     setError("");
     setBusy(true);
     try {
-      const s = await apiPost("/practice/sessions", {
-        mode: subjectId ? "custom" : mode,
-        subject_id: subjectId ?? null,
-      });
+      const s = await apiPost("/practice/sessions", conceptId
+        ? { mode: "concept", concept_id: conceptId }
+        : { mode: subjectId ? "custom" : mode, subject_id: subjectId ?? null });
       setSession(s);
       setQ(s.question);
       setSelected(null);

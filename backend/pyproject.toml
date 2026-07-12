@@ -57,6 +57,7 @@ select = ["E", "F", "I", "N", "UP", "B", "ASYNC"]
 "**/modules/*/router.py" = ["B008"]
 "**/modules/*/ops.py" = ["B008"]
 "**/modules/assessment/notebook.py" = ["B008"]
+"**/modules/reader/router.py" = ["B008"]
 "app/shared/deps.py" = ["B008"]
 # Seed content and ORM column definitions carry intentionally long data lines.
 "app/db/seed_data.py" = ["E501"]

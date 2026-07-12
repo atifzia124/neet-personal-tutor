@@ -10,6 +10,7 @@ type NavItem = [href: string, label: string, icon: keyof typeof ICONS];
 
 const STUDENT_NAV: NavItem[] = [
   ["/dashboard", "Dashboard", "home"],
+  ["/books", "Books", "read"],
   ["/tutor", "AI Tutor", "chat"],
   ["/practice", "Practice", "target"],
   ["/mocks", "Mock Tests", "clock"],
@@ -40,6 +41,13 @@ const ICONS = {
     </>
   ),
   book: <path d="M4 4h7a3 3 0 013 3v13a2 2 0 00-2-2H4V4zm16 0h-6a3 3 0 00-3 3v13a2 2 0 012-2h7V4z" />,
+  read: (
+    <>
+      <path d="M12 7v14" />
+      <path d="M3 5.5A2.5 2.5 0 015.5 3H10a2 2 0 012 2v14a2 2 0 00-2-1.5H5.5A2.5 2.5 0 013 15V5.5z" />
+      <path d="M21 5.5A2.5 2.5 0 0018.5 3H14a2 2 0 00-2 2v14a2 2 0 012-1.5h4.5A2.5 2.5 0 0021 15V5.5z" />
+    </>
+  ),
   refresh: <path d="M20 11a8 8 0 10-2.34 5.66M20 5v6h-6" />,
   calendar: (
     <>
