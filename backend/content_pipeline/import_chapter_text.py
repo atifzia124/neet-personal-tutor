@@ -29,6 +29,13 @@ SPECIAL_HEADINGS = {"SUMMARY", "EXERCISES", "EXERCISE"}
 CHAPTER_HEADER = {
     9: "BIOTECHNOLOGY : PRINCIPLES AND PROCESSES",
     10: "BIOTECHNOLOGY AND ITS APPLICATIONS",
+    # Human Physiology unit (Class 11)
+    14: "BREATHING AND EXCHANGE OF GASES",
+    15: "BODY FLUIDS AND CIRCULATION",
+    16: "EXCRETORY PRODUCTS AND THEIR ELIMINATION",
+    17: "LOCOMOTION AND MOVEMENT",
+    18: "NEURAL CONTROL AND COORDINATION",
+    19: "CHEMICAL COORDINATION AND INTEGRATION",
 }
 # precise section -> concept slug map (best quality for the launch unit)
 SECTION_CONCEPT = {
@@ -44,6 +51,44 @@ SECTION_CONCEPT = {
         "10.1": "bt-agriculture", "10.2": "bt-medicine",
         "10.2.1": "bt-medicine", "10.2.2": "bt-medicine", "10.2.3": "bt-medicine",
         "10.3": "bt-transgenic-animals", "10.4": "bt-ethics-biosafety",
+    },
+    # Human Physiology unit (Class 11) — mirrors build_dataset_hp.SECTION_CONCEPT
+    14: {
+        "14.1": "resp-organs", "14.1.1": "resp-organs", "14.2": "resp-breathing",
+        "14.3": "resp-gas-exchange", "14.4": "resp-gas-transport",
+        "14.4.1": "resp-gas-transport", "14.4.2": "resp-gas-transport",
+        "14.5": "resp-regulation", "14.6": "resp-disorders",
+    },
+    15: {
+        "15.1": "circ-blood", "15.1.1": "circ-blood", "15.1.2": "circ-blood",
+        "15.1.3": "circ-blood-groups", "15.1.4": "circ-coagulation", "15.2": "circ-lymph",
+        "15.3": "circ-heart", "15.3.1": "circ-heart", "15.3.2": "circ-cardiac-cycle",
+        "15.3.3": "circ-cardiac-cycle", "15.4": "circ-double", "15.5": "circ-regulation",
+        "15.6": "circ-disorders",
+    },
+    16: {
+        "16.1": "exc-system", "16.2": "exc-urine-formation", "16.3": "exc-tubule",
+        "16.4": "exc-concentration", "16.5": "exc-regulation", "16.6": "exc-micturition",
+        "16.7": "exc-other-organs", "16.8": "exc-disorders",
+    },
+    17: {
+        "17.1": "loco-movement-types", "17.2": "loco-muscle", "17.2.1": "loco-muscle",
+        "17.2.2": "loco-contraction", "17.3": "loco-skeleton", "17.4": "loco-joints",
+        "17.5": "loco-disorders",
+    },
+    18: {
+        "18.1": "neuro-system", "18.2": "neuro-system", "18.3": "neuro-neuron",
+        "18.3.1": "neuro-impulse", "18.3.2": "neuro-synapse", "18.4": "neuro-brain",
+        "18.4.1": "neuro-brain", "18.4.2": "neuro-brain", "18.4.3": "neuro-brain",
+    },
+    19: {
+        "19.1": "endo-intro", "19.2": "endo-intro",
+        "19.2.1": "endo-hypothalamus-pituitary", "19.2.2": "endo-hypothalamus-pituitary",
+        "19.2.3": "endo-pineal-thymus", "19.2.6": "endo-pineal-thymus",
+        "19.2.4": "endo-thyroid-parathyroid", "19.2.5": "endo-thyroid-parathyroid",
+        "19.2.7": "endo-adrenal", "19.2.8": "endo-pancreas",
+        "19.2.9": "endo-gonads", "19.2.10": "endo-gonads",
+        "19.3": "endo-other", "19.4": "endo-hormone-action",
     },
 }
 
@@ -123,6 +168,9 @@ def build(path: str, chapter: int) -> tuple[list[dict], dict]:
     doc = fitz.open(path)
     raw_words = 0
     for p in doc:
+        # exclude unit-opener front-matter pages from the coverage denominator
+        if re.search(r"(?m)^\s*UNIT\s+\d+\s*$", p.get_text("text")):
+            continue
         raw_words += len(_norm(p.get_text("text")).split())
 
     blocks: list[dict] = []
@@ -132,6 +180,10 @@ def build(path: str, chapter: int) -> tuple[list[dict], dict]:
     concept_map = SECTION_CONCEPT.get(chapter, {})
 
     for pi, page in enumerate(doc):
+        # Skip a unit-opener page (front matter only: "UNIT 5 / HUMAN PHYSIOLOGY"
+        # banner + the unit's chapter list). Regular chapter pages never match.
+        if re.search(r"(?m)^\s*UNIT\s+\d+\s*$", page.get_text("text")):
+            continue
         raw_blocks = page.get_text("blocks")  # (x0,y0,x1,y1,text,no,type)
         raw_blocks.sort(key=lambda b: (round(b[1]), round(b[0])))  # reading order
         for b in raw_blocks:
@@ -145,6 +197,17 @@ def build(path: str, chapter: int) -> tuple[list[dict], dict]:
                 continue
             # unit-opener navigation ("Chapter 9 …") and standalone "CHAPTER 9"
             if re.match(r"^Chapter\s+\d+\b", text) or re.fullmatch(r"CHAPTER\s+\d+", text, re.I):
+                continue
+            # concatenated chapter title banner, e.g.
+            # "BREATHING AND EXCHANGE OF GASES CHAPTER 14" (not chapter body).
+            residual = re.sub(r"(?i)\bchapter\s+\d+\b", "", text).strip()
+            if re.search(r"\bCHAPTER\s+\d+\b", text, re.I) and residual and _is_allcaps(residual):
+                continue
+            # scientist bio box: prose line ("NAME, … was born in …") + life dates.
+            if re.match(r"^[A-Z][A-Z.'\- ]{4,},.*\bborn\b", text) or re.fullmatch(r"\(\d{4}\s*[–\-]\s*\d{4}\)", text):
+                continue
+            # leftover ALL-CAPS fragment of the chapter title (split across blocks)
+            if _is_allcaps(text) and text.upper() in CHAPTER_HEADER.get(chapter, "").upper():
                 continue
 
             fig = FIGURE_RE.match(text)

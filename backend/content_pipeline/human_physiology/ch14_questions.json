@@ -1,0 +1,3618 @@
+[
+  {
+    "number": 1,
+    "stem": "Each haemoglobin molecule can carry maximum of",
+    "options": {
+      "a": "Two molecules of O2",
+      "b": "Three molecules of O2",
+      "c": "Four molecules of O2",
+      "d": "One molecules of O2"
+    },
+    "answer_letter": "c",
+    "answer_text": "Four molecules of O2",
+    "explanation": "Four molecules of O2 Each haemoglobin molecule can carry a maximum of four molecules of O2 Hb4 + 4O2 → Hb4O8 Binding of oxygen with haemoglobin is primarily related to the partial pressure of O2, partial pressure of CO2, hydrogen ion concentration and temperature",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 2,
+    "stem": "Hypoxia is caused due to",
+    "options": {
+      "a": "Lesser O2 in atmosphere",
+      "b": "Lesser RBC in blood",
+      "c": "Lesser CO2 in atmosphere",
+      "d": "Both (a) and (b)"
+    },
+    "answer_letter": "d",
+    "answer_text": "Both (a) and (b)",
+    "explanation": "Hypoxia is the shortage of oxygen supply to the body due to (i) less air at mountains (ii) anaemia (iii) cyanide poisoning which inactivates the enzymes of the cells involved in cellular respiration",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 3,
+    "stem": "During oxygen transport, the oxyhaemoglobin at the tissue level liberates oxygen to the cells because",
+    "options": {
+      "a": "O2 concentration is high and CO2 is low",
+      "b": "O2 concentration is low and CO2 is high",
+      "c": "O2 tension is low and CO2 tension is high",
+      "d": "O2 tension is high and CO2 tension is low"
+    },
+    "answer_letter": "c",
+    "answer_text": "O2 tension is low and CO2 tension is high",
+    "explanation": "Due to low oxygen tension and high carbon dioxide tension, oxyhaemoglobin at the tissue level liberates the oxygen to the cells. This oxyhaemoglobin after reaching tissue dissociates into oxygen and haemoglobin because the amount of oxygen in tissue is low. Oxygen dissociates from the haemoglobin and diffuses into the tissue.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 4,
+    "stem": "O2 exchange with CO2 by simple diffusion over the entire body surface takes place in I. sponges II. Coelenterates III. Flatworms Select the correct option to complete the given statement",
+    "options": {
+      "a": "I and II",
+      "b": "II and III",
+      "c": "I and III",
+      "d": "All of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of the above",
+    "explanation": "Mechanism of breathing varies among the different groups of animals depending mainly on their habitats and level of organization. Lower invertebrates like sponges, coelenterates, flatworms, etc., exchange of O2 with CO2 by simple diffusion over their entire body surface",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 5,
+    "stem": "Breathing involves ...A... during which atmospheric air is drawn in and ...B... by which the alveolar air is released out. Choose the correct option for A and B to complete the given NCERT statement",
+    "options": {
+      "a": "A-expiration; B-osmosis",
+      "b": "A-expiration; B-inspiration",
+      "c": "A-inspiration; B-expiration",
+      "d": "A-inspiration; B-diffusion"
+    },
+    "answer_letter": "c",
+    "answer_text": "A-inspiration; B-expiration",
+    "explanation": "A-inspiration; B-expiration",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 6,
+    "stem": "If a large number of people are enclosed in a room, then",
+    "options": {
+      "a": "Oxygen decreases and carbon dioxide increases",
+      "b": "Oxygen increases and carbon dioxide decreases",
+      "c": "Both oxygen and carbon dioxide decreases",
+      "d": "Both oxygen and carbon dioxide increases"
+    },
+    "answer_letter": "a",
+    "answer_text": "Oxygen decreases and carbon dioxide increases",
+    "explanation": "Respiration is an intracellular catabolic process of oxidation reduction, in which the complex organic food materials are broken down to form CO2, H2O and energy. If a large number of people are enclosed in a room the O2 of room is utilized in respiration and CO2 released.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 7,
+    "stem": "The total number of lobes and alveoli present in both the lungs of man are",
+    "options": {
+      "a": "17 and 30 million, respectively",
+      "b": "5 and 300 million, respectively",
+      "c": "19 and 300 million, respectively",
+      "d": "18 and 300 lakh, respectively"
+    },
+    "answer_letter": "b",
+    "answer_text": "5 and 300 million, respectively",
+    "explanation": "In man, the total number of lobe present in both the lungs is 5 of which three lobes, i. e., anterior, posterior, and azygous are present in right lung and two lobes called left anterior and left posterior in the left lung. The basic functional units of lungs are alveoli. The number of alveoli in human beings is 300 million.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 8,
+    "stem": "Which of the following combines irreversibly with blood haemoglobin?",
+    "options": {
+      "a": "SO2",
+      "b": "O2",
+      "c": "CO",
+      "d": "CO2"
+    },
+    "answer_letter": "c",
+    "answer_text": "CO",
+    "explanation": "Haemoglobin has 250 times more affinity for carbon monoxide than oxygen.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 9,
+    "stem": "Identify the correct group of statements I. Oxygen is carried by haemoglobin II. Oxygen is carried by carbonic anhydrase III. CO2 is carried by haemoglobin IV. SO2 is carried by haemoglobin V. Only oxygen is transported by the blood VI. Only CO2 is transported by the blood Choose the correct option",
+    "options": {
+      "a": "I and VI",
+      "b": "II and III",
+      "c": "IV and V",
+      "d": "I and III"
+    },
+    "answer_letter": "d",
+    "answer_text": "I and III",
+    "explanation": "CO2 and O2 both are carried by haemoglobin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 10,
+    "stem": "What is true about RBCs in humans?",
+    "options": {
+      "a": "They carry about 20-25 per cent of carbon dioxide",
+      "b": "They transport 99.5 per cent of oxygen",
+      "c": "They transport about 80 per cent oxygen only and the rest 20 per cent of it is transported in dissolved state in blood plasma",
+      "d": "They do not carry carbon dioxide at all"
+    },
+    "answer_letter": "a",
+    "answer_text": "They carry about 20-25 per cent of carbon dioxide",
+    "explanation": "Nearly 20-25% of carbon dioxide is transported by RBCs. It is carried by haemoglobin as carbamino haemoglobin. 70% of carbon dioxide is carried as bicarbonates. About 97% of oxygen is transported by RBCs in the blood. The remaining 3% of oxygen is carried in dissolved state through the plasma.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 11,
+    "stem": "Respiratory centre of the brain is stimulated by",
+    "options": {
+      "a": "CO2 content in venous the blood",
+      "b": "CO2 content in arterial the blood",
+      "c": "O2 content in arterial the blood",
+      "d": "O2 content in venous the blood"
+    },
+    "answer_letter": "b",
+    "answer_text": "CO2 content in arterial the blood",
+    "explanation": "Respiratory centre is stimulated when there is more CO2 in the arterial blood. In normal conditions, there is less amount of CO2 in the arterial blood",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 12,
+    "stem": "Identify A, B and C in the given diagram and choose the correct option accordingly",
+    "options": {
+      "a": "A-Alveolar cavity, B-WBC, C-Capillary wall",
+      "b": "A-Alveolar cavity, B-RBC, C-Systemic wall",
+      "c": "A-Alveolar cavity, B-RBC, C-Capillary wall",
+      "d": "A-Alveolar cavity, B-WBC, C-Systemic wall"
+    },
+    "answer_letter": "c",
+    "answer_text": "A-Alveolar cavity, B-RBC, C-Capillary wall",
+    "explanation": null,
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 13,
+    "stem": "Why breathing is accelerated when the person opens his nose after holding the breathe by closing his nose?",
+    "options": {
+      "a": "CO2 build up in the body",
+      "b": "CO build up in the body",
+      "c": "H+ decreases in the body",
+      "d": "CO2 decrease in body"
+    },
+    "answer_letter": "a",
+    "answer_text": "CO2 build up in the body",
+    "explanation": "Breathing gets accelerated when the person opens his nose after holding the breath by closing his nose due to increase CO2 in arterial blood",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 14,
+    "stem": null,
+    "options": null,
+    "answer_letter": "c",
+    "answer_text": null,
+    "explanation": "Respiratory Capacity Respiratory Volume Residual volume 1200mL Vital capacity 4600mL Inspiratory reserve volume 3000 mL Inspiratory capacity 3500 mL",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": false,
+    "usable": false
+  },
+  {
+    "number": 15,
+    "stem": "Exchange of gases in lungs occurs through",
+    "options": {
+      "a": "Simple diffusion",
+      "b": "Active transport",
+      "c": "Osmosis",
+      "d": "Plasmolysis"
+    },
+    "answer_letter": "a",
+    "answer_text": "Simple diffusion",
+    "explanation": "Exchange of gases in lungs is called external respiration. In this gaseous exchange, oxygen passes from alveoli to pulmonary capillary blood and carbon dioxide, come to alveoli from pulmonary capillary. Exchange of gases through alveocapillary membrane is a purely physical diffusion phenomenon. No chemical reaction is involved.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 16,
+    "stem": "Partial Blood Blood Tissues pressure (De oxy (Oxyge Of Gases genated) nated) O2 40 B 40 CO2 A 40 C Choose the correct option for A, B and C to complete the given data",
+    "options": {
+      "a": "A-40, B-95, C-40",
+      "b": "A-45, B-95, C-45",
+      "c": "A-35, B-95, C-45",
+      "d": "A-35, B-95, C-95"
+    },
+    "answer_letter": "b",
+    "answer_text": "A-45, B-95, C-45",
+    "explanation": "A-45, B-95, C-45. Partial pressure of respiratory gases in-mm Hg Respir atory gases Inspired air on atmos pheric air Alveolar air Deoxy genated blood Oxyge nated blood Expired air Tissue cells ρO2 ρCO2 158 0.3 100 40 40 45 95 40 116 32 40 45",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 17,
+    "stem": "Floating ribs of thoracic cage are",
+    "options": {
+      "a": "1st to 7th pair",
+      "b": "8th to 9th pair",
+      "c": "8th to 10th pair",
+      "d": "11th to 12th pair"
+    },
+    "answer_letter": "d",
+    "answer_text": "11th to 12th pair",
+    "explanation": "Usually, there are 12 pairs of ribs in humans. The first seven pairs of ribs are known as true ribs, 8th, 9th and 10th pairs are called false ribs and last two pairs (i. e., 11th and 12th pairs) are known as floating ribs.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 18,
+    "stem": "At which thoracic vertebra does trachea divide into right and left primary bronchi?",
+    "options": {
+      "a": "5",
+      "b": "6",
+      "c": "9",
+      "d": "4"
+    },
+    "answer_letter": "a",
+    "answer_text": "5",
+    "explanation": "Trachea is a straight tube extending upto the mid thoracic cavity, which divides at the level of 5th thoracic vertebra into the right and left bronchi. Each bronchi undergoes repeated division to form secondary and tertiary bronchi ending up to very thin terminal bronchioles",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 19,
+    "stem": "The partial pressure of oxygen in the alveolar air is",
+    "options": {
+      "a": "45 mm Hg",
+      "b": "95 mm Hg",
+      "c": "104 mm Hg",
+      "d": "110 mm Hg"
+    },
+    "answer_letter": "c",
+    "answer_text": "104 mm Hg",
+    "explanation": "The partial pressure of oxygen in the alveolar air is 100-105 mm Hg.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 20,
+    "stem": "Inspiration is initiated by",
+    "options": {
+      "a": "Extension of the diaphragm",
+      "b": "Contraction of the diaphragm",
+      "c": "Extension of the lungs",
+      "d": "Contraction of the lungs"
+    },
+    "answer_letter": "b",
+    "answer_text": "Contraction of the diaphragm",
+    "explanation": "Inspiration is initiated by the contraction of diaphragm, which increases the volume of thoracic chamber in the antero-posterior axis. The contraction of the external inter-costal muscles lifts up the ribs and the sternum causing an increase in the volume of thoracic chamber in the dorso-ventral axis. The overall increase in the thoracic volume causes a similar increase in the pulmonary volume",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 21,
+    "stem": "Why do human beings face difficulty to breath in high elevations?",
+    "options": {
+      "a": "Lower % of O2",
+      "b": "Temperature lower",
+      "c": "High pressure",
+      "d": "Low ρO2"
+    },
+    "answer_letter": "d",
+    "answer_text": "Low ρO2",
+    "explanation": "Inspiration takes place when those is negative pressure of O2 inside the body than outside. In the mountains, there is less pressure of O2 (negative) than inside, that's why, breathing is difficult in mountain regions",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 22,
+    "stem": "During normal respiration without any effort the volume of air inspired or expired is called",
+    "options": {
+      "a": "Tidal volume",
+      "b": "Reserve volume",
+      "c": "Residual volume",
+      "d": "None of these"
+    },
+    "answer_letter": "a",
+    "answer_text": "Tidal volume",
+    "explanation": "Tidal Volume (TV) is volume of air inspired or expired in relaxed position (500 mL). It consists of 150 mL of dead space volume and 350 mL of alveolar volume.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 23,
+    "stem": "Identify the different parts of the respiratory system in accordance to their location given below I. Posterior part of the pharynx II. Present at the glottis III. In front of oesophagus Choose the correct option accordingly",
+    "options": {
+      "a": "I-Nasal cavity, II-Larynx, III-Bronchi",
+      "b": "I-Nasopharynx, II-Epiglottis, III-Wind pipe",
+      "c": "I-Glottis, II-Larynx, III-Trachea",
+      "d": "I-Larynx, II-Epiglottis, III-Trachea"
+    },
+    "answer_letter": "b",
+    "answer_text": "I-Nasopharynx, II-Epiglottis, III-Wind pipe",
+    "explanation": "1. Posterior part of the pharynx-Nasopharynx 2. Present at the glottis-Epiglottis 3. The front of oesphagus- Trachea",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 24,
+    "stem": "The respiratory membranes facilitates the exchange of respiratory gases through diffusion. Oxygen enters the deoxygenated blood through diffusion because",
+    "options": {
+      "a": "Partial pressure of oxygen in alveolar air and capillaries is 40 mm Hg and 100 mm Hg respectively",
+      "b": "Partial pressure of oxygen in alveolar air and capillaries is 100 mm Hg and 40 mm Hg respectively",
+      "c": "Partial pressure of oxygen in alveolar air and capillaries is 46 mm Hg and 40 mm Hg respectively",
+      "d": "Partial pressure of oxygen in alveolar air and capillaries is 40 mm Hg and 46 mm Hg respectively"
+    },
+    "answer_letter": "b",
+    "answer_text": "Partial pressure of oxygen in alveolar air and capillaries is 100 mm Hg and 40 mm Hg respectively",
+    "explanation": "Partial pressure of oxygen in alveolar air and capillaries is 100 mm Hg and 40 mm Hg, respectively. Partial pressure of respiratory gases in-mm Hg Respir atory gases Inspired air on atmos pheric air Alveolar air Deoxy genated blood Oxyge nated blood Expired air Tissue cells ρO2 ρCO2 158 0.3 100 40 40 45 95 40 116 32 40 45",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 25,
+    "stem": "Which of the following gas is quite insignificant for the regulation of respiration rhythm?",
+    "options": {
+      "a": "SO2",
+      "b": "N2",
+      "c": "CO",
+      "d": "O2"
+    },
+    "answer_letter": "d",
+    "answer_text": "O2",
+    "explanation": "CO2, H+, plays a very significant role in the respiration rhythms. The role of oxygen in the regulation of respiratory rhythm is quite in significant",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 26,
+    "stem": "What is vital capacity of our lungs?",
+    "options": {
+      "a": "Inspiratory reserve volume plus tidal volume",
+      "b": "Total lung capacity minus expiratory reserve volume",
+      "c": "Inspiratory reserve volume plus expiratory reserve volume",
+      "d": "Total lung capacity minus residual volume"
+    },
+    "answer_letter": "d",
+    "answer_text": "Total lung capacity minus residual volume",
+    "explanation": "Total lung capacity is the sum of vital capacity and residual volume. Vital capacity of our lungs is total lung capacity minus residual volume.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 27,
+    "stem": "Which of the following statements is not true?",
+    "options": {
+      "a": "The partial pressure of oxygen in deoxygenated blood is 40 mm Hg",
+      "b": "The partial pressure of oxygen in oxygenated blood is 95 mm Hg",
+      "c": "The partial pressure of oxygen in the alveolar air is 104 mm Hg",
+      "d": "The partial pressure of carbon dioxide in deoxygenated blood is 95 mm Hg"
+    },
+    "answer_letter": "d",
+    "answer_text": "The partial pressure of carbon dioxide in deoxygenated blood is 95 mm Hg",
+    "explanation": "Each gas in the mixture exerts a part of the total pressure proportional to its concentration, ie, the partial pressure. This is denoted as p, e. g. , pO2, pCO2. Partial pressure (mm Hg) of respiratory gases Gas Inspi -red Air Alve- olar Air Deoxyg- enated Blood Oxyge - nated Blood Exp- ired Air O2 158 100 40 95 116 CO2 0.3 40 46 40 32",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 28,
+    "stem": "Respiratory Gas Atmospheric Air Alveoli O2 159 A CO2 0.3 B Partial pressure (in mm Hg) of oxygen and carbon dioxide at different part involved in diffusion in comparison to those in atmosphere. Identify A and B and choose the correct option accordingly",
+    "options": {
+      "a": "A-50; B-50",
+      "b": "A-104; B-40",
+      "c": "A-40; B-104",
+      "d": "A-101; B-104"
+    },
+    "answer_letter": "b",
+    "answer_text": "A-104; B-40",
+    "explanation": "Respiratory Atmospheric Alveoli Gases Air Air ρO2 159 104 ρCO2 0.3 40",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 29,
+    "stem": "When the oxygen supply to the tissue is inadequate, the condition is",
+    "options": {
+      "a": "Dyspnea",
+      "b": "Hypoxia",
+      "c": "Asphyxia",
+      "d": "Apnea"
+    },
+    "answer_letter": "b",
+    "answer_text": "Hypoxia",
+    "explanation": "Apnea – no breathing Dyspnea – painful breathing Asphyxia – oxygen starvation due to low atmospheric oxygen Hypoxia – inadequate supply of oxygen to tissue",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 30,
+    "stem": "Which two of the following changes (I-IV) usually tend to occur in the plain dwellers when they move to high altitudes (3,500 m or more)? I. Increase in red blood cell size. II. Increase in red blood cell production. III. Increased breathing rate. IV. Increase in thrombocyte count. Changes occurring are",
+    "options": {
+      "a": "I and III",
+      "b": "III and IV",
+      "c": "I and IV",
+      "d": "I and II"
+    },
+    "answer_letter": "a",
+    "answer_text": "I and III",
+    "explanation": "When a person moves to higher altitudes, the po2 and total atmospheric pressure decrease. Hypoxia stimulates the JG-cells of the kidney to release erythropoietin hormone, which stimulates erythropoesis in bone marrow causing polycythemia. Hypoxia will also increase breathing rate. Initially, the size of RBCs will also increase but with increase in number of RBCs, the size of RBCs becomes normal.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 31,
+    "stem": "Arrange the following in the order of increasing volume I.Tidal volume II.Residual volume III.Expiratory reserve volume IV.Vital capacity",
+    "options": {
+      "a": "I < II < III < IV",
+      "b": "I < III < II < IV",
+      "c": "I < IV < III < II",
+      "d": "I < IV < II < III"
+    },
+    "answer_letter": "b",
+    "answer_text": "I < III < II < IV",
+    "explanation": "TV (500 mL) < ERV (1100 mL) < RV (1200 mL) < VC (4600 mL).",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 32,
+    "stem": "Chloride shift occurs in response to",
+    "options": {
+      "a": "HCO3 -",
+      "b": "K+",
+      "c": "H+",
+      "d": "Na+"
+    },
+    "answer_letter": "a",
+    "answer_text": "HCO3 -",
+    "explanation": "Chloride shift occurs in response to HCO3 -. To maintain electrostatic neutrality of plasma, many chloride ions diffuse from plasma into RBCs and bicarbonate ions pass out. The chloride content of RBCs increases, when oxygenated blood becomes deoxygenated. This is called chloride shift or Hamburger shift.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 33,
+    "stem": "Which situation would result in the greatest degree of O2 situation for haemoglobin, if pO2 remains constant?",
+    "options": {
+      "a": "Increased CO2 level, decreased temperature",
+      "b": "Decreased CO2 level, decreased temperature",
+      "c": "Increased CO2 level, increased temperature",
+      "d": "Decreased CO2 level, increased temperature"
+    },
+    "answer_letter": "b",
+    "answer_text": "Decreased CO2 level, decreased temperature",
+    "explanation": "Increased temperature dissociates the O2 from oxyhaemoglobin and low temperature favours the binding of O2 to haemoglobin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 34,
+    "stem": "Blood do not become acidic although it carries CO2 because",
+    "options": {
+      "a": "CO2 is continuously diffused though tissues",
+      "b": "CO2 combines with H2O to form H2CO3",
+      "c": "In CO2 transport, buffers plays an important role",
+      "d": "CO2 is absorbed by WBC"
+    },
+    "answer_letter": "c",
+    "answer_text": "In CO2 transport, buffers plays an important role",
+    "explanation": "Blood do not become acidic due to the buffering action of bicarbonates H2O + CO2 ⇌ H2CO3 ⇌ H+ + HCO3 -",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 35,
+    "stem": "On high mountains difficulty in breathing is due to",
+    "options": {
+      "a": "Decrease in partial pressure of oxygen",
+      "b": "Decrease in amount of oxygen",
+      "c": "Increase in carbon dioxide concentration",
+      "d": "All of the above"
+    },
+    "answer_letter": "a",
+    "answer_text": "Decrease in partial pressure of oxygen",
+    "explanation": "On high mountains, difficulty in breathing is due to decrease in partial pressure of oxygen. Partial pressure of gases decreases with height.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 36,
+    "stem": "What is Bohr's effect?",
+    "options": {
+      "a": "Raise of pCO2 or fall in pH decreases the oxygen affinity of haemoglobin",
+      "b": "Decrease of pCO2 or fall in pH decreases the oxygen affinity of haemoglobin",
+      "c": "Raise of pCO2 or increase in pH decreases the oxygen affinity of haemoglobin",
+      "d": "Shifting of the oxygen-haemoglobin curve to left"
+    },
+    "answer_letter": "a",
+    "answer_text": "Raise of pCO2 or fall in pH decreases the oxygen affinity of haemoglobin",
+    "explanation": "Bohr's effect A rise in ρCO2 or fall in pH decreases the oxygen affinity of haemoglobin, raising the P50 value and shifts the curve to the right. This is called Bohr's effect. Conversely, a fall in ρCO2 and rise in the pH increases oxygen affinity of haemoglobin. (P50 value is the value of ρO2 at which haemoglobin is 50% saturated with oxygen to form haemoglobin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 37,
+    "stem": "One of the major cause of emphysema is",
+    "options": {
+      "a": "Pollution",
+      "b": "Smog",
+      "c": "Cigarette smoking",
+      "d": "Sanitary condition"
+    },
+    "answer_letter": "c",
+    "answer_text": "Cigarette smoking",
+    "explanation": "Cigarette smoking",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 38,
+    "stem": "Animals who use their skin as an accessory respiratory organ are I. lizard II. frog III. rabbit IV. Zebra Choose the correct option",
+    "options": {
+      "a": "I and II",
+      "b": "Only I",
+      "c": "IV and II",
+      "d": "Only II"
+    },
+    "answer_letter": "d",
+    "answer_text": "Only II",
+    "explanation": "Zebra, lizard and rabbit respire through the lungs Frog – Respiration (i) Gills Respiration from the gills takes place in tadpole stage of frog (ii) Cutaneous Respiration It is also called skin respiration. It takes place when the frog lives in water (iii) Lung Respiration When frog comes on the terrestrial surface it performs respiration from the lungs",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 39,
+    "stem": "When the oxygen supply to the tissues is inadequate, the condition is",
+    "options": {
+      "a": "Hypoxia",
+      "b": "Asphyxia",
+      "c": "Pleuracy",
+      "d": "Anoxia"
+    },
+    "answer_letter": "a",
+    "answer_text": "Hypoxia",
+    "explanation": "In hypoxia, oxygen supply to the tissue is inadequate.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 40,
+    "stem": "The percentage of oxygen in inhaled air is about",
+    "options": {
+      "a": "21%",
+      "b": "16%",
+      "c": "79%",
+      "d": "4%"
+    },
+    "answer_letter": "a",
+    "answer_text": "21%",
+    "explanation": null,
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 41,
+    "stem": "State wheather the given statements are true or false I. Respiration in humans is an active process II. Diaphragm helps in generating the pressure gradient in the lungs Choose the correct option",
+    "options": {
+      "a": "I – True, II – False",
+      "b": "I – True, II – True",
+      "c": "I – False, II – True",
+      "d": "I – False, II – False"
+    },
+    "answer_letter": "c",
+    "answer_text": "I – False, II – True",
+    "explanation": "I. False, II. True Respiration is a passive process, which creates a pressure gradient with the lungs and the atmosphere",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 42,
+    "stem": "When carbon dioxide concentration in blood increases, breathing becomes",
+    "options": {
+      "a": "Shallower and slow",
+      "b": "There is no effect on breathing",
+      "c": "Slow and deep",
+      "d": "Faster and deeper"
+    },
+    "answer_letter": "d",
+    "answer_text": "Faster and deeper",
+    "explanation": "When carbon dioxide concentration in blood increases, breathing becomes faster and deeper. The effect of increased carbon dioxide is to decrease the affinity of haemoglobin for oxygen. Thus, due to Bohr's effect, the carbon dioxide released in respiring in respiring tissue accelerates the delivery of oxygen by faster and deeper breathing.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 43,
+    "stem": "I. Intra pulmonary pressure remains less than the atmospheric pressure II. There is negative pressure in the lungs than the atmospheric pressure In which of the above two situations inspiration takes place? Choose the correct option accordingly?",
+    "options": {
+      "a": "Only I",
+      "b": "Only II",
+      "c": "Both I and II",
+      "d": "I or II"
+    },
+    "answer_letter": "c",
+    "answer_text": "Both I and II",
+    "explanation": "Both I and II. The movement of the air into and out of the lungs is carried out by creating a pressure gradient between the lungs and the atmosphere. Inspiration can occur if the pressure within the lungs (intra pulmonary pressure) is less than the atmospheric pressure, i.e., there is a negative pressure in the lungs with respect to the atmospheric pressure. Expiration takes place when the intra pulmonary pressure is higher than the atmospheric pressure, i.e., there is positive pressure in the lungs with respect to the atmospheric pressure",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 44,
+    "stem": "Under which condition, dissociation of oxygen from oxyhaemoglobin in tissues occurs?",
+    "options": {
+      "a": "Low ρO2",
+      "b": "High ρCO2",
+      "c": "High H+",
+      "d": "All of these"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of these",
+    "explanation": "In the tissues, there is (a) Low ρO",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 45,
+    "stem": "In the given diagram, identify what is depicted by A, B and C Choose the correct option",
+    "options": {
+      "a": "A-Air going out from lungs, B-Ribs and sternum relaxed, C-Volume of thorax increased",
+      "b": "A-Air entering lungs, B-Ribs and sternum relaxed, C-Volume of thorax increased",
+      "c": "A-Air entering lungs, B-Ribs and sternum raised, C-Volume of thorax increased",
+      "d": "A-Air going out from lungs, B-Ribs and sternum relaxed, C-Volume of thorax decreased"
+    },
+    "answer_letter": "c",
+    "answer_text": "A-Air entering lungs, B-Ribs and sternum raised, C-Volume of thorax increased",
+    "explanation": "A – Air entering lungs B – Ribs and sternum raised C – Volume of thorax increased Pulmonary volume increases by the following steps (i) Contraction of the diaphragm (ii) Contraction of intercostal muscle (iii) Lifting of the ribs (iv) Sternum causing an increase in the volume of thoracic chamber in dorso ventral axis",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 46,
+    "stem": "Which of the following statement is false?",
+    "options": {
+      "a": "The conducting part of the respiratory system transports the atmospheric air to alveoli",
+      "b": "Conducting part of the respiratory system clears the air from foreign particles, humidifies and brings it to the body temperature",
+      "c": "Exchange part of the respiratory system is the actual site at which O2 and CO2 exchange takes place",
+      "d": "None of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "None of the above",
+    "explanation": "None of the above",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 47,
+    "stem": "Lungs comprises",
+    "options": {
+      "a": "Network of bronchi",
+      "b": "Bronchioles",
+      "c": "Alveoli",
+      "d": "All of these"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of these",
+    "explanation": "Inside the lungs, each bronchus divides into numerous bronchioles, each of which terminates into an elongated saccule called the alveolar duct, which bears air sacks or alveoli on its surface. Alveoli provides a large surface for gaseous exchange. The number of alveoli in the human lungs has been estimated to be approximately 750 million",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 48,
+    "stem": "Which of the following statement is incorrect about nasopharynx?",
+    "options": {
+      "a": "Internal nostrils opens into nasopharynx",
+      "b": "It is the common passage for air only",
+      "c": "It is a portion of pharynx",
+      "d": "Nasopharynx opens through the glottis of the larynx region into the trachea"
+    },
+    "answer_letter": "b",
+    "answer_text": "It is the common passage for air only",
+    "explanation": "Nasopharynx is a portion of pharynx. It is the common passage for food and air. Nasopharynx opens through the glottis into the trachea",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 49,
+    "stem": "Pneumonia is an infection of",
+    "options": {
+      "a": "Trachea",
+      "b": "Larynx",
+      "c": "Vocal cord",
+      "d": "Lungs"
+    },
+    "answer_letter": "d",
+    "answer_text": "Lungs",
+    "explanation": "Pneumonia is an infection of lungs by Diplococcus pneumoniae which leads to the accumulation of mucous and lymph in alveoli, impairing gaseous exchange",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 50,
+    "stem": "Which of the following equation is correct?",
+    "options": {
+      "a": "",
+      "b": "",
+      "c": "",
+      "d": ""
+    },
+    "answer_letter": "d",
+    "answer_text": null,
+    "explanation": "In tissues, dissociation of oxyhaemoglobin and the formation of carboaminohaemoglbin takes place. In lungs, dissociation of carboxyamino haemoglobin and the formation of haemoglobin takes place",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": false,
+    "usable": false
+  },
+  {
+    "number": 51,
+    "stem": "Site of aerobic respiration in higher organisms is/are",
+    "options": {
+      "a": "Golgi apparatus",
+      "b": "Mitochondria",
+      "c": "Both (a) and (b)",
+      "d": "Lungs"
+    },
+    "answer_letter": "b",
+    "answer_text": "Mitochondria",
+    "explanation": "In higher organisms, the sites of aerobic respiration are (i) Cytoplasm Where, glycolysis takes place (ii) Mitochondria Where, Kreb's cycle takes place",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 52,
+    "stem": "The total thickness of the diffusion membrane of alveolus capillary is",
+    "options": {
+      "a": "Less than 1 cm",
+      "b": "Less than 2 cm",
+      "c": "Less than 1 mm",
+      "d": "More than 1 mm"
+    },
+    "answer_letter": "c",
+    "answer_text": "Less than 1 mm",
+    "explanation": "The total thickness of the diffusion membrane is less than 1 milimeter. The diffusion membrane is made up of three major layers (figure) namely, the thin squamous epithelium of alveoli, the endothelium of alveolar capillaries and the basement substance in between them. However, its total thickness is much less than a millimeter. Therefore, all the factors in our body are favourable for the diffusion of O2 from alveoli to tissues and that of CO2 from the tissues to alveoli",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 53,
+    "stem": "During expiration, the diaphragm becomes",
+    "options": {
+      "a": "Dome-shaped",
+      "b": "Oblique",
+      "c": "Normal",
+      "d": "Flattened"
+    },
+    "answer_letter": "a",
+    "answer_text": "Dome-shaped",
+    "explanation": "Diaphragm is made up of involuntary muscles and found in mammals only. During expiration, diaphragm is relaxed and dome-shaped, whereas during inspiration diaphragm is contracted and flat.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 54,
+    "stem": "Which fact suggests that most oxygen is transported from lungs to the tissues combined with haemoglobin rather than dissolved in blood plasma?",
+    "options": {
+      "a": "Oxygen carrying capacity of whole blood is much higher than that of plasma and oxygen content of blood leaving the lungs is greater than that of blood entering the lungs",
+      "b": "Haemoglobin can combine with oxygen",
+      "c": "Oxyhaemoglobin can dissociate into haemoglobin and oxygen",
+      "d": "Increase in carbon dioxide concentration decreases the oxygen affinity of haemoglobin"
+    },
+    "answer_letter": "a",
+    "answer_text": "Oxygen carrying capacity of whole blood is much higher than that of plasma and oxygen content of blood leaving the lungs is greater than that of blood entering the lungs",
+    "explanation": "Oxygen carrying capacity of whole blood is much higher than that of plasma and oxygen content of blood leaving the lungs is greater than that of blood entering the lungs thus, most oxygen is transported from lungs to the tissue combined with haemoglobin rather than dissolved in blood plasma.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 55,
+    "stem": "A large proportion of oxygen is left unused in the human blood even after its uptake by the body tissues. This O2",
+    "options": {
+      "a": "Raises the pCO2 of blood to 75 mm of Hg",
+      "b": "Is enough to keep oxyhaemoglobin",
+      "c": "Helps in releasing more O2 to the epithelial tissues",
+      "d": "Acts as a reserve during muscular exercises"
+    },
+    "answer_letter": "d",
+    "answer_text": "Acts as a reserve during muscular exercises",
+    "explanation": "Our tissue are able to utilized only 25% of O2 carried by arterial blood. The venous blood is stil 75% saturated withO2. This O2 acts as a reserve during muscular exucise.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 56,
+    "stem": "Which of the following statement is true regarding the human respiratory system?",
+    "options": {
+      "a": "Tracheal rings are of hyaline cartilage",
+      "b": "Dorsal side of the thoracic chamber is formed by sternum",
+      "c": "Expiration occurs when there is negative pressure in the lungs",
+      "d": "Inspiration occurs when there is positive pressure in the lungs"
+    },
+    "answer_letter": "a",
+    "answer_text": "Tracheal rings are of hyaline cartilage",
+    "explanation": "Trachea It is about four and half inches long with ‘C' shaped rings of hyaline cartilage in its walls. These rings of cartilage makes the wall non- collapsible. It is internally lined by pseudostratified ciliated squamous epithelium. Cilia pushs out the mucous",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 57,
+    "stem": "When the nutrients are oxidised without using molecular O2 called ...A... in yearst glucose formed ...B... and CO2. Endoparasite also respire ...C... . It gives low energy. Choose the correct option for A, B and C",
+    "options": {
+      "a": "A-fermentation, R-ethyl alcohol, C-anaerobically",
+      "b": "A-fermentation, B-methyl alcohol, C-anaerobically",
+      "c": "A-fermentation, B-alcohol, C-aerobically",
+      "d": "A-fermentation, B-ethyl alcohol, C-aerobically"
+    },
+    "answer_letter": "d",
+    "answer_text": "A-fermentation, B-ethyl alcohol, C-aerobically",
+    "explanation": "A-fermentation, B-ethyl alcohol, C-aerobically",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 58,
+    "stem": "The ventilation movements of the lungs in mammals is governed by",
+    "options": {
+      "a": "Diaphragm",
+      "b": "Coastal muscles",
+      "c": "Both (a) and (b)",
+      "d": "None of these"
+    },
+    "answer_letter": "c",
+    "answer_text": "Both (a) and (b)",
+    "explanation": "The ventilation movement of the lungs is governed by diaphragm and intercoastal muscles",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 59,
+    "stem": "CO2 diffuses into ...A... and forms HCO3 - and H+. At the ...B... site where pCO2 is low, the reaction proceeds in the opposite direction. Thus, CO2 is trapped as ...C... at the tissue level and transported to alveoli is released out as ...D... Select the right choice for A, B, C and D to complete the given NCERT statement",
+    "options": {
+      "a": "A-WBC, B-diffusion, C-carbonate, D-O2",
+      "b": "A-RBC, B-alveolar, C-bicarbonate, D-CO2",
+      "c": "A-RBC, B-alveolar, C-bicarbonate, D-O2",
+      "d": "A-RBC, B-alveolar, C-carbonate, D-CO2"
+    },
+    "answer_letter": "b",
+    "answer_text": "A-RBC, B-alveolar, C-bicarbonate, D-CO2",
+    "explanation": "A-RBC, B-alveolar, C-bicarbonate, D-CO2",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 60,
+    "stem": "Lungs have a large number of narrow tubes called",
+    "options": {
+      "a": "Alveoli",
+      "b": "Bronchi",
+      "c": "Bronchioles",
+      "d": "Tracheae"
+    },
+    "answer_letter": "c",
+    "answer_text": "Bronchioles",
+    "explanation": "Bronchioles are formed by branching of tertiary bronchi. Bronchioles divide into terminal bronchioles, respiratory bronchioles. Bronchioles are without cartilaginous rings.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 61,
+    "stem": "Conducting part of the respiratory system comprises",
+    "options": {
+      "a": "External nostrils upto the terminal bronchioles",
+      "b": "Internal nostrils upto trachea",
+      "c": "Epiglottis upto trachea",
+      "d": "Larynx upto bronchi"
+    },
+    "answer_letter": "a",
+    "answer_text": "External nostrils upto the terminal bronchioles",
+    "explanation": "Respiratory System Conducting Portion Respiratory Portion The conducting portion provides a passage for the air. It conditions the incoming air by warming, moistening and cleaning it. It consists of nasopharynx, larynx, trahea, bronchi, bronchioles and terminal bronchioles The respiratory portion consisting bronchioles, alveolar ducts and alveolar sacs, serves to get rid the body of CO2 and pick up oxygen. This system is derived from the endoderm",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 62,
+    "stem": "Arrange the given steps of respiration mechanism in the order, they occur in the human body I. Breathing or pulmonary ventilation II. Diffusion across the alveolar membrane III. Transport of gases by blood IV. Utilisation of O2 by cells V. Diffusion of O2 and CO2 between blood and tissues Choose the correct option",
+    "options": {
+      "a": "I → II → III → IV → V",
+      "b": "I → II → III → V → IV",
+      "c": "I → III → II → V → IV",
+      "d": "I → III → II → IV → V"
+    },
+    "answer_letter": "b",
+    "answer_text": "I → II → III → V → IV",
+    "explanation": "Respiration involves the following steps (i) Breathing or pulmonary ventilation by which atmospheric air is drawn in and CO2 rich alveolar air is released out (ii) Diffusion of gases, i.e., O2 and CO2 across alveolar membrane (iii) Transport of the gases by blood (iv) Diffusion of O2 and CO2 between the blood and tissue (v) Utilisation of O2 by the cells for catabolic reactions and the resultant release of CO2",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 63,
+    "stem": "How many layers are present in the diffusion membrane of alveolus capillary?",
+    "options": {
+      "a": "5",
+      "b": "3",
+      "c": "2",
+      "d": "4"
+    },
+    "answer_letter": "b",
+    "answer_text": "3",
+    "explanation": "The diffusion membrane is made up of three major layers (figure) namely, the thin squamous epithelium of alveoli, the endothelium of alveolar capillaries and the basement substance in between them. However, its total thickness is much less than a millimeter. Therefore, all the factors in our body are favourable for the diffusion of O2 from alveoli to tissues and that of CO2 from the tissues to alveoli",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 64,
+    "stem": "Blood analysis of a patient reveals an unusually high quantity of carboxyhaemoglobin content. Which of the following conclusions is most likely to be correct?",
+    "options": {
+      "a": "Carbon disulphide the patient has been inhaling polluted air containing usually high content of",
+      "b": "Chloroform the patient has been inhaling polluted air containing usually high content of",
+      "c": "Carbon dioxide the patient has been inhaling polluted air containing usually high content of",
+      "d": "Carbon monoxide the patient has been inhaling polluted air containing usually high content of"
+    },
+    "answer_letter": "d",
+    "answer_text": "Carbon monoxide the patient has been inhaling polluted air containing usually high content of",
+    "explanation": "Carbon monoxide forms a stable compound with haemoglobin called carboxyhaemoglobin as affinity of haemoglobin for carbon monooxide is 250 times greater than its affinity for oxygen. In this form, haemoglobin does not carry oxygen resulting in death too. Hb + CO → Hb CO Haemoglobin Carboxyhaemoglobin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 65,
+    "stem": "What happens in Hamburger shift?",
+    "options": {
+      "a": "HCO3 - ions move out from plasma and Cl- ions enters into RBC",
+      "b": "CO3 - ions move out from plasma and Cl- ions enters into RBC",
+      "c": "H+ ions move out from plasma and Cl- ions enters into RBC",
+      "d": "HCO3 ions move out from plasma and H+ ions enters into RBC"
+    },
+    "answer_letter": "a",
+    "answer_text": "HCO3 - ions move out from plasma and Cl- ions enters into RBC",
+    "explanation": "CO2 + H2O Carbonic Anhydrase → H2CO3 ⇌ HCO3 - + H+ To maintain the neutrality of the plasma, HCO3 - ions diffuses out into the plasma and ions enter into the RBC. The chloride content of the RBCs increases when oxygenated blood becomes deoxygenated This is known as Hamburger shift or chloride shift. Because of it, the Cl- content of the red cells in the venous blood is significantly greater than in arterial blood",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 66,
+    "stem": "Correct sequence of the air passage in humans is",
+    "options": {
+      "a": "Nose → Larynx → Pharynx → Bronchioles → Alveoli",
+      "b": "Nose → Pharynx → Larynx → Bronchioles → Bronchi",
+      "c": "Nose → Pharynx → Larynx → Bronchioles → Trachea",
+      "d": "External nostril → Nasal passage → Internal nostril → Pharynx → Larynx → Trachea → Bronchi Bronchiole → Alveoli"
+    },
+    "answer_letter": "d",
+    "answer_text": "External nostril → Nasal passage → Internal nostril → Pharynx → Larynx → Trachea → Bronchi Bronchiole → Alveoli",
+    "explanation": "Pair of external nostrils opens above the upper lips, which leads to nasal passage. It opens into the nasopharynx. Nasopharynx opens through the glottis of the larynx region into the trachea. Trachea is a straight tube extending upto mid- thoracic cavity, which divides at the right and left bronchi. Each bronchi undergoes repeated division to form secondary and tertiary bronchi and bronchioles ending up in very thin terminal bronchioles, which gives rise to a number of very thin, irregular walled, vascularized bag like structure called alveoli",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 67,
+    "stem": "By which mechanism, oxygen is transported from lungs to cells?",
+    "options": {
+      "a": "Diffusion",
+      "b": "Facilitated diffusion",
+      "c": "Transpiration",
+      "d": "Osmosis"
+    },
+    "answer_letter": "a",
+    "answer_text": "Diffusion",
+    "explanation": "Oxygen is transported from the lungs to the cells by simple diffusion. The respiratory membrane (alveolar capillary membrane) has a limit of gaseous exchange between alveoli and pulmonary blood. This is called diffusing capacity.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 68,
+    "stem": "Name the enzymes A and B in the above equation",
+    "options": {
+      "a": "A-Carbonic anhydrase, B-Carbonic hydratase",
+      "b": "A-Carbonic hydratase, B-Carbonic anhydrase",
+      "c": "A-Carbonic anhydrase, B-Carbonic anhydrase",
+      "d": "A-Carbonic hydratase, B-Carbonic hydratase"
+    },
+    "answer_letter": "c",
+    "answer_text": "A-Carbonic anhydrase, B-Carbonic anhydrase",
+    "explanation": "RBCs contain very high concentration of enzymes, carbonic anhydrase and minute quantities of the same is present in the plasma too. This enzyme facilities the following reaction in both directions",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 69,
+    "stem": "The movement of chloride ions into erythrocytes from the plasma to maintain osmotic balance during transport of gases is known as",
+    "options": {
+      "a": "Chlorination",
+      "b": "Hamburger phenomenon",
+      "c": "Bicarbonate shift",
+      "d": "Carbon dioxide transport"
+    },
+    "answer_letter": "b",
+    "answer_text": "Hamburger phenomenon",
+    "explanation": "The movement of chloride ions into erythrocytes from the plasma to maintain osmotic balance during transport of gases is known as Hamburger phenomenon.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 70,
+    "stem": "Actual site of exchange of gases in the lungs is",
+    "options": {
+      "a": "Alveoli",
+      "b": "Pleura",
+      "c": "Bronchioles",
+      "d": "Tracheoles"
+    },
+    "answer_letter": "a",
+    "answer_text": "Alveoli",
+    "explanation": "Exchange part of the respiratory system is the actual site through which the exchange of O2 between the blood and atmospheric air takes place. Alveoli is the part of lungs at which thin exchange takes place",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 71,
+    "stem": "Every 100 mL of deoxygenated blood delivers approximately?",
+    "options": {
+      "a": "3 mL of CO2",
+      "b": "2 mL of CO2",
+      "c": "4 mL of CO2",
+      "d": "1 mL of CO2"
+    },
+    "answer_letter": "c",
+    "answer_text": "4 mL of CO2",
+    "explanation": "Every 100 mL of deoxygenated blood delivers approximately 4 mL of CO2 to alveoli under the normal physiological conditions",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 72,
+    "stem": "Which of the following conditions are found in the alveoli of lungs? I. high p O2 II. Low p CO2 III. high p CO2 IV. low p O2 V. low H+ VI. High H+ Choose the correct option",
+    "options": {
+      "a": "I, III and V",
+      "b": "III, IV and VI",
+      "c": "I, IV and VI",
+      "d": "I, II and V"
+    },
+    "answer_letter": "d",
+    "answer_text": "I, II and V",
+    "explanation": "In the alveoli, there is (i) High ρO2 (ii) Low ρCO2 (iii) Lesser H+ concentration All these factors are favourable for the formation of oxyhaemoglobin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 73,
+    "stem": "Left shift of oxyhaemoglobin curve is noticed under",
+    "options": {
+      "a": "Normal temperature and pH",
+      "b": "Low temperature and high pH",
+      "c": "Low pH and high temperature",
+      "d": "Low pH and low temperature"
+    },
+    "answer_letter": "b",
+    "answer_text": "Low temperature and high pH",
+    "explanation": "Due to rise in temperature, decrease in pH and increase in carbon dioxide concentration, the rate of oxyhaemoglobin dissociation is also increased. So, the oxygen dissociation curve shifts to right, while left shift of oxyhaemoglobin curve is noticed under low carbon dioxide concentration, low temperature and high pH.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 74,
+    "stem": "Humans have to maintain the moderate respiratory rhythms to suit the demands of the body. For fulfilling that purpose, we have the Respiratory rhythm centre in medualla = R Pneumotaxic centre in pons = PT Chemosensitive area in medulla = C1 Peripheral chemoreceptors in aortic arch and carotid artery = C2 Select the correct path for the regulation of respiration",
+    "options": {
+      "a": "C1 → PT → C2 ↑ R",
+      "b": "PT → C2 → C1 ↑ R",
+      "c": "PT → R → C2 ↑ C1",
+      "d": "C2 → R → PT → C1"
+    },
+    "answer_letter": "c",
+    "answer_text": "PT → R → C2 ↑ C1",
+    "explanation": "Brain Part Control/Function Cerebellum – Coordination of muscular movement Cerebrum – Voluntary function Medulla oblongata – Respiration Hypothalamus – Temperature",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 75,
+    "stem": "Identify A to E in the given diagram and choose the correct option accordingly",
+    "options": {
+      "a": "A-Alveolus, B-Pulmonary artery, C-Pulmonary vein, D-Systemic vein, E-Systemic arteries",
+      "b": "A-Alveolus, B-Pulmonary vein, C-Pulmonary artery, D-Systemic vein, E-Systemic arteries",
+      "c": "A-Alveolus, B-Pulmonary vein, C-Pulmonary artery, D-Systemic arteries, E-Systemic vein",
+      "d": "A-Alveolus, B-Pulmonary vein, C-Pulmonary artery, D-Systemic arteries, E-Portal vein"
+    },
+    "answer_letter": "a",
+    "answer_text": "A-Alveolus, B-Pulmonary artery, C-Pulmonary vein, D-Systemic vein, E-Systemic arteries",
+    "explanation": "Diagrammatic representation of exchange of gases at the alveolus and the body tissues with blood and transport of oxygen and carbon dioxide",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 76,
+    "stem": "A chemosensitive area is situated adjacent to the rhythm centre in the brain. This area is highly sensitive to",
+    "options": {
+      "a": "CO2 concentration",
+      "b": "O2 concentration",
+      "c": "H+ concentration",
+      "d": "Both (a) and (c)"
+    },
+    "answer_letter": "d",
+    "answer_text": "Both (a) and (c)",
+    "explanation": "Chemical Control of Respiration A chemosensitive area is situated near the respiratory centre, medulla. It is highly sensitive to the change of CO2 concentration or change in blood pH as blood CO2 concentration influences its pH by forming HCO3 - , within the RBCs using the enzyme, carbonic anhydrase",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 77,
+    "stem": "Vocal cords occur in",
+    "options": {
+      "a": "Pharynx",
+      "b": "Larynx",
+      "c": "Glottis",
+      "d": "Bronchial"
+    },
+    "answer_letter": "b",
+    "answer_text": "Larynx",
+    "explanation": "Vocal cords occur in larynx (sound box).",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 78,
+    "stem": "Total lung capacity is",
+    "options": {
+      "a": "Total volume of air accommodated in lungs at the end a forced inspiration",
+      "b": "RV + ERV + TU + IRV",
+      "c": "Vital capacity + residual volume",
+      "d": "All of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of the above",
+    "explanation": "Total Lung Capacity Total volume of the air accommodated in the lungs at the end of forced inspiration. This includes RV, ERV, TV and IRV. It is the sum of vital capacity and the residual volume",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 79,
+    "stem": "In the diagram given in the previous question, the function performed by A, B and C are as follows A – Diffusion of O2 to blood B – Diffusion of CO2 C – Exchange of gases takes place Select among A, B and C which one is correctly matched and choose the correct option accordingly",
+    "options": {
+      "a": "Only A",
+      "b": "Only B",
+      "c": "Only C",
+      "d": "A, B and C"
+    },
+    "answer_letter": "d",
+    "answer_text": "A, B and C",
+    "explanation": "A – Alveolar cavity through which the diffusion of oxygen to blood takes place. From blood, CO2 goes to the alveolar cavity B – Blood transports O2 and CO2 from all over the body C – Capillary wall is the actual site through which the exchange of O2 and CO2 takes place. It lies close to the alveolar wall",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 80,
+    "stem": "Carbonic anhydrase is found in",
+    "options": {
+      "a": "Blood",
+      "b": "Plasma",
+      "c": "Both (a) and (b)",
+      "d": "None of these"
+    },
+    "answer_letter": "c",
+    "answer_text": "Both (a) and (b)",
+    "explanation": "Carbonic anhydrase is found in the blood and the minute quantity of same is in plasma",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 81,
+    "stem": "Process of exchange of O2 from the atmosphere with ...A... produced by the cells is called ...B..., which is commonly known as ...C... Choose the appropriate options for the blanks A, B and C to complete the given NCERT statement",
+    "options": {
+      "a": "A-H2O, B-breathing, C-respiration",
+      "b": "A-O2, B-breathing, C-respiration",
+      "c": "A-CO2, B-breathing, C-respiration",
+      "d": "A-NO2, B-breathing, C-respiration"
+    },
+    "answer_letter": "c",
+    "answer_text": "A-CO2, B-breathing, C-respiration",
+    "explanation": "A-CO2, B-Breathing, C-Respiration",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 82,
+    "stem": "The breathing centre initiates the ventilation in response to",
+    "options": {
+      "a": "Increase of air pressure",
+      "b": "Decrease of air pressure",
+      "c": "Increase of CO2 in arterial blood",
+      "d": "Increase of O2 in arterial blood"
+    },
+    "answer_letter": "c",
+    "answer_text": "Increase of CO2 in arterial blood",
+    "explanation": "Breathing centre initiates the ventilation in response to (i) High CO2 in arterial blood (ii) Less pH in arterial blood (iii) High H+ concentration in arterial blood",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 83,
+    "stem": "Exchange of O2 and CO2 between the blood and tissue is based on",
+    "options": {
+      "a": "Pressure/concentration gradient",
+      "b": "Inspiratory capacity",
+      "c": "Osmotic gradient",
+      "d": "Tidal volume"
+    },
+    "answer_letter": "a",
+    "answer_text": "Pressure/concentration gradient",
+    "explanation": "Pressure/Concentration gradient. Alveoli are the primary site of exchange of gases. Exchange of gases also occur between the blood and tissue. O2 and CO2 are exchanged in these sites by simple diffusion, mainly based on pressure concentration gradient",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 84,
+    "stem": "What are the favourable conditions for oxyhaemoglobin?",
+    "options": {
+      "a": "High ρO2",
+      "b": "Low ρCO2",
+      "c": "Low H+",
+      "d": "All of these"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of these",
+    "explanation": "All of these In the alveoli, there is (i) High ρO2 (ii) Low ρCO2 (iii) Lesser H+ concentration All these factors are favourable for the formation of oxyhaemoglobin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 85,
+    "stem": "When a sea diver goes very deep he has to breathe on compressed air at high pressure. After sometime, he loses his strength to work and feel drowsy. This is because of",
+    "options": {
+      "a": "Compressed air",
+      "b": "More carbon dioxide diffusing into molecules",
+      "c": "More nitrogen diffusing in blood and body fats",
+      "d": "Nervous system does not work properly"
+    },
+    "answer_letter": "c",
+    "answer_text": "More nitrogen diffusing in blood and body fats",
+    "explanation": "Sea diver feels fatigued and drowsy because of the diffusion of more nitrogen into blood and then from blood, nitrogen diffuses into muscles and body fats.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 86,
+    "stem": "Which is called Hamburger shift?",
+    "options": {
+      "a": "Hydrogen shift",
+      "b": "Bicarbonate shift",
+      "c": "Chloride shift",
+      "d": "Sodium shift"
+    },
+    "answer_letter": "c",
+    "answer_text": "Chloride shift",
+    "explanation": "Chloride shift occurs in response, to HCO3 -. To maintain electrostatic neutrality of plasma many chloride ions diffuse from plasma into RBCs and bicarbonate ions pass out. The chloride content of RBCs increases when oxygenated blood become deoxygenated. This is called chloride shift or Hamburger shift.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 87,
+    "stem": "Hiccups can be best described as",
+    "options": {
+      "a": "Forceful sudden expiration",
+      "b": "Jerky incomplete inspiration",
+      "c": "Vibration of the soft palate during breathing",
+      "d": "Sign of indigestion"
+    },
+    "answer_letter": "c",
+    "answer_text": "Vibration of the soft palate during breathing",
+    "explanation": "Hiccups is the spasmodic contraction of the diaphragm followed by a spasmodic closure of the glottis, i. e., a sharp inspiratory sound. Stimulus is usually irritation of sensory nerve endings of digestive tract.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 88,
+    "stem": "Dead space air in man is",
+    "options": {
+      "a": "500 mL",
+      "b": "150 mL",
+      "c": "250 mL",
+      "d": "1.5 mL"
+    },
+    "answer_letter": "b",
+    "answer_text": "150 mL",
+    "explanation": "Dead space is the air that inhaled by the body in breathing but does not take part in gas exchange. In man, it is 150 mL.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 89,
+    "stem": "Human beings have a significant ability to maintain and moderate the respiratory rhythm to suit the demands of the body tissues. This is achieved by",
+    "options": {
+      "a": "Arterial system",
+      "b": "Systemic vein system",
+      "c": "Neural system",
+      "d": "Cardiac system"
+    },
+    "answer_letter": "c",
+    "answer_text": "Neural system",
+    "explanation": "Neural system in humans regulates and modulates the respiratory rhythm. Respiratory centre is located in the medulla oblongata and pons varoli. These centre regulates the rate and the depth of breathing by controlling the contraction of diaphragm and other respiratory muscles Medulla oblongata contains inspiratory rhythm centre in the dorsal portion of the respiratory centre or in ventral portion of the brain",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 90,
+    "stem": "The expiratory reserve volume will be",
+    "options": {
+      "a": "1000 mL",
+      "b": "2000 mL",
+      "c": "4000 mL",
+      "d": "5000 mL"
+    },
+    "answer_letter": "a",
+    "answer_text": "1000 mL",
+    "explanation": "Expiratory reserve volume is the extra amount of air that can be expired forcibly after a normal expiration. It is about 1000-1500 mL. Inspiratory Reserve Volume = 2000 mL. Vital capacity = 4000mL Total lung capacity = 5000mL",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 91,
+    "stem": "Why does the air in the nasal cavity get warmed?",
+    "options": {
+      "a": "Because of the presence of many hairs present in nasal cavity",
+      "b": "Because the nasal cavity has very good blood supply",
+      "c": "Because the nasal cavity has mucous membrane",
+      "d": "All of the above"
+    },
+    "answer_letter": "b",
+    "answer_text": "Because the nasal cavity has very good blood supply",
+    "explanation": "Nasal Cavity It is the first part of the respiratory system. It opens to the exterior through nostrils. The small hairs present in the cavity helps to filter the particles of dust and other foreign matter. The air in the nasal cavity gets warmed (because nasal cavity has very good blood supply) and moistened before it enters to the lungs",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 92,
+    "stem": "Haemoglobin (Hb) is a",
+    "options": {
+      "a": "Reproductive pigment",
+      "b": "Respiratory pigment",
+      "c": "Carbohydrate",
+      "d": "Fat"
+    },
+    "answer_letter": "b",
+    "answer_text": "Respiratory pigment",
+    "explanation": "Haemoglobin is an iron containing deep red coloured respiratory pigment. It becomes bright red when combined with oxygen.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 93,
+    "stem": "The figure given below shows a small part of human lung where exchange of gas takes place. In which one of the options given below, the one part A, B, C or D is correctly identified along with its function.",
+    "options": {
+      "a": "A – Alveolar cavity - main site of exchange of respiratory gases",
+      "b": "D – Capillary wall - exchange of gases takes place here",
+      "c": "B - Red blood cell - transport of mainly haemoglobin",
+      "d": "C - Arterial capillary – passes oxygen to tissues"
+    },
+    "answer_letter": "b",
+    "answer_text": "D – Capillary wall - exchange of gases takes place here",
+    "explanation": "Alveoli are the primary sites of exchange of gases. The exchange of gases (O2and CO2) between the alveoli and the blood capillary occurs by simple diffusion.",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 94,
+    "stem": "How many molecules of oxygen can bind to a molecule of haemoglobin?",
+    "options": {
+      "a": "One",
+      "b": "Two",
+      "c": "Three",
+      "d": "Four"
+    },
+    "answer_letter": "d",
+    "answer_text": "Four",
+    "explanation": "Each haemoglobin molecule has four iron atoms, each of which can combine with a molecule of oxygen through coordinate bond. Hence, total four molecules of oxygen can bind (or combine) with one molecule of haemoglobin.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 95,
+    "stem": "‘XX' is a part of respiratory system that contains C-shaped rings of hyaline cartilage. ‘XX' is lined with ciliated, pseudostratified columnar epithelium. Identify ‘XX'",
+    "options": {
+      "a": "Nasopharynx",
+      "b": "Glottis",
+      "c": "Larynx",
+      "d": "Trachea"
+    },
+    "answer_letter": "d",
+    "answer_text": "Trachea",
+    "explanation": "Trachea",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 96,
+    "stem": "The oxygen toxicity is related with",
+    "options": {
+      "a": "Blood poisoning",
+      "b": "Collapsing of alveolar walls",
+      "c": "Failure of ventilation of lungs",
+      "d": "Both (a) and (b)"
+    },
+    "answer_letter": "c",
+    "answer_text": "Failure of ventilation of lungs",
+    "explanation": null,
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 97,
+    "stem": "Arrange the given steps by which the pulmonary volume increases in the sequence of events occurring first I. Contraction of intercostal muscles II. Lifting up of the ribs III. Sternum causing an increase in the volume of the thoracic chamber in dorsoventral axis IV. Contraction of the diaphragm which increases the volume of the thoracic chamber in antero-posterior axis Choose the correct option",
+    "options": {
+      "a": "I → II → III → IV",
+      "b": "IV → I → II → III",
+      "c": "IV → I → III → II",
+      "d": "I → III → IV → II"
+    },
+    "answer_letter": "b",
+    "answer_text": "IV → I → II → III",
+    "explanation": "Pulmonary volume increases by the following steps (i) Contraction of the diaphragm (ii) Contraction of intercostal muscle (iii) Lifting of the ribs (iv) Sternum causing an increase in the volume of thoracic chamber in dorso ventral axis",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 98,
+    "stem": "Almost same pCO2 in humans is found in",
+    "options": {
+      "a": "Oxygenated blood and tissues",
+      "b": "Deoxygenated blood and oxygenated blood",
+      "c": "Deoxygenated blood and tissues",
+      "d": "All of the above"
+    },
+    "answer_letter": "c",
+    "answer_text": "Deoxygenated blood and tissues",
+    "explanation": "Deoxygenated blood and tissues both have the same partial pressure of O2 and CO2",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 99,
+    "stem": "During swallowing, glottis can be covered by a thin elastic cartilaginous flap called ...A... to prevent the entry of food into larynx. Trachea is a straight tube extending up to ...B... cavity, which divides at the level of 5th thoracic vertebra into right and left primary ...C... Choose the correct option for A, B and C from the given four options to complete the above statement with reference to NCERT textbook",
+    "options": {
+      "a": "A-epiglottis, B-bronchi, C-bronchioles",
+      "b": "A-epiglottis, B-mid thoracic, C-bronchi",
+      "c": "A-epiglottis, B-hind thoracic, C-bronchi",
+      "d": "A-epiglottis, B-pre thoracic, C-bronchi"
+    },
+    "answer_letter": "b",
+    "answer_text": "A-epiglottis, B-mid thoracic, C-bronchi",
+    "explanation": "A-epiglottis, B-mid thoracic, C-bronchi",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 100,
+    "stem": "Volume of air breathed in and out, while at rest is called",
+    "options": {
+      "a": "Residual volume",
+      "b": "Tidal volume",
+      "c": "Vital volume",
+      "d": "Total lung capacity"
+    },
+    "answer_letter": "b",
+    "answer_text": "Tidal volume",
+    "explanation": "Tidal volume is the volume of air inspired or expired or expired with each normal breath. This is about 500 mL in adult person.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 101,
+    "stem": "Residual volume is",
+    "options": {
+      "a": "Lesser than tidal volume",
+      "b": "Greater than inspiratory volume",
+      "c": "Greater than vital capacity",
+      "d": "Greater than tidal volume"
+    },
+    "answer_letter": "d",
+    "answer_text": "Greater than tidal volume",
+    "explanation": "Residual volume (1200mL) is greater than tidal volume (500mL).",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 102,
+    "stem": "Which part of the brain is called respiratory rhythm centre?",
+    "options": {
+      "a": "Cerebellum region",
+      "b": "Brain stem region",
+      "c": "Medulla region",
+      "d": "Temporal region"
+    },
+    "answer_letter": "c",
+    "answer_text": "Medulla region",
+    "explanation": "Medulla region. Neural system in humans regulates and modulates the respiratory rhythm. Respiratory centre is located in the medulla oblongata and pons varoli. These centre regulates the rate and the depth of breathing by controlling the contraction of diaphragm and other respiratory muscles Medulla oblongata contains inspiratory rhythm centre in the dorsal portion of the respiratory centre or in ventral portion of the brain",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 103,
+    "stem": "Tidal volume is",
+    "options": {
+      "a": "Volume of air inspired or expired",
+      "b": "Additional volume of air, a person can inspire by a forcible inspiration",
+      "c": "Additional volume of air, a person can expire by a forcible expiration",
+      "d": "Remaining volume of air in the lungs even after a forcible expiration"
+    },
+    "answer_letter": "a",
+    "answer_text": "Volume of air inspired or expired",
+    "explanation": "Volume of the air inspired or expired. Pulmonary volume is the volume of air present in the lungs it is divided into four different types according to the volume of air present in the lungs (i) Tidal Volume (TV) The volume of the air inspired or expired involuntarily in each normal breath. It is about 500 mL of air in average young adult man (ii) Inspiratory Reserve Volume (IRV) The maximum volume of the air, which a person can inhale over and above tidal volume by deepest, possible voluntary inspiration. It is about 3000 mL (iii) Expiratory Reserve Volume (ERV) The volume of the air which can be expired over and above the tidal volume with maximum effort. It is about 1100 mL (iv) Residual Volume (RV) The volume of the air left in the lungs even after the maximum forceful expiration. It is about 1200 mL",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 104,
+    "stem": "Identify which respiratory structure possesses the following features and choose the correct option accordingly I. Found in mammals II. Highly muscular and fibrous partition, elevated towards the thorax like a dome III. Separates thoracic and abdominal cavity",
+    "options": {
+      "a": "Pleural membrane",
+      "b": "Phrenic muscle",
+      "c": "Diaphragm",
+      "d": "Mediastinum"
+    },
+    "answer_letter": "c",
+    "answer_text": "Diaphragm",
+    "explanation": "Diaphragm is a characteristic of mammals. It is highly muscular and fibrous partition, elevated towards the thorax like a dome. Its important function is to aid in respiration. It separates the thoracic and abdominal cavities. It is also called phrenic muscle",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 105,
+    "stem": "Haemoglobin is having maximum affinity with",
+    "options": {
+      "a": "Carbon dioxide",
+      "b": "Carbon monoxide",
+      "c": "Oxygen",
+      "d": "Ammonia"
+    },
+    "answer_letter": "b",
+    "answer_text": "Carbon monoxide",
+    "explanation": "Haemoglobin is having 250 times more affinity for carbon monoxide as compared to oxygen, forming a cherry-red compound carboxyhaemoglobin.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 106,
+    "stem": "Arrange the given steps of expiration in the sequence of event occurring first I. Relaxation of the diaphragm and sternum II. Reduction of the pulmonary volume III. Expulsion of air from the lungs IV. Increase in intra pulmonary pressure Choose the correct option",
+    "options": {
+      "a": "I → II → III → IV",
+      "b": "I → II → IV → III",
+      "c": "IV → III → II → I",
+      "d": "IV → II → III → I"
+    },
+    "answer_letter": "b",
+    "answer_text": "I → II → IV → III",
+    "explanation": "Relaxation of the diaphragm and intercostal muscles returns the diaphragm and sternum to their normal positions and reduces the thoracic volume and thereby the pulmonary volume. This leads to an increase in intra-pulmonary pressure to slightly above the atmospheric pressure, causing the expulsion of air from the lungs, i.e., expiration",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 107,
+    "stem": "Factors affecting the rate of diffusion is/are",
+    "options": {
+      "a": "Pressure gradient",
+      "b": "Solubility of gases",
+      "c": "Thickness of membranes",
+      "d": "All of these"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of these",
+    "explanation": "Pressure/Concentration gradient, solubility of gases as well as the thickness of the membranes involved in diffusion are some important factors that affects the rate of diffusion",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 108,
+    "stem": "Which one of the following is the correct statement regarding the process of respiration in humans?",
+    "options": {
+      "a": "Cigarette smoking may lead to inflammation of nasopharynx",
+      "b": "Neural signals from the pneumotoxic centre in the pons region of the brain can't increase the duration of inspiration",
+      "c": "Workers in grinding and stone breaking industries may suffer from lung fibrosis",
+      "d": "About 90% of CO2 is carried out by haemoglobin as carbominohaemoglobin"
+    },
+    "answer_letter": "c",
+    "answer_text": "Workers in grinding and stone breaking industries may suffer from lung fibrosis",
+    "explanation": "Workers in grinding and stone breaking industries may suffer for lung disease. Occupational Respiratory Disorders In certain industries, especially those involving grinding or stone breaking, so much dust is produced. In that condition, the respiratory diseases like, silicosis, fibrosis and asbestoses occurs. Long exposure can give rise to inflammation leading to fibrosis and thus, causing serious lung damage",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 109,
+    "stem": "Identify the component of respiratory system which displays the features given below and choose the correct option I. Double layered II. Fluid contained in it reduces the friction on the lung surface III. Its outer layer is in contact with thoracic wall IV. Its inner layer is in contact with lungs",
+    "options": {
+      "a": "Visceral layer",
+      "b": "Peritoneum cavity",
+      "c": "Visceral organs",
+      "d": "Pleura"
+    },
+    "answer_letter": "d",
+    "answer_text": "Pleura",
+    "explanation": "Humans have two lungs, which are covered by a double layered pleura with pleural fluid between them. Pleural fluid reduces the friction on the lung-surface. The outer pleural membrane is in close contact with the thoracic lining whereas, the inner pleural membrane is in the contact with the lung surface",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 110,
+    "stem": "I. On an average a healthy human breathes 12-16 times/minute II. The volume of air involved in the breathing movements can be estimated by spirometer III. Diaphragm is very useful in both inspiration and expiration Which of the above statements are incorrect? Choose the correct option",
+    "options": {
+      "a": "I and II",
+      "b": "II and III",
+      "c": "I and III",
+      "d": "None of these"
+    },
+    "answer_letter": "d",
+    "answer_text": "None of these",
+    "explanation": "Diaphragm is very useful in both expiration and inspiration. On an average, a healthy human breathes 12-16 times/minute. The volume of the air involved in breathing movements can be estimated by using a spirometer, which helps in the clinical assessment of pulmonary functions",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 111,
+    "stem": "Blood is a medium to transport O2 and CO2. About ...A... per cent of O2 is transported by ...B... in the blood and the remaining ...C... per cent of O2 is carried in a dissolved state through the ...D... Select the right options for A, B, C and D to the complete the given statement",
+    "options": {
+      "a": "A-50, B-RBC, C-50, D-plasma",
+      "b": "A-97, B-RBC, C-3, D-plasma",
+      "c": "A-90, B-RBC, C-10, D-plasma",
+      "d": "A-80, B-RBC, C-20, D-plasma"
+    },
+    "answer_letter": "b",
+    "answer_text": "A-97, B-RBC, C-3, D-plasma",
+    "explanation": "A-97, B-RBC, C-3, D-Plasma",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 112,
+    "stem": "Name the artery which carries deoxygenated blood",
+    "options": {
+      "a": "Pulmonary artery",
+      "b": "Pulmonary trunk",
+      "c": "Systemic artery",
+      "d": "Vena cava"
+    },
+    "answer_letter": "c",
+    "answer_text": "Systemic artery",
+    "explanation": "Systemic artery carries deoxygenated blood from the right ventricle to the lungs for the oxygenation of deoxygenated blood",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 113,
+    "stem": "Receptors associated with the aortic arch and carotid artery can recognize the changes in ...A... and H+ concentration and send necessary signals to the ...B... for remedial actions Select the right choice for A and B to complete the given NCERT statement",
+    "options": {
+      "a": "A-OH-; B-rhythm centre",
+      "b": "A-O2; B-rhythm centre",
+      "c": "A-CO2; B-rhythm centre",
+      "d": "A-blood circulation; B-rhythm"
+    },
+    "answer_letter": "c",
+    "answer_text": "A-CO2; B-rhythm centre",
+    "explanation": "A-CO2; B-rhythm",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 114,
+    "stem": "The factor which does not affect the rate of alveolar diffusion is",
+    "options": {
+      "a": "Solubility of gases",
+      "b": "Thickness of the membranes",
+      "c": "Pressure gradient",
+      "d": "Reactivity of the gases"
+    },
+    "answer_letter": "d",
+    "answer_text": "Reactivity of the gases",
+    "explanation": "Alveoli (thin, irregular-walled and vascularized bag-like structure at the end of bronchiole) are the primary sites of exchange of gases. O2 and CO2 are exchanged in these sites by simple diffusion mainly based on pressure/concentration gradient. Solubility of the gases as well as thickness of the membranes involved in diffusion are also some important factors that can affect the rate of diffusion. Reactivity of the gases does not affect the rate of alveolar diffusion.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 115,
+    "stem": "How much amount of air can be inspired or expired during normal breathing?",
+    "options": {
+      "a": "0.5L",
+      "b": "2.5L",
+      "c": "1.5L",
+      "d": "5.5L"
+    },
+    "answer_letter": "a",
+    "answer_text": "0.5L",
+    "explanation": "Tidal volume is the volume of air inspired or expired with each normal breath. This is about 500 mL (0.5 L) in adult person.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 116,
+    "stem": "The partial pressure of CO2(pCO2) is the highest in",
+    "options": {
+      "a": "Trachea",
+      "b": "Alveoli",
+      "c": "Tissues",
+      "d": "Bronchi"
+    },
+    "answer_letter": "c",
+    "answer_text": "Tissues",
+    "explanation": "The partial pressure of CO2(ρCO2) is the highest in tissues. Partial pressure of respiratory gases in-mm Hg Respir atory gases Inspired air on atmos pheric air Alveolar air Deoxy genated blood Oxyge nated blood Expired air Tissue cells ρO2 ρCO2 158 0.3 100 40 40 45 95 40 116 32 40 45",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 117,
+    "stem": "Dissociation of CO2 from carbamino haemoglobin takes place when",
+    "options": {
+      "a": "ρCO2 is less in alveoli and ρO2 is high",
+      "b": "ρCO2 is low and ρO2 is high in alveoli",
+      "c": "ρCO2 is equal to ρO2 in lungs, i.e., low",
+      "d": "ρCO2 is equal to ρO2 in tissue, i.e., high"
+    },
+    "answer_letter": "b",
+    "answer_text": "ρCO2 is low and ρO2 is high in alveoli",
+    "explanation": "ρCO2 is low and ρO2 is high in alveoli. When ρCO2 is high and ρO2 is low as in the tissues, more binding of CO2 occurs whereas when the ρCO2 is low and ρO2 is high as in the alveoli, dissociation of CO2 from carbamino haemoglobin takes place, i.e., CO2 which is bound to haemoglobin from the tissues is delivered to alveoli",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 118,
+    "stem": "Pneumotaxic centre of the brain can",
+    "options": {
+      "a": "Moderate the function of respiratory system",
+      "b": "Decrease the heart rate",
+      "c": "Increase the heart rate",
+      "d": "Increase the flow of blood"
+    },
+    "answer_letter": "a",
+    "answer_text": "Moderate the function of respiratory system",
+    "explanation": "Another centre present in the pons region of the brain called pneumotaxic centre can moderate its functions of the respiratory rhythm centre. Neural signal from this centre can reduce the duration of inspiration and thereby, after the respiratory rate",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 119,
+    "stem": "In the given diagram, what A, B and C depicts?",
+    "options": {
+      "a": "A-Air goes inside to lungs, B-Ribs and sternum returned to original, position, C-Diaphragm contracted",
+      "b": "A-Air expelled from lungs, B-Ribs and sternum returned to original position, C-Diaphragm relaxed and arched upward",
+      "c": "A-Air expelled from lungs, B-Ribs and sternum goes upward, C-Diaphragm relaxed and arched upward",
+      "d": "A-Air goes inside to lungs, B-Ribs and sternum goes upward, C-Diaphragm relaxed and arched upward"
+    },
+    "answer_letter": "b",
+    "answer_text": "A-Air expelled from lungs, B-Ribs and sternum returned to original position, C-Diaphragm relaxed and arched upward",
+    "explanation": "A – Air Expelled from Lungs B – Ribs and sternum returned to original position C – Diaphragm relaxed and arched upward",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 120,
+    "stem": "Effect of 2-3 DPG on the human blood is that",
+    "options": {
+      "a": "It increases the affinity of O2 to haemoglobin",
+      "b": "It decreases the affinity of O2 to haemoglobin",
+      "c": "It increases in the blood in plane areas",
+      "d": "None of the above"
+    },
+    "answer_letter": "b",
+    "answer_text": "It decreases the affinity of O2 to haemoglobin",
+    "explanation": "2-3 DPG (2-3 diphosphoglycerate) concentration increases in hilly areas. This decreases the affinity of O2 to haemoglobin and facilitates the unloading of O2 to tissues",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 121,
+    "stem": "Two friends are eating together on a dining table. One of them suddenly starts coughing while swallowing some food. This coughing would have been due to improper movement of",
+    "options": {
+      "a": "Diaphragm",
+      "b": "Neck",
+      "c": "Tongue",
+      "d": "Epiglottis"
+    },
+    "answer_letter": "d",
+    "answer_text": "Epiglottis",
+    "explanation": "The epiglottis is a flap that is made up of elastic cartilage tissue covered with a mucous membrane, attached to the entrance of the larynx. It prevents the entry of food into the larynx, and directs it to the oesophagus. Due to improper movement of epiglottis, one may suddenly start coughing while swallowing some food.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 122,
+    "stem": "The thoracic chamber is formed dorsally by the ...A..., ventrally by the ...B..., laterally by the ...C... and on lower side by the dome-shaped ...D... Select the right choices for A, B, C and D to complete the given NCERT statement",
+    "options": {
+      "a": "A-vertebral column, B-sternum, C-ribs, D-diaphragm",
+      "b": "A-vertebral column, B-ribs, C-sternum, D-diaphragm",
+      "c": "A-diaphragm, B-ribs, C-sternum, D-vertebral column",
+      "d": "A-ribs, B-diaphragm, C-sternum, D-vertebral column"
+    },
+    "answer_letter": "a",
+    "answer_text": "A-vertebral column, B-sternum, C-ribs, D-diaphragm",
+    "explanation": "A-vertebral column, B-sternum, C-ribs, D- diaphragm",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 123,
+    "stem": "Which structure of the lungs is directly involved in O2/CO2 exchange between air and blood capillary?",
+    "options": {
+      "a": "Bronchi",
+      "b": "Trachea",
+      "c": "Alveoli",
+      "d": "Secondary bronchi"
+    },
+    "answer_letter": "c",
+    "answer_text": "Alveoli",
+    "explanation": "Primary bronchus of lungs divide to form secondary bronchi which divide to form tertiary bronchi. The tertiary bronchi subdivided into bronchioles. The bronchioles open to alveol through alveolar duct, atria and alveolar sacs. The alveoli have very thin wall consisting of squamous epithelium. The wall of alveoli has extensive network of blood capillaries. Due to very intimate contact of blood capillaries with the alveoli, the exchange of gases takes place easily.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 124,
+    "stem": "If the level of carboxyhaemoglobin in blood reaches upto......, the functioning of central nervous system is severely affected which results in death.",
+    "options": {
+      "a": "1 to 2%",
+      "b": "0.20 to 0.30%",
+      "c": "0.30 to 0.40%",
+      "d": "0.1 to 5%"
+    },
+    "answer_letter": "a",
+    "answer_text": "1 to 2%",
+    "explanation": "Carbon monoxide is a poisonous gas. It combines with haemoglobin more rapidly than oxygen to form carboxy haemoglobin. A carbon monoxide pressure of about 0.7 mm Hg (conc. of about 1%) in alveolar air can be lethal.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 125,
+    "stem": "When the body is rapidly oxidizing fat, excessive ketone bodies gets accumulated in the body, resulting in the formation of",
+    "options": {
+      "a": "Pyruvic acid",
+      "b": "Lactic acid",
+      "c": "Ketoacidosis",
+      "d": "ATP"
+    },
+    "answer_letter": "c",
+    "answer_text": "Ketoacidosis",
+    "explanation": "Ketoacidosis is a type of metabolic acidosis, which is caused by the high concentration of ketone bodies formed by the breakdown of fatty acids and the deamination of amino acids. Generally, it takes place when there is no adequate glucose for the oxidation in body",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 126,
+    "stem": "Which portion of the human respiratory system is called sound box?",
+    "options": {
+      "a": "Larynx",
+      "b": "Trachea",
+      "c": "Nasopharynx",
+      "d": "Glottis"
+    },
+    "answer_letter": "a",
+    "answer_text": "Larynx",
+    "explanation": "Larynx is a cartilaginous box, which helps in sound production and hence called sound box. Until puberty, there is a little difference in the size of larynx (sound box) in males and females. Thereafter, it grows larger and become prominent in males. Therefore, it is called Adam's apple in man. It is the first part of the trachea present in the neck",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 127,
+    "stem": "Binding of O2 with haemoglobin is primarily depended upon I. partial pressure of O2 II. partial pressure of CO2 III. hydrogen ion concentration IV. temperature Choose the correct option",
+    "options": {
+      "a": "I, II and IV",
+      "b": "II, III and IV",
+      "c": "I, III and IV",
+      "d": "All of these"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of these",
+    "explanation": "All of these. Four molecules of O2 Each haemoglobin molecule can carry a maximum of four molecules of O2 Hb4 + 4O2 → Hb4O8 Binding of oxygen with haemoglobin is primarily related to the partial pressure of O2, partial pressure of CO2, hydrogen ion concentration and temperature",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 128,
+    "stem": "Disease aggravated by pollution is",
+    "options": {
+      "a": "Haemophilia",
+      "b": "Rheumatism",
+      "c": "Scurvy",
+      "d": "Bronchitis"
+    },
+    "answer_letter": "d",
+    "answer_text": "Bronchitis",
+    "explanation": "Bronchitis is aggravated by pollution. It involves permanent swelling and inflammation of bronchi, cough with thick mucus and pus cells are spitted out.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 129,
+    "stem": "In humans, right lung is divided into ...A... lobes and left lung is divided into ...B... lobes. Choose the correct option for A and B to complete the given statement",
+    "options": {
+      "a": "A-3; B-2",
+      "b": "A-2; B-3",
+      "c": "A-2; B-2",
+      "d": "A-3; B-4"
+    },
+    "answer_letter": "a",
+    "answer_text": "A-3; B-2",
+    "explanation": "In humans, right lung is divided into three lobes and left lung is divided into two lobes",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 130,
+    "stem": "Which vein contains the oxygenated blood in humans?",
+    "options": {
+      "a": "Cardiac vein",
+      "b": "Hepato pancreatic vein",
+      "c": "Portal vein",
+      "d": "Pulmonary vein"
+    },
+    "answer_letter": "d",
+    "answer_text": "Pulmonary vein",
+    "explanation": "Pulmonary vein is the only vein in body, which carries oxygenated blood rather than deoxygenated blood. It carries the blood from the lungs to the left auricle of heart. From left auricle, blood goes to the left ventricle. Left ventricle distributes that blood all over the body",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 131,
+    "stem": "Rate of breathing is controlled by",
+    "options": {
+      "a": "The amount of freely available oxygen",
+      "b": "Carbon dioxide",
+      "c": "Muscular functions of the body",
+      "d": "None of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "None of the above",
+    "explanation": "Breathing is entirely under nervous control. A ‘respiratory centre', located bilaterally in medulla oblongata and pons Varolii of the brain not only regulates normal breathing, but also automatically adjusts the breathing rate to the varying requirements of body during various stress conditions such as exercise, fear, pain, anger, fever, worry, etc, and in activities like speaking, playing a musical instrument, yogic exercise, etc, because of this oxygen (pO2) and carbon dioxide (pCO2) in blood remain almost static in all conditions. Also we may voluntarily hold out breath for sometime, but not for a longer time due to this nervous control.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 132,
+    "stem": "Emphysema is a chronic disorder which is caused due to",
+    "options": {
+      "a": "Damaged trachea",
+      "b": "Damaged nostrils",
+      "c": "Damaged alveolar walls",
+      "d": "Damaged lungs"
+    },
+    "answer_letter": "c",
+    "answer_text": "Damaged alveolar walls",
+    "explanation": "Emphysema is a chronic disorder in which the alveolar walls are damaged due to which the respiratory surface is decreased. One of the major causes of this condition is smoking",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 133,
+    "stem": "I. pO2 is the major factor which affects the binding of CO2 with haemoglobin II. pCO2 is low and pO2 is high in tissues III. RBC contains a very high concentration of carbonic anhydrase IV. Every 100 mL of deoxygenated blood delivers approximately 4 mL of CO2 to alveoli Select the combination of right statements",
+    "options": {
+      "a": "I, III and IV",
+      "b": "I, II and IV",
+      "c": "I, II and III",
+      "d": "II, III and IV"
+    },
+    "answer_letter": "a",
+    "answer_text": "I, III and IV",
+    "explanation": "In tissues ρCO2 is high and ρO2 is low ρCO2 in tissues – 45 mm of Hg ρO2 in tissues – 40 mm of Hg Partial pressure of respiratory gases in-mm Hg Respir atory gases Inspired air on atmos pheric air Alveolar air Deoxy genated blood Oxyge nated blood Expired air Tissue cells ρO2 ρCO2 158 0.3 100 40 40 45 95 40 116 32 40 45",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 134,
+    "stem": "Although much carbon dioxide is carried in blood, yet blood does not become acidic because",
+    "options": {
+      "a": "CO2 is continously diffused through the tissues and is not allowed to accumulate",
+      "b": "CO2 combines with water to form H2CO3, which is neutralized by Na2CO3",
+      "c": "In CO2 transport, blood buffers play an important role",
+      "d": "CO2 is absorbed by leucocytes"
+    },
+    "answer_letter": "c",
+    "answer_text": "In CO2 transport, blood buffers play an important role",
+    "explanation": "Blood does not become acidic due to buffering action. Bicarbonates act as buffering agents. H2 O + CO2 ⇌ H2CO3 ⇌ H+ + HCO3 -",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 135,
+    "stem": "Which of the following changes usually tends to occur in plain dwellers when they move to the high altitudes? I. Increased breathing rate II. Increased RBC production III. Increased WBC production IV. Increased thrombocyte count Choose the correct option",
+    "options": {
+      "a": "I and II",
+      "b": "III and IV",
+      "c": "I and IV",
+      "d": "I and II"
+    },
+    "answer_letter": "d",
+    "answer_text": "I and II",
+    "explanation": "When a person moves to higher altitudes, ρO2 and total atmospheric pressure decreases. Hypoxia stimulates the juxta-glomerular cells of the kidney to release erythropoietin hormone, which stimulates erythropoiesis in the bone marrow, causing polycythemia. Hypoxia increases the breathing rate and number of RBC",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 136,
+    "stem": "Asthama is caused by",
+    "options": {
+      "a": "Infection in the lungs",
+      "b": "Infection in the trachea",
+      "c": "Infection of the glottis",
+      "d": "Spasm in the bronchioles and bronchi"
+    },
+    "answer_letter": "d",
+    "answer_text": "Spasm in the bronchioles and bronchi",
+    "explanation": "Asthma is the difficulty in breathing causing wheezing due to the inflammation of bronchi and bronchioles",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 137,
+    "stem": "Blood carries CO2 mainly, in which form?",
+    "options": {
+      "a": "Hb. CO2",
+      "b": "NaHCO3",
+      "c": "Carbonic acid",
+      "d": "Hb. CO2 and CO"
+    },
+    "answer_letter": "b",
+    "answer_text": "NaHCO3",
+    "explanation": "Blood carries carbon dioxide mainly as sodium bicarbonate (NaHCO3).",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 138,
+    "stem": "Movement of the air into and out of the lungs is carried out by",
+    "options": {
+      "a": "Imbibition",
+      "b": "Pressure gradient",
+      "c": "Osmosis",
+      "d": "Diffusion"
+    },
+    "answer_letter": "b",
+    "answer_text": "Pressure gradient",
+    "explanation": "The movement of the air into and out of the lungs is carried out by creating a pressure gradient between the lungs and the atmosphere. Inspiration can occur if the pressure within the lungs (intra pulmonary pressure) is less than the atmospheric pressure, i.e., there is a negative pressure in the lungs with respect to the atmospheric pressure. Expiration takes place when the intra pulmonary pressure is higher than the atmospheric pressure, i.e., there is positive pressure in the lungs with respect to the atmospheric pressure",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 139,
+    "stem": "Partial pressure of O2 and CO2 in atmospheric airs compared to those in alveolar air is ρO2 ρCO2",
+    "options": {
+      "a": "Higher Lower",
+      "b": "Higher Higher",
+      "c": "Lower Lower",
+      "d": "Lower Higher"
+    },
+    "answer_letter": "a",
+    "answer_text": "Higher Lower",
+    "explanation": "Partial pressure of O2 is higher in atmosphere as compared to the alveolar air. Due to this pressure gradient, O2 goes inside the body and same phenomena happens in case of CO2 but in opposite direction",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 140,
+    "stem": "Right lung of rabbit is divided into",
+    "options": {
+      "a": "Four lobes",
+      "b": "Two lobes",
+      "c": "Six lobes",
+      "d": "Eight lobes"
+    },
+    "answer_letter": "a",
+    "answer_text": "Four lobes",
+    "explanation": "Right lung of rabbit is divided into four lobes namely the anterior azygous, right anterior, right posterior and posterior azygous.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 141,
+    "stem": "Transport of CO2 by the blood is primarily dependent upon",
+    "options": {
+      "a": "Solubility of CO2 in blood",
+      "b": "Carbonic anhydrase",
+      "c": "Binding of haemoglobin to CO2",
+      "d": "Binding of haemoglobin to O2"
+    },
+    "answer_letter": "b",
+    "answer_text": "Carbonic anhydrase",
+    "explanation": "CO2 Transport Transport of CO2 by blood is much easier than oxygen due to high solubility of CO2. About 7% of CO2 is transported dissolved in plasma, 23% loosely bind with the haemoglobin and forms bicarbonates and about 70% of CO2 reacts with water to form carbonic acid in erythrocytes in the presence of enzyme carbonic anhydrase. The carbonic acid (H2CO3) dissociates into H+ and HCO3 - ions CO2 + H2O Carbonic Anhydrase → H2CO3 ⇌ HCO3 - + H+",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 142,
+    "stem": "The alveoli of lungs are lined by",
+    "options": {
+      "a": "Simple epithelium",
+      "b": "Squamous epithelium",
+      "c": "Cuboidal epithelium",
+      "d": "Columnar epithelium"
+    },
+    "answer_letter": "b",
+    "answer_text": "Squamous epithelium",
+    "explanation": "Alveoli represents the ultimate structural and physiological units of lung. The wall of alveoli consists of two types of alveolar epithelial cells. Type-I alveolar cells are the predominate squamous epithelial cells. Type-II alveolar cells are scattered among Squamous cells.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 143,
+    "stem": "A muscular transverse partition in mammals that separates thorax from abdomen is called",
+    "options": {
+      "a": "Diaphragm",
+      "b": "Pharynx",
+      "c": "Stomach",
+      "d": "Duodenum"
+    },
+    "answer_letter": "a",
+    "answer_text": "Diaphragm",
+    "explanation": null,
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 144,
+    "stem": "Carbon dioxide (CO2) is released during",
+    "options": {
+      "a": "Catabolic reactions",
+      "b": "Anabolic reactions",
+      "c": "Amphibolic reactions",
+      "d": "All of the above"
+    },
+    "answer_letter": "a",
+    "answer_text": "Catabolic reactions",
+    "explanation": "CO2 (carbon dioxide) is released during the catabolic reactions",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 145,
+    "stem": "Respiratory or exchange part of the respiratory system comprises",
+    "options": {
+      "a": "Lungs and pleural membrane",
+      "b": "Alveoli and their ducts",
+      "c": "Bronchus and their protecting covering",
+      "d": "Diaphragm and alveoli"
+    },
+    "answer_letter": "b",
+    "answer_text": "Alveoli and their ducts",
+    "explanation": "Alveoli and their ducts. Respiratory System Conducting Portion Respiratory Portion The conducting portion provides a passage for the air. It conditions the incoming air by warming, moistening and cleaning it. It consists of nasopharynx, larynx, trahea, bronchi, bronchioles and terminal bronchioles The respiratory portion consisting bronchioles, alveolar ducts and alveolar sacs, serves to get rid the body of CO2 and pick up oxygen. This system is derived from the endoderm",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 146,
+    "stem": "The solubility of CO2 in the blood is",
+    "options": {
+      "a": "10-15 times higher than that of O2",
+      "b": "20-25 times higher than that of O2",
+      "c": "Slightly higher than that of O2",
+      "d": "Slightly lower than that of O2"
+    },
+    "answer_letter": "b",
+    "answer_text": "20-25 times higher than that of O2",
+    "explanation": "The solubility of CO2 is 20-25 times higher than that of O2. The amount of CO2 that can diffuse through the diffusion membrane per unit difference in partial pressure is much higher as compared to that of O2",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 147,
+    "stem": "I. Increased partial pressure of O2 II. Increased partial pressure of CO2 III. Increased partial pressure of H+ IV. Decreased partial pressure of O2 All the above situations favours the dissociation of oxyhaemoglobin except",
+    "options": {
+      "a": "I and II",
+      "b": "II and III",
+      "c": "I and IV",
+      "d": "Only I"
+    },
+    "answer_letter": "d",
+    "answer_text": "Only I",
+    "explanation": "High pressure of O2 increases the oxygenation of haemoglobin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 148,
+    "stem": "Haemoglobin of the human blood forms a stable complex compound with which of the following gas leading to death?",
+    "options": {
+      "a": "Oxygen",
+      "b": "Carbon dioxide",
+      "c": "Carbon monoxide",
+      "d": "Nitrogen"
+    },
+    "answer_letter": "c",
+    "answer_text": "Carbon monoxide",
+    "explanation": "98.5% of O2 is transported by blood with the help of haemoglobin. The molecule of haemoglobin has 250 times more affinity with CO as compare to O2 and thus, prevent O2 transport which leads to death.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 149,
+    "stem": "Among vertebrates, ...A... use gills whereas reptiles, birds and mammals respire through the ...B... . Amphibians like frogs can respire through ...C... also. Mammals have a well adapted respiratory system Select appropriate choice for the blanks A, B and C to complete the given NCERT statement",
+    "options": {
+      "a": "A-fishes, B-lungs, C-gills",
+      "b": "A-fishes, B-lungs, C-dry skin",
+      "c": "A-fishes, B-lungs, C-moist skin",
+      "d": "A-mammals, B-gills, C-moist skin"
+    },
+    "answer_letter": "c",
+    "answer_text": "A-fishes, B-lungs, C-moist skin",
+    "explanation": "A-fishes, B-lungs, C-moist skin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 150,
+    "stem": "Friction on the lungs surface reduces by",
+    "options": {
+      "a": "Double layered pleura",
+      "b": "Single layered pleura",
+      "c": "Ribs covering lungs",
+      "d": "Mucous membrane surrounding the lungs"
+    },
+    "answer_letter": "a",
+    "answer_text": "Double layered pleura",
+    "explanation": "Humans have two lungs, which are covered by a double membrane called pleura, with pleural fluid between them. Pleural fluid reduces the friction on the lung surface. The outer pleural membrane is in close contact with the thoracic lining whereas the inner pleural membrane is in the contact with the lung surface",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 151,
+    "stem": "Which of the following statements are true/false? V. The blood transports carbon dioxide comparatively easily because of its highest solubility. VI. Approximately 8.9% of carbon dioxide is transported being dissolved in the plasma of blood. VII. The carbon dioxide produced by the tissues, diffuses passively into the blood stream and passes into red blood corpuscles and react with water to form H2CO3. VIII. The oxyhaemoglobin (HbO2) of the erythrocytes is basic. IX. The chloride ions diffuse from plasma into the erythrocytes to maintain ionic balance.",
+    "options": {
+      "a": "I, III and V are true , II and IV are false",
+      "b": "I, III and V are false, II and IV are true",
+      "c": "I, II and IV are true, III and V are false",
+      "d": "I, II and IV are false, III and V are true"
+    },
+    "answer_letter": "a",
+    "answer_text": "I, III and V are true , II and IV are false",
+    "explanation": "CO2 transport in blood : Transport of CO2 by blood is must easier/simple than that of O2 due to high solubility of CO2 in water. Most of the CO2, i. e., 70% of CO2 is transported as bicarbonate (HCO3 -) in blood. 23% as carbaminohaemoglobin (HbCO2) and 7% of CO2 is dissolved in the plasma. CO2 produced by the tissues, diffuses passively into the blood plasma and reacts with water forming carbonic acid. The reaction occurs very rapidly inside RBCs because of the presence of enzyme carbonic anhydrase. Chloride shift : To maintain electro-chemical neutrality of plasma many chloride ions diffuse from plasma into RBCs and bicarbonates pass out. The chloride content of RBCs increases when oxygenated blood becomes deoxygenated. This is termed as chloride shift or Hamburger shift. Haldane's effect : Oxygenated blood behaves as strong acid. More and more oxyhaemoglobin is formed in lungs, which releases H+ , i. e., increasing the acidity of blood. This H+ combines with bicarbonate forming carbonic acid and soon dissociates.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 152,
+    "stem": "Air entering the lungs is",
+    "options": {
+      "a": "Warm and filtered",
+      "b": "Contains only oxygen",
+      "c": "Cool and filtered",
+      "d": "Enriched with CO2 and NO2"
+    },
+    "answer_letter": "a",
+    "answer_text": "Warm and filtered",
+    "explanation": "Air entering the lungs is warm and filtered. Nasal Cavity It is the first part of the respiratory system. It opens to the exterior through nostrils. The small hairs present in the cavity helps to filter the particles of dust and other foreign matter. The air in the nasal cavity gets warmed (because nasal cavity has very good blood supply) and moistened before it enters to the lungs",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 153,
+    "stem": "Shifting of the curve to right takes place in the case",
+    "options": {
+      "a": "Raise in ρCO2",
+      "b": "Fall in pH",
+      "c": "Raise in temperature",
+      "d": "All of these"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of these",
+    "explanation": "The relationship between the ρO2 and the percent saturation of haemoglobin when represented on a graph is called as oxygen haemoglobin dissociation curve. It is sigmoid in shape. Rise in ρCO2, H+ ions (fall in pH), temperature and diphosphoglyceric acid shifts the HbO2 dissociation curve to the right. (As more O2 dissociate from the oxyhaemoglobin)",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 154,
+    "stem": "Hiccup occurs due to",
+    "options": {
+      "a": "Contraction of the air passage",
+      "b": "Contraction of the diaphragm",
+      "c": "Extension of the abdomen",
+      "d": "Extension of the lungs"
+    },
+    "answer_letter": "b",
+    "answer_text": "Contraction of the diaphragm",
+    "explanation": "Hiccups occurs due to spasmodic contraction of diaphragm (possible due to the irritation of phrenic nerve which controls the diaphragm)",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 155,
+    "stem": "CO2 dissociates in alveoli from carbohaemoglobin when",
+    "options": {
+      "a": "ρO2 = low, ρCO2 = high",
+      "b": "ρO2 = high, ρCO2 = high",
+      "c": "ρO2 = low, ρCO2 = low",
+      "d": "ρO2 = high, ρCO2 = low"
+    },
+    "answer_letter": "d",
+    "answer_text": "ρO2 = high, ρCO2 = low",
+    "explanation": "Carbohaemoglobin dissociates in the alveoli, where there is high O2 partial pressure and low ρCO2. Due to the pressure gradient, CO2 dissociates from the haemoglobin and O2 combines to from oxyhaemoglobin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 156,
+    "stem": "Oxyhaemoglobin in the blood is formed when",
+    "options": {
+      "a": "O2 binds with WBC",
+      "b": "O2 binds with RBC",
+      "c": "O2 binds with Iron",
+      "d": "O2 binds with plasma"
+    },
+    "answer_letter": "b",
+    "answer_text": "O2 binds with RBC",
+    "explanation": "O2 binds with RBC Haemoglobin is a red coloured iron containing pigment, present in the RBCs. O2 binds with haemoglobin in reversible manner to from oxyhaemoglobin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 157,
+    "stem": "The partial pressure of O2 is the highest in",
+    "options": {
+      "a": "Alveoli",
+      "b": "Bronchi",
+      "c": "Trachea",
+      "d": "Tissues"
+    },
+    "answer_letter": "a",
+    "answer_text": "Alveoli",
+    "explanation": "Partial pressure of respiratory gases in-mm Hg Respir atory gases Inspired air on atmos pheric air Alveolar air Deoxy genated blood Oxyge nated blood Expired air Tissue cells ρO2 ρCO2 158 0.3 100 40 40 45 95 40 116 32 40 45",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 158,
+    "stem": "The vital capacity of human lung is equal to",
+    "options": {
+      "a": "500 mL",
+      "b": "4600 mL",
+      "c": "5800 mL",
+      "d": "2300 mL"
+    },
+    "answer_letter": "b",
+    "answer_text": "4600 mL",
+    "explanation": "Vital Capacity (VC) = IRV + TV + ERV = 3000 + 500 + 1100 = 4600 mL",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 159,
+    "stem": "Oxygen dissociation curve is",
+    "options": {
+      "a": "Sigmoid",
+      "b": "Parabolic",
+      "c": "Hyperbolic",
+      "d": "Straight line"
+    },
+    "answer_letter": "a",
+    "answer_text": "Sigmoid",
+    "explanation": "When a graph is plotted between percent saturation of haemoglobin and oxygen tension, a curve is obtained which is termed as O2 - Hb dissociation curve. Oxygen-haemoglobin dissociation curve is sigmoid or S-shaped.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 160,
+    "stem": "Which one is the cofactor of carbonic anhydrase?",
+    "options": {
+      "a": "Iron",
+      "b": "Zinc",
+      "c": "Copper",
+      "d": "Magnesium"
+    },
+    "answer_letter": "b",
+    "answer_text": "Zinc",
+    "explanation": "Carbonic anhydrase is an enzyme that accelerates the reaction between carbon dioxide and water to form carbonic acid in the RBCs. Zinc acts as cofactor of carbonic anhydrase.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 161,
+    "stem": "Haemoglobin is the red coloured iron containing pigment which is present in",
+    "options": {
+      "a": "WBC",
+      "b": "RBC",
+      "c": "Platelets",
+      "d": "Tissue"
+    },
+    "answer_letter": "b",
+    "answer_text": "RBC",
+    "explanation": "Haemoglobin is a red coloured iron containing pigment, present in the RBCs. O2 binds with haemoglobin in reversible manner to from oxyhaemoglobin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 162,
+    "stem": "The area of inner surface of bronchiole is",
+    "options": {
+      "a": "1 m2",
+      "b": "10 m2",
+      "c": "100 m2",
+      "d": "1000 m2"
+    },
+    "answer_letter": "c",
+    "answer_text": "100 m2",
+    "explanation": "There are as many as 750 million of alveoli in both the lungs of adult man, which provide about 100 sq metre surface area or respiration.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 163,
+    "stem": "Diffusion membrane is made up of",
+    "options": {
+      "a": "Thin squamous epithelium of alveoli",
+      "b": "Endothelium of alveolar capillaries",
+      "c": "Basement substance in between the two mentioned above",
+      "d": "All of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of the above",
+    "explanation": "Diffusion membrane is made up of three layers (i) Thin sequamous epithelium of alveoli. (ii) Endothelium of alveolar capillaries. (iii) Basement substance in between the squamous in epithelium of alveoli and endothelium of alveolar capillaries",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 164,
+    "stem": "Primary site of the gaseous exchange in humans is",
+    "options": {
+      "a": "Lungs",
+      "b": "Alveoli",
+      "c": "Bronchus",
+      "d": "Diaphragm"
+    },
+    "answer_letter": "b",
+    "answer_text": "Alveoli",
+    "explanation": "Alveoli are the primary site of exchange of gases. Exchange of gases also occur between the blood and tissue. O2 and CO2 are exchanged in these sites by simple diffusion, mainly based on pressure concentration gradient",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 165,
+    "stem": "What is the function of region labelled as ‘A' in the given diagram?",
+    "options": {
+      "a": "Passage to lungs",
+      "b": "Connection of larynx",
+      "c": "Sound producing",
+      "d": "Warm providing"
+    },
+    "answer_letter": "c",
+    "answer_text": "Sound producing",
+    "explanation": "Larynx is present on tip of trachea and is made up of cartilages. It is a short tubular chamber and opens into the laryngopharynx by a slit-like aperture called glottis. It is more prominent in male than female due to male hormones. Inside the larynx, vocal cords are present. Sound is produced by true vocal cords.",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 166,
+    "stem": "Carbon dioxide is transported in blood in the form of",
+    "options": {
+      "a": "Haemoglobin",
+      "b": "Oxyhaemoglobin",
+      "c": "Carbonate",
+      "d": "Bicarbonate"
+    },
+    "answer_letter": "d",
+    "answer_text": "Bicarbonate",
+    "explanation": "About 7% of carbon dioxide is transported as dissolved in plasma, 23% as carbaminohaemoglobin and 70% as bicarbonates. Most of the carbon dioxide that dissolved in blood plasma reacts with water to form carbonic acid. All carbonic acid of RBCs dissociates into hydrogen and bicarbonate ions, that bicarbonate ions diffuse from RBCs to blood plasma.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 167,
+    "stem": "Pleural membrane is covering of",
+    "options": {
+      "a": "Heart",
+      "b": "Lung",
+      "c": "Liver",
+      "d": "All of these"
+    },
+    "answer_letter": "b",
+    "answer_text": "Lung",
+    "explanation": "Each lung is enclosed in two membranes called pleurae (sing. Pleura).",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 168,
+    "stem": "Among of CO2 in expired air is about",
+    "options": {
+      "a": "0.04%",
+      "b": "0.03%",
+      "c": "4.5%",
+      "d": "2.1%"
+    },
+    "answer_letter": "c",
+    "answer_text": "4.5%",
+    "explanation": "Amount of CO2 in expired air is 4.4%. The air we breathe in contains about 0.04% CO2. The air we breathe out contains about 4% CO2. In other words, exhaled air contains about 100 times the concentration of CO2 that inhaled air does.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 169,
+    "stem": "Dissociation curve of haemoglobin is",
+    "options": {
+      "a": "Sigmoid",
+      "b": "Parabolic",
+      "c": "Straight line",
+      "d": "Hyperbolic"
+    },
+    "answer_letter": "a",
+    "answer_text": "Sigmoid",
+    "explanation": "Dissociation curve of haemoglobin shows oxygen tension and % saturation of haemoglobin with oxygen. Normally dissociation curve is sigmoid or S-shaped.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 170,
+    "stem": "Given below are four matchings of an animal and its kind of respiratory organ I.Silver fish – Trachea II.Scorpion – Book lung III.Sea squirt – Pharyngeal gills IV.Dolphin - Skin The correct matchings are",
+    "options": {
+      "a": "II and IV",
+      "b": "III and IV",
+      "c": "I and IV",
+      "d": "I, II and III"
+    },
+    "answer_letter": "d",
+    "answer_text": "I, II and III",
+    "explanation": "Dolphins are aquatic mammals which breath by lungs.",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 171,
+    "stem": "Why carbon monoxide (CO) poisonous for man?",
+    "options": {
+      "a": "It affects the nerves of the lungs",
+      "b": "It affects the diaphragm and intercostals muscles",
+      "c": "It reacts with oxygen reducing percentage of oxygen in air",
+      "d": "Haemoglobin combines with carbon monoxide instead of oxygen and the product cannot dissociate"
+    },
+    "answer_letter": "d",
+    "answer_text": "Haemoglobin combines with carbon monoxide instead of oxygen and the product cannot dissociate",
+    "explanation": "If a person respires in air containing normal amount of oxygen (21%) and small amount of carbon monoxide, he suffers from suffocation because haemoglobin combines with carbon monoxide to form a stable compound. The affinity of haemoglobin to carbon monoxide is about 250 times more than for oxygen. 0.1% of carbon monoxide blocks 50% Hb of the body due to which the oxygen carrying capacity of blood is decreased. This is called hypoxia.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 172,
+    "stem": "Identify the type of pulmonary volume/capacity on the basis of quantity of air present in the lungs given below. (Refer NCERT) I. ~ 1100 mL – 1200 mL II. ~ 500 mL III. ~ 5000 mL – 6000 mL Choose the correct option",
+    "options": {
+      "a": "I – VC, II – FRC, III – RV",
+      "b": "I – RV, II – TV, III – TLC",
+      "c": "I – EC, II – IC, III – RV",
+      "d": "I – TV, II – IRV, III - ERV"
+    },
+    "answer_letter": "b",
+    "answer_text": "I – RV, II – TV, III – TLC",
+    "explanation": "I. Residual volume II. Tidal volume III. Total lung capacity",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 173,
+    "stem": "Approximate volume of air a healthy man can expire or inspire per minute is",
+    "options": {
+      "a": "5000 to 6000 mL",
+      "b": "6000 to 7000 mL",
+      "c": "6000 to 8000 mL",
+      "d": "7000 to 9000 mL"
+    },
+    "answer_letter": "c",
+    "answer_text": "6000 to 8000 mL",
+    "explanation": "A healthy man can inspire or expire approximately 6000 to 8000 mL of air per minute",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 174,
+    "stem": "Which one of the following has the smallest diameter?",
+    "options": {
+      "a": "Right primary bronchus",
+      "b": "Left primary bronchus",
+      "c": "Trachea",
+      "d": "Respiratory bronchiole"
+    },
+    "answer_letter": "d",
+    "answer_text": "Respiratory bronchiole",
+    "explanation": null,
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 175,
+    "stem": "Identify A, B, C, D and E in the given diagram of human respiratory system Choose the correct option",
+    "options": {
+      "a": "A-Epiglottis, B-Trachea, C-Glottis, D-Diaphragm, E-Bronchiole",
+      "b": "A-Glottis, B-Trachea, C-Bronchus, D-Diaphragm, E-Bronchiole",
+      "c": "A-Adams apple, B-Trachea, C-Bronchus, D-Diaphragm, E-Bronchiole",
+      "d": "A-Epiglottis, B-Trachea, C-Bronchus, D-Diaphragm, E-Bronchiole"
+    },
+    "answer_letter": "d",
+    "answer_text": "A-Epiglottis, B-Trachea, C-Bronchus, D-Diaphragm, E-Bronchiole",
+    "explanation": "A-Epiglottis, B-Trachea, C-Bronchus, D- Diaphragm, E-Bronchiole. Pair of external nostrils opens above the upper lips, which leads to nasal passage. It opens into the nasopharynx. Nasopharynx opens through the glottis of the larynx region into the trachea. Trachea is a straight tube extending upto mid- thoracic cavity, which divides at the right and left bronchi. Each bronchi undergoes repeated division to form secondary and tertiary bronchi and bronchioles ending up in very thin terminal bronchioles, which gives rise to a number of very thin, irregular walled, vascularized bag like structure called alveoli",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 176,
+    "stem": "Identify the correct statement with reference to transport of respiratory gases by blood?",
+    "options": {
+      "a": "Haemoglobin is necessary for transport of carbon dioxide and carbonic anhydrase for transport of oxygen",
+      "b": "Haemoglobin is necessary for transport of oxygen and carbonic anhydrase for transport of carbon dioxide",
+      "c": "Only oxygen is transported by blood",
+      "d": "Only carbon dioxide is transported by blood"
+    },
+    "answer_letter": "b",
+    "answer_text": "Haemoglobin is necessary for transport of oxygen and carbonic anhydrase for transport of carbon dioxide",
+    "explanation": "Transportation of oxygen from lungs to body tissues and of CO2 from tissues to the lungs is vital role of blood. Transport of carbon dioxide : Most of the CO2 that dissolves in blood plasma reacts with water to form carbonic acid : CO2 + H2O → H2CO3 An enzyme carbonic anhydrase present in RBCs, which accelerates the carbonic acid formation about 5000 times. About 70% of the CO2 received by blood from the tissue immediately enter into RBCs and hydrated to carbonic acid. All carbonic acid of RBCs dissociates into hydrogen and bicarbonate ions (H+ and HCO3 -). The H+ mostly combine with haemoglobin for keeping the pH of blood (7.4) in steady state, whereas the bicarbonate ion diffuse from RBCs into the plasma. To maintain electrostatic neutrality of plasma many chloride ions in turn diffuse from plasma into RBCs. This is termed chloride or Hamburger shift.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 177,
+    "stem": "When the body is rapidly oxidizing fats, excess ketone bodies accumulate resulting in",
+    "options": {
+      "a": "Pyruvic acid",
+      "b": "Lactic acid",
+      "c": "Ketoacidosis",
+      "d": "ATP"
+    },
+    "answer_letter": "c",
+    "answer_text": "Ketoacidosis",
+    "explanation": "Ketoacidosis is a type of metabolic acidosis, which is caused by high concentrations of ketone bodies, formed by the breakdown of fatty acids and the deamination of amino acids.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 178,
+    "stem": "Oxygen (O2) is utilised by an organism to",
+    "options": {
+      "a": "Directly breakdown the nutrient molecules",
+      "b": "Indirectly breakdown the nutrient molecules",
+      "c": "Obtain nourishment from the food",
+      "d": "Burn the organic compounds indirectly"
+    },
+    "answer_letter": "b",
+    "answer_text": "Indirectly breakdown the nutrient molecules",
+    "explanation": "Oxygen (O2) is utilised by the living entities to indirectly break down the nutrients like glucose, to derive energy for performing various activities, etc. CO2 (carbon dioxide) which is a harmful gas, releases during the catabolic reactions. It is therefore, evident that O2 has to be continuously provided to the cells and CO2 produced by the cells have to be released out",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 179,
+    "stem": "Which of the following statements are not correct? I. Diffusion membrane is made up of 3 layers II. Solubility of CO2 in blood is higher than O2 by 25 times III. Breathing volumes are estimated by spirometer IV. High H+ in blood favours oxygen dissociation Choose the correct option",
+    "options": {
+      "a": "I and III",
+      "b": "III and IV",
+      "c": "I and IV",
+      "d": "None of these"
+    },
+    "answer_letter": "d",
+    "answer_text": "None of these",
+    "explanation": "Correct statements are I. Diffusion membrane is made-up of the three layers II. Solubility of CO2 in blood is higher than O2 by 25 times III. Breathing volumes are estimated by spirometer IV. High H+ in blood favours oxygen dissociation",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 180,
+    "stem": "After deep inspiration, capacity of maximum expiration of lung is called",
+    "options": {
+      "a": "Total lung capacity",
+      "b": "Functional residual capacity",
+      "c": "Vital capacity",
+      "d": "Inspiratory capacity"
+    },
+    "answer_letter": "c",
+    "answer_text": "Vital capacity",
+    "explanation": "Vital capacity is the largest possible expiration after largest possible inspiration. Vital Capacity (VC) = IRV + TV + ERV = 3000 + 500 + 1100 =4600mL",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 181,
+    "stem": "After a deep inspiration and maximum expiration, the capacity of lungs is known as",
+    "options": {
+      "a": "Vital capacity",
+      "b": "Tidal volume",
+      "c": "IRV",
+      "d": "ERV"
+    },
+    "answer_letter": "a",
+    "answer_text": "Vital capacity",
+    "explanation": "Vital capacity is the amount of air, which one can inhale and exhale with maximum effort.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 182,
+    "stem": "Pick the correct statement.",
+    "options": {
+      "a": "The contraction of internal intercostal muscles lifts up the ribs",
+      "b": "The RBCs transport oxygen only",
+      "c": "The thoracic cavity is anatomically an air tight chamber",
+      "d": "Healthy man can inspire approximately 500 mL of air per minute"
+    },
+    "answer_letter": "c",
+    "answer_text": "The thoracic cavity is anatomically an air tight chamber",
+    "explanation": null,
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 183,
+    "stem": "Almost same pO2 in humans is found in",
+    "options": {
+      "a": "Alveoli and tissues",
+      "b": "Oxygenated blood and deoxygenated blood",
+      "c": "Alveoli and oxygenated blood",
+      "d": "Alveoli and deoxygenated blood"
+    },
+    "answer_letter": "c",
+    "answer_text": "Alveoli and oxygenated blood",
+    "explanation": "Partial pressure of O2 in alveoli and oxygenated blood are almost same. Alveoli has 104 mm of Hg, whereas oxygenated blood has 95 mm of Hg. Percentage of gases in different parts of body Air Oxygen% Carbon Nitrogen Water dioxide % % vapours Inhaled Air 20.84 0.03-0.04 79 Variable Alveolar Air 13.1 5.3 79 Saturated Exhaled Air 15.7 4.0 79.7 Saturated",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 184,
+    "stem": "Tobacco smoke contains carbon monoxide, which",
+    "options": {
+      "a": "Reduces the oxygen-carrying capacity of blood",
+      "b": "Causes gastric ulcers",
+      "c": "Raises blood pressure",
+      "d": "Is carcinogenic"
+    },
+    "answer_letter": "a",
+    "answer_text": "Reduces the oxygen-carrying capacity of blood",
+    "explanation": "Carbon monoxide has higher affinity to combine with haemoglobin of blood than oxygen. Tobacco smoke also contains carbon monoxide, so it reduces the oxygen carrying capacity of blood.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 185,
+    "stem": "Which of the following diseases are occupational respiratory disorders?",
+    "options": {
+      "a": "Silicosis, fibrosis and asbestosis",
+      "b": "Emphysema and mountain sickness",
+      "c": "Asthma and emphysema",
+      "d": "Asthma and AIDS"
+    },
+    "answer_letter": "a",
+    "answer_text": "Silicosis, fibrosis and asbestosis",
+    "explanation": "Occupational Respiratory Disorders In certain industries, especially those involving grinding or stone breaking, so much dust is produced. In that condition, the respiratory diseases like, silicosis, fibrosis and asbestoses occurs. Long exposure can give rise to inflammation leading to fibrosis and thus, causing serious lung damage",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 186,
+    "stem": "In humans, exchange of gases occurs",
+    "options": {
+      "a": "By diffusion",
+      "b": "Between blood and tissue",
+      "c": "Between alveoli and pulmonary blood capillary",
+      "d": "All of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of the above",
+    "explanation": "All of these. Alveoli are the primary site of exchange of gases. Exchange of gases also occur between the blood and tissue. O2 and CO2 are exchanged in these sites by simple diffusion, mainly based on pressure concentration gradient Pressure/Concentration gradient, solubility of gases as well as the thickness of the membranes involved in diffusion are some important factors that affects the rate of diffusion",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 187,
+    "stem": null,
+    "options": {
+      "a": "The H+ released from carbonic acid combines with haemoglobin to form haemoglobinic acid",
+      "b": "Oxyhaemoglobin of erythrocytes is alkaline",
+      "c": "More than 70% of carbon dioxide is transferred from tissues to the lungs in the form of carbamino compounds",
+      "d": "In a healthy person, the haemoglobin content is more than 25 gm per 100 mL"
+    },
+    "answer_letter": "a",
+    "answer_text": null,
+    "explanation": "Haemoglobinic acid is a very weak acid formed inside the red blood cells when hydrogen ions produced by the dissociation of carbonic acid combine with the haemoglobin.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": false,
+    "usable": false
+  },
+  {
+    "number": 188,
+    "stem": "The diagram represents the human larynx. Choose the correct combination of labeling from the options given.",
+    "options": {
+      "a": "A – larynx B – parathyroid C- tracheal cartilage D – trachea",
+      "b": "A – nasolarynx B - thyroid C- tracheal cartilage D - trachea",
+      "c": "A - trachea B - thyroid C - bronchiole D – tracheal cartilage",
+      "d": "A – epiglottis B – thyroid C – tracheal cartilage D - trachea"
+    },
+    "answer_letter": "d",
+    "answer_text": "A – epiglottis B – thyroid C – tracheal cartilage D - trachea",
+    "explanation": "A – Epiglottis B – Thyroid gland C – Tracheal cartilage D - Trachea",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 189,
+    "stem": "Additional muscles in the ...... impacts the ability of humans to increase the strength of inspiration and expiration Complete the given NCERT statement with an appropriate option",
+    "options": {
+      "a": "Chest",
+      "b": "Diaphragm",
+      "c": "Abdomen",
+      "d": "Lungs"
+    },
+    "answer_letter": "c",
+    "answer_text": "Abdomen",
+    "explanation": "We can voluntarily take deep breath by an effort. In the process of deep inspiration, chest distention is brought about by the external intercostal muscles and the abdominal muscles",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 190,
+    "stem": "Exhalation is the process of expulsion of air through respiratory tract. Which of the following figure does illustrate the process of exhalation?",
+    "options": {
+      "a": "",
+      "b": "",
+      "c": "",
+      "d": ""
+    },
+    "answer_letter": "a",
+    "answer_text": null,
+    "explanation": "Given diagram A clearly indicates that (i) ribs going downward (ii) diaphragm contract or going upward These two sign indicates that the diagram A depicts the process of expiration",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": false,
+    "usable": false
+  },
+  {
+    "number": 191,
+    "stem": "Under normal conditions, what amount of O2 is delivered by 100 mL of the oxygenated blood?",
+    "options": {
+      "a": "5 mL",
+      "b": "4 mL",
+      "c": "3 mL",
+      "d": "2 mL"
+    },
+    "answer_letter": "a",
+    "answer_text": "5 mL",
+    "explanation": "Under the normal physiological conditions, 100 mL of the oxygenated blood can deliver around 5 mL O2 to the body",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 192,
+    "stem": "ρCO2 is higher in tissues due to",
+    "options": {
+      "a": "Anabolism",
+      "b": "Catabolism",
+      "c": "Building up of carbohydrates",
+      "d": "Building up of proteins"
+    },
+    "answer_letter": "b",
+    "answer_text": "Catabolism",
+    "explanation": "In the tissues, where partial pressure of CO2 is high due to catabolism, CO2 diffuses into blood (RBCs and plasma) and forms HCO3 - and H+. At the alveolar site, where ρCO2 is low, the reaction proceeds in the opposite direction, leading to the formation of H2O and CO2. Thus, CO2 gets trapped as bicarbonate at the tissue level and transported to the alveoli and released as CO2",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 193,
+    "stem": "During inspiration, the diaphragm",
+    "options": {
+      "a": "Expands",
+      "b": "Shows no change",
+      "c": "Contracts and flattens",
+      "d": "Relaxes to become dome-shaped"
+    },
+    "answer_letter": "c",
+    "answer_text": "Contracts and flattens",
+    "explanation": "Periodically, filling the lung with atmospheric air and then emptying, is called breathing or ventilation of lungs. Breathing in is called inspiration or inhalation and breathing out is called expiration or exhalation. During inhalation or inspiration, the diaphragm contracts putting backwards by partial flattening and increase the thoracic cavity lengthwise.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 194,
+    "stem": "During expiration, the diaphragm becomes",
+    "options": {
+      "a": "Normal",
+      "b": "Flattened",
+      "c": "Dome-shaped",
+      "d": "Oblique"
+    },
+    "answer_letter": "c",
+    "answer_text": "Dome-shaped",
+    "explanation": "Expiration is a process by which CO2 is expelled out from the lungs. Muscle fibres of the diaphragm relax make it convex, and decreasing the volume of thoracic cavity.",
+    "needs_figure": false,
+    "duplicate": true,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 195,
+    "stem": "Severe Acute Respiratory Syndrome (SARS)",
+    "options": {
+      "a": "Is caused by a variant of Pneumococcus pneumoniae",
+      "b": "Is caused by a variant of the common cold virus (corona virus)",
+      "c": "Is an acute form of asthma",
+      "d": "Affects non-vegetarians much faster than vegetarians"
+    },
+    "answer_letter": "b",
+    "answer_text": "Is caused by a variant of the common cold virus (corona virus)",
+    "explanation": "SARS (Severe Acute Respiratory Syndrome) spread recently in China, Hong Kong and Singapore. It is a viral disease caused by Paramyxo virus. Paramyxo virus of SARS is related to corona virus family (corona virus causes common cold).",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 196,
+    "stem": "About 1200 mL of air is always known to remain inside the human lungs. It is described as",
+    "options": {
+      "a": "Inspiratory reserve volume",
+      "b": "Expiratory reserve volume",
+      "c": "Residual volume",
+      "d": "Tidal volume"
+    },
+    "answer_letter": "c",
+    "answer_text": "Residual volume",
+    "explanation": "Residual Volume (RV) is the volume of air present in lungs even after a forcible expiration, averaging about 1200 mL.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 197,
+    "stem": "Respiratory centre is present in",
+    "options": {
+      "a": "Cerebellum",
+      "b": "Cerebrum",
+      "c": "Medulla oblongata",
+      "d": "Hypothalamus"
+    },
+    "answer_letter": "c",
+    "answer_text": "Medulla oblongata",
+    "explanation": "Brain's Part Control/Function Cerebellum Coordination of muscular movement Cerebrum Voluntary function Medulla oblongata Respiration Hypothalam -us Temperature",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 198,
+    "stem": "Exchange of gases in man takes place in",
+    "options": {
+      "a": "Trachea",
+      "b": "Bronchus",
+      "c": "Alveoli",
+      "d": "All of these"
+    },
+    "answer_letter": "c",
+    "answer_text": "Alveoli",
+    "explanation": "In alveoli, exchange of gases takes place in man.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 199,
+    "stem": "Which one of the following statements is incorrect?",
+    "options": {
+      "a": "The residual air in lungs slightly decreases the efficiency of respiration in mammals",
+      "b": "The presence of non-respiratory air sacs, increases the efficiency of respiration in birds",
+      "c": "In insects, circulating body fluids serve to distribute oxygen to tissues",
+      "d": "The principle of countercurrent flow facilitates efficient respiration in gills of fishes"
+    },
+    "answer_letter": "a",
+    "answer_text": "The residual air in lungs slightly decreases the efficiency of respiration in mammals",
+    "explanation": "Residual air is the air that remains in lungs after the most forceful expiration. It is about 1200 mL. As the residual air remains in the lungs, therefore, it has no effect on respiration efficiency.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 200,
+    "stem": "Pressure of Systemic Systemic Arteries Cases Veins O2 40 mm kg 95 mm kg CO2 A B Choose the correct option for A and B to complete the given data",
+    "options": {
+      "a": "A-45 mm Hg; B-40 mm Hg",
+      "b": "A-45 mm Hg; B-45 mm Hg",
+      "c": "A-45 mm Hg; B-50 mm Hg",
+      "d": "A-45 mm Hg; B-55 mm Hg"
+    },
+    "answer_letter": "a",
+    "answer_text": "A-45 mm Hg; B-40 mm Hg",
+    "explanation": "A-45 mm, B-40 mm. Partial pressure of respiratory gases in-mm Hg Respir atory gases Inspired air on atmos pheric air Alveolar air Deoxy genated blood Oxyge nated blood Expired air Tissue cells ρO2 ρCO2 158 0.3 100 40 40 45 95 40 116 32 40 45",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 201,
+    "stem": "Larynx is present in between",
+    "options": {
+      "a": "Epiglottis and glottis",
+      "b": "Trachea and bronchiole",
+      "c": "Epiglottis and trachea",
+      "d": "Bronchus and epiglottis"
+    },
+    "answer_letter": "c",
+    "answer_text": "Epiglottis and trachea",
+    "explanation": "Larynx is present in between the epiglottis and trachea",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 202,
+    "stem": "Arrange the given steps of respiration in the sequence of event they occur I. Diffusion of gases, O2 and CO2 across the alveolar membrane II. Transport of gases by the blood III. Utilisation of O2 by the cells for catabolic reactions and the resultant release of CO2 IV. Pulmonary ventilation by which atmospheric air is drawn in and CO2 rich alveolar air is released out V. Diffusion of O2 and CO2 between the blood and tissue Choose the correct option",
+    "options": {
+      "a": "III → V → II → I → IV",
+      "b": "III → II → V → I → IV",
+      "c": "V → IV → III → II → I",
+      "d": "I → II → III → IV → V"
+    },
+    "answer_letter": "a",
+    "answer_text": "III → V → II → I → IV",
+    "explanation": "Major steps involving respiration are Step I Utilisation of O2 by cell for catabolic reactions Step II Diffusion of O2 and CO2 between blood and tissues Step III Transportation by blood Step IV Diffusion of gases (O2 and CO2) through alveolar membrane Step IV CO2 goes out and atmospheric air is drawn in",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 203,
+    "stem": "An ...A... in the pulmonary volume ...B... the intra pulmonary pressure to less than the atmospheric pressure which forces the air from ...C... to move into the lungs, i. e., ...D... Choose the correct options for the blanks A, B, C and D to complete the above statement with reference to NCERT textbook",
+    "options": {
+      "a": "A-increase, B-decrease, C-outside, D-expiration",
+      "b": "A-decrease, B-increase, C-outside, D-expiration",
+      "c": "A-decrease, B-increase, C-inside, D-inspiration",
+      "d": "A-increase, B-decrease, C-outside, D-inspiration"
+    },
+    "answer_letter": "d",
+    "answer_text": "A-increase, B-decrease, C-outside, D-inspiration",
+    "explanation": "A-increases, B-decreases, C-outside, D-inspiration",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 204,
+    "stem": "A spirometer cannot be used to measure",
+    "options": {
+      "a": "IC",
+      "b": "RV",
+      "c": "ERV",
+      "d": "IPV"
+    },
+    "answer_letter": "b",
+    "answer_text": "RV",
+    "explanation": "Residual volume remains in the lungs even after the forcible expiration. That's why, spirometer can't measure the volume of residual volume",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 205,
+    "stem": "Binding of CO2 to oxyhaemoglobin occurs when",
+    "options": {
+      "a": "ρCO2 is high and ρO2 is less in tissue",
+      "b": "ρCO2 is low and ρO2 is high in tissue",
+      "c": "ρCO2 is low and ρO2 is low in tissue",
+      "d": "ρCO2 is high and ρO2 is high in tissue"
+    },
+    "answer_letter": "a",
+    "answer_text": "ρCO2 is high and ρO2 is less in tissue",
+    "explanation": "When ρCO2 is high and ρO2 is low as in the tissues, more binding of CO2 occurs whereas when the ρCO2 is low and ρO2 is high as in the alveoli, dissociation of CO2 from carbamino haemoglobin takes place, i.e., CO2 which is bound to haemoglobin from the tissues is delivered to alveoli",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 206,
+    "stem": "Aerobic respiration involves I. external respiration II. transport of gases III. internal respiration IV. cellular respiration Choose the correct combination of options for the given statements",
+    "options": {
+      "a": "I, II and III",
+      "b": "II, III and IV",
+      "c": "I, III and IV",
+      "d": "All of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of the above",
+    "explanation": "Aerobic Respiration Cells utilise O2 from atmospheric air or from water to oxidise the nutrients. It involves (i) External Respiration Gaseous exchange of O2 and CO2 between the blood and air (or water) (ii) Transport of gases to tissues (iii) Internal Respiration Gaseous exchange between the blood and tissues (iv) Cellular Respiration Oxidation of nutrients in the cells and liberation of energy",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 207,
+    "stem": "CO2 is carried by haemoglobin is",
+    "options": {
+      "a": "Carboxy haemoglobin",
+      "b": "Carbamino haemoglobin",
+      "c": "Carbamido haemoglobin",
+      "d": "Deoxyhaemoglobin"
+    },
+    "answer_letter": "b",
+    "answer_text": "Carbamino haemoglobin",
+    "explanation": "CO2 is carried by haemoglobin as carbamino haemoglobin (about 20-25%). This binding is related to the partial pressure of CO2. ρO2 is a major factor, which could effect this binding",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 208,
+    "stem": "Partial pressure of the gas is the pressure contributed by",
+    "options": {
+      "a": "All gases in a mixture",
+      "b": "Individual gas in a mixture",
+      "c": "Pressure exerted by atmosphere on gases",
+      "d": "Atmosphere on O2 only"
+    },
+    "answer_letter": "b",
+    "answer_text": "Individual gas in a mixture",
+    "explanation": "Pressure contributed by the individual gas in a mixture of gases is called partial pressure and is represented as ρO2 for oxygen and ρCO2 for carbon dioxide",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 209,
+    "stem": "Which of the following structure is present inside the larynx of the respiratory system?",
+    "options": {
+      "a": "Glottis",
+      "b": "Epiglottis",
+      "c": "Vocal cords",
+      "d": "None of these"
+    },
+    "answer_letter": "c",
+    "answer_text": "Vocal cords",
+    "explanation": "Vocal cords Vocal cords are two pairs of folds of mucous membrane that extends into the lumen from the sides of larynx. Sound is produced by the vocal cords",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 210,
+    "stem": "Which of the following respiratory organs are present in spiders and scorpions?",
+    "options": {
+      "a": "Book lungs",
+      "b": "Gills",
+      "c": "Gill books",
+      "d": "Lungs"
+    },
+    "answer_letter": "a",
+    "answer_text": "Book lungs",
+    "explanation": "Book lungs are named so because their folds resemble the leaves in a book. In this, the exchange of gases takes place between the interlamellar spaces and the venous blood through the thin membranous walls of the lamellae.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 211,
+    "stem": "Nasopharynx opens through the ...A... of the larynx region into the ...B... Choose the correct option for A and B to complete the given NCERT statement",
+    "options": {
+      "a": "A-trachea, B-lungs",
+      "b": "A-trachea, B-glottis",
+      "c": "A-glottis, B-lungs",
+      "d": "A-glottis, B-trachea"
+    },
+    "answer_letter": "d",
+    "answer_text": "A-glottis, B-trachea",
+    "explanation": "A-glottis; B-trachea",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 212,
+    "stem": "When temperature decreases oxyhaemoglobin curve will become",
+    "options": {
+      "a": "More steep",
+      "b": "Straight",
+      "c": "Parabola",
+      "d": "All of these"
+    },
+    "answer_letter": "a",
+    "answer_text": "More steep",
+    "explanation": "The oxygen haemoglobin dissociation curve is sigmoid, which represents the relationship between oxygen concentration and percentage saturation of haemoglobin. The rise in temperature or fall in pH shifts the curve to the right, while at decreased temperature and rise in pH, the curve becomes more steep.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 213,
+    "stem": "Skin is an accessory organ of respiration in",
+    "options": {
+      "a": "Human",
+      "b": "Frog",
+      "c": "Rabbit",
+      "d": "Lizard BREATHING AND EXCHANGE OF GASES"
+    },
+    "answer_letter": "b",
+    "answer_text": "Frog",
+    "explanation": "Respiration by skin is called cutaneous respiration. Skin is an additional respiratory organ in amphibians, e. g., toads and frogs. n-gl.com",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  }
+]

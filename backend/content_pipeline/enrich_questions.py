@@ -56,10 +56,72 @@ CONCEPTS = {
         "bt-gmo-overview": "Genetically Modified Organisms — Overview",
         "bt-ethics-biosafety": "Ethical Issues and Biosafety",
     },
+    # Human Physiology unit (Class 11, Ch 14-19)
+    14: {
+        "resp-overview": "Breathing — Overview",
+        "resp-organs": "Respiratory Organs & Human Respiratory System",
+        "resp-breathing": "Mechanism of Breathing & Respiratory Volumes",
+        "resp-gas-exchange": "Exchange of Gases",
+        "resp-gas-transport": "Transport of Gases (O2 and CO2)",
+        "resp-regulation": "Regulation of Respiration",
+        "resp-disorders": "Disorders of the Respiratory System",
+    },
+    15: {
+        "circ-overview": "Body Fluids & Circulation — Overview",
+        "circ-blood": "Blood — Plasma & Formed Elements",
+        "circ-blood-groups": "Blood Groups (ABO and Rh)",
+        "circ-coagulation": "Coagulation of Blood",
+        "circ-lymph": "Lymph (Tissue Fluid)",
+        "circ-heart": "Human Circulatory System & the Heart",
+        "circ-cardiac-cycle": "Cardiac Cycle, Heart Sounds & ECG",
+        "circ-double": "Double Circulation",
+        "circ-regulation": "Regulation of Cardiac Activity",
+        "circ-disorders": "Disorders of the Circulatory System",
+    },
+    16: {
+        "exc-overview": "Excretion & Nitrogenous Wastes",
+        "exc-system": "Human Excretory System",
+        "exc-urine-formation": "Urine Formation",
+        "exc-tubule": "Function of the Tubules",
+        "exc-concentration": "Mechanism of Concentration of the Filtrate",
+        "exc-regulation": "Regulation of Kidney Function",
+        "exc-micturition": "Micturition",
+        "exc-other-organs": "Role of Other Organs in Excretion",
+        "exc-disorders": "Disorders of the Excretory System",
+    },
+    17: {
+        "loco-overview": "Locomotion & Movement — Types",
+        "loco-movement-types": "Types of Movement",
+        "loco-muscle": "Muscle & Contractile Proteins",
+        "loco-contraction": "Mechanism of Muscle Contraction",
+        "loco-skeleton": "Skeletal System",
+        "loco-joints": "Joints",
+        "loco-disorders": "Disorders of Muscular & Skeletal System",
+    },
+    18: {
+        "neuro-overview": "Neural Control — Overview",
+        "neuro-system": "Human Neural System",
+        "neuro-neuron": "Neuron as Structural & Functional Unit",
+        "neuro-impulse": "Generation & Conduction of Nerve Impulse",
+        "neuro-synapse": "Transmission of Impulses (Synapse)",
+        "neuro-brain": "Central Neural System — The Brain",
+    },
+    19: {
+        "endo-overview": "Chemical Coordination — Overview",
+        "endo-intro": "Endocrine Glands & Hormones",
+        "endo-hypothalamus-pituitary": "Hypothalamus & Pituitary Gland",
+        "endo-pineal-thymus": "Pineal Gland & Thymus",
+        "endo-thyroid-parathyroid": "Thyroid & Parathyroid Glands",
+        "endo-adrenal": "Adrenal Gland",
+        "endo-pancreas": "Pancreas as an Endocrine Gland",
+        "endo-gonads": "Gonadal Hormones (Testis & Ovary)",
+        "endo-other": "Hormones of Heart, Kidney & Gut",
+        "endo-hormone-action": "Mechanism of Hormone Action",
+    },
 }
 
 SYSTEM = (
-    "You are an expert NEET Biology teacher specialising in Biotechnology. "
+    "You are an expert NEET Biology teacher. "
     "You are given a multiple-choice question, its four options, and the correct answer. "
     "Return STRICT JSON only. Use well-established NCERT-level facts. Be concise."
 )
@@ -111,7 +173,7 @@ def call_llm(client: httpx.Client, base_url: str, key: str, model: str, rec: dic
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("questions_json")
-    ap.add_argument("chapter", type=int, choices=(9, 10))
+    ap.add_argument("chapter", type=int, help="chapter number (must exist in CONCEPTS)")
     ap.add_argument("out_json")
     ap.add_argument("--limit", type=int, default=0, help="max NEW questions to process (0 = all)")
     ap.add_argument("--model", default=None, help="override model (default: tutor prompt model)")
@@ -126,6 +188,8 @@ def main():
 
     model = args.model or TUTOR_PROMPT.model
 
+    if args.chapter not in CONCEPTS:
+        sys.exit(f"Unknown chapter {args.chapter}. Known chapters: {sorted(CONCEPTS)}")
     cmap = CONCEPTS[args.chapter]
     recs = [r for r in json.load(open(args.questions_json)) if r["usable"]]
     out_path = Path(args.out_json)

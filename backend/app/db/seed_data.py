@@ -371,6 +371,13 @@ SYLLABUS[("biology", "botany")].extend(BIOTECH_CHAPTERS)
 NCERT_TEXT.update(BIOTECH_NCERT_TEXT)
 
 
+# ---- Human Physiology unit (Class 11, Ch 14-19) — real question banks, pipeline-built.
+from app.db.human_physiology_seed_data import HP_CHAPTERS, HP_NCERT_TEXT  # noqa: E402
+
+SYLLABUS[("biology", "zoology")].extend(HP_CHAPTERS)
+NCERT_TEXT.update(HP_NCERT_TEXT)
+
+
 # Mock tests reference questions by (concept_slug, index-in-concept) resolved at seed time.
 MOCKS = [
     {
@@ -394,5 +401,14 @@ MOCKS = [
         "negative_marking": 1.0,
         "count": 45,
         "select": "concepts_prefix:bt-",  # balanced across all Biotechnology concepts
+    },
+    {
+        "title": "Human Physiology — Full Unit Mock (Ch 14-19)",
+        "mock_type": "chapter",
+        "duration_minutes": 60,
+        "negative_marking": 1.0,
+        "count": 60,
+        # balanced across all Human Physiology concepts (6 chapter prefixes)
+        "select": "concepts_prefix:resp-,circ-,exc-,loco-,neuro-,endo-",
     },
 ]

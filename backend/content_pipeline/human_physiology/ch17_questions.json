@@ -1,0 +1,4723 @@
+[
+  {
+    "number": 1,
+    "stem": "Volkmann's canal occurs in",
+    "options": {
+      "a": "Bone",
+      "b": "Cartilage",
+      "c": "liver",
+      "d": "internal ear"
+    },
+    "answer_letter": "a",
+    "answer_text": "Bone",
+    "explanation": "Haversian canals are found in long bones of mammals. These canals are interconnected by transverse canals called Volkmann's canals.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 2,
+    "stem": "Scapula is a large triangular flat bone situated in the dorsal part of the thorax between the",
+    "options": {
+      "a": "second and fifth ribs",
+      "b": "Second and seventh ribs",
+      "c": "third and eighth ribs",
+      "d": "fourth and seventh ribs"
+    },
+    "answer_letter": "b",
+    "answer_text": "Second and seventh ribs",
+    "explanation": "Scapula is a large triangular flat bone situated in the dorsal part of the thorax between the second and the seventh ribs. The dorsal, flat, triangular body of scapula has a slightly elevated ridge called the, spine which projects as a flat, expended process called acromion.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 3,
+    "stem": "The coxal of the pelvic girdle is formed by the fusion of",
+    "options": {
+      "a": "ilium,ischium and pubis",
+      "b": "scapula and clavicle",
+      "c": "ilium and scapula",
+      "d": "ilium, scapula and ischium"
+    },
+    "answer_letter": "a",
+    "answer_text": "ilium,ischium and pubis",
+    "explanation": "Pelvic girdle consists of two coxal bones. Each coxal bone is formed by the fusion of three bones- ilium, ischium and pubis. At the point of fusion of the above bones is a cavity called acetabulum to which the thigh bone articulates.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 4,
+    "stem": "The polysaccharide portion of a proteoglycan present in the matrix of cartilage is known as",
+    "options": {
+      "a": "Ossein",
+      "b": "Cartilin",
+      "c": "Casein",
+      "d": "Chondroitin"
+    },
+    "answer_letter": "d",
+    "answer_text": "Chondroitin",
+    "explanation": "Chondroitin sulphate is a jelly like substance that provides support and adhesiveness in cartilage, bone, skin and blood vessels",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 5,
+    "stem": "Statements about the mechanism of muscle contraction are given below. I. Acetylcholine is released when the neural signal reaches the motor end plate. II. Muscle contraction is initiated by a signal sent by CNS via a sensory neuron. III. During muscle contraction isotropic band gets elongated. IV. Repeated activation of the muscles can lead to lactic acid accumulation. Identify the correct statement.",
+    "options": {
+      "a": "I and IV are correct",
+      "b": "I and III are correct",
+      "c": "II and III are correct",
+      "d": "I, II, and III are correct"
+    },
+    "answer_letter": "a",
+    "answer_text": "I and IV are correct",
+    "explanation": "The junction between a motor neuron and the sarcolemma of the muscle fiber is called the neuromuscular junction or motor-end plate. A neural signal reaching this junction (motor-end plate) releases a neurotransmitter (acetylcholine) which generates an action potential in the sarcolemma.",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 6,
+    "stem": "Human skeletal system consists of",
+    "options": {
+      "a": "200 bones",
+      "b": "300 bones",
+      "c": "206 bones",
+      "d": "250 bones"
+    },
+    "answer_letter": "c",
+    "answer_text": "206 bones",
+    "explanation": "Originally human skeleton consists of 270 bones, which gets fused to become 206 bones and out of which 6 bones are ear ossicles. The remaining 200 bones are distributed into axial and appendicular skeleton",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 7,
+    "stem": "Volkmann's canals occur in",
+    "options": {
+      "a": "Internal ear",
+      "b": "liver",
+      "c": "Cartilage",
+      "d": "Bone"
+    },
+    "answer_letter": "d",
+    "answer_text": "Bone",
+    "explanation": "Volkmann's canals are found in long bones of mammals. These are transverse canals and connecting to Haversian canals.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 8,
+    "stem": "Where did an epidemic bone softening disease itai-itai occurred first?",
+    "options": {
+      "a": "South Korea",
+      "b": "Japan",
+      "c": "China",
+      "d": "Burma"
+    },
+    "answer_letter": "b",
+    "answer_text": "Japan",
+    "explanation": "The epidemic bone softening ‘Itai-Itai' was first seen in Japan.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 9,
+    "stem": "The store house of calcium ions in the muscle fibre is",
+    "options": {
+      "a": "Smooth endoplasmic reticulum",
+      "b": "Golgi body",
+      "c": "Sarcoplasmic reticulum",
+      "d": "Lysosomes"
+    },
+    "answer_letter": "c",
+    "answer_text": "Sarcoplasmic reticulum",
+    "explanation": "Sarcoplasmic reticulum. Each muscle fibre is lined by the plasma membrane called sarcolemma enclosing the sarcoplasm. Muscle fibre is a syncitium as the sarcoplasm contains many nuclei. The endoplasmic reticulum, i.e., sarcoplasmic reticulum of the muscle fibres is the store house of calcium ions. A characteristic feature of muscle fibre is the presence of large number of parallely arranged filaments in the sarcoplasm called myofilaments or myofibrils",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 10,
+    "stem": "Ca2+ bind ...A... in skeletal muscles and leads to the exposure of binding site for ...B... on the filament ...C... Identify A, B and C, so as to complete the given statements",
+    "options": {
+      "a": "A-troponin, B-actin, C-relaxin",
+      "b": "A-actin, B-myosin, C-troponin",
+      "c": "A-troponin, B-myosin, C-actin",
+      "d": "A-tropomyosin, B-myosin, C-actin"
+    },
+    "answer_letter": "c",
+    "answer_text": "A-troponin, B-myosin, C-actin",
+    "explanation": "A-Troponin, B-Myosin, C-Actin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 11,
+    "stem": "During skeletal muscle contraction following events occur- I. I-band shortens II. A-band shortens III. H-zone shortens IV. Sarcomere contract V. ATP changes to ADP and Pi Choose the option with incorrect events",
+    "options": {
+      "a": "Only I",
+      "b": "Only III",
+      "c": "IV and V",
+      "d": "Only II"
+    },
+    "answer_letter": "d",
+    "answer_text": "Only II",
+    "explanation": "During muscle contraction the hydrolysis of ATP to ADP + Pi takes place in breaking and forming of cross bridges between the actin and myosin filaments",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 12,
+    "stem": "From outer to inside, the sequence of three bones present, in the middle ear of mammals, is",
+    "options": {
+      "a": "Malleus, stapes and incus",
+      "b": "Stapes, malleus and incus",
+      "c": "Malleus, incus and stapes",
+      "d": "Incus, malleus and stapes"
+    },
+    "answer_letter": "c",
+    "answer_text": "Malleus, incus and stapes",
+    "explanation": "The middle ear cavity in mammals characteristically contains a chain of three little bones called or ear ossicles extending between the tympanic membrane and the fenestra ovalis. These are called from outside as the malleus (hammer), incus (anvil) and stapes (stirrup), so named because of their characteristic shapes.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 13,
+    "stem": "Aerobic muscles called ...A... and anaerobic muscles are called ...B... . Here A and B refers to",
+    "options": {
+      "a": "A-red fibres; B-white fibres",
+      "b": "A-white fibres; B-red fibres",
+      "c": "A-white fibres; B-black fibres",
+      "d": "A-red fibres; B-black fibres"
+    },
+    "answer_letter": "a",
+    "answer_text": "A-red fibres; B-white fibres",
+    "explanation": "Muscle contains a red coloured oxygen storing pigment called myoglobin. Myoglobin content is high in some of the muscles which gives them a reddish appearance. Such muscles are called the red fibres. These muscles, also contains plenty of mitochondria, which can utilise the large amount of oxygen stored in them for ATP production. These muscles therefore, can also be called aerobic muscles",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 14,
+    "stem": "Hollow bones are characteristic of",
+    "options": {
+      "a": "Reptiles",
+      "b": "Birds",
+      "c": "Mammals",
+      "d": "Fishes"
+    },
+    "answer_letter": "b",
+    "answer_text": "Birds",
+    "explanation": "Most of the bones in birds are pneumatic and filled with air sac instead of bone marrow.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 15,
+    "stem": "Neuromuscular junction is a junction between",
+    "options": {
+      "a": "Two neurons and muscles",
+      "b": "Sensory neurons and muscles",
+      "c": "Motor neurons and sarcolemma of muscles",
+      "d": "Sensory neurons and sarcolemma of muscles"
+    },
+    "answer_letter": "c",
+    "answer_text": "Motor neurons and sarcolemma of muscles",
+    "explanation": "The junction between a motor neuron and the sarcolemma of the muscle fibre is called the neuromuscular junction or motor end plate. A neural signal reaching this junction releases a neurotransmitter, acetylecholine which generates an action potential in the sarcolemma",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 16,
+    "stem": "Zygomatic arch of rabbit is formed of",
+    "options": {
+      "a": "Maxilla, periotic and jugal",
+      "b": "Periotic, jugal and palatine",
+      "c": "Maxilla, squamosal and jugal",
+      "d": "Maxilla, premaxilla and squamosal"
+    },
+    "answer_letter": "c",
+    "answer_text": "Maxilla, squamosal and jugal",
+    "explanation": "Jugal is a narrow wavy bone. It connects zygomatic processes of squamosal and maxilla forming 'zygomatic arch'.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 17,
+    "stem": "Streaming of the cytoplasm/cyclosis is seen in",
+    "options": {
+      "a": "Amoeba",
+      "b": "Earhworm",
+      "c": "Nereis",
+      "d": "Leech"
+    },
+    "answer_letter": "a",
+    "answer_text": "Amoeba",
+    "explanation": "Animals and plants exhibit a wide range of movements. Streaming of protoplasm in the unicellular organisms like Amoeba is a simple form of movement",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 18,
+    "stem": "Pick out the correct match.",
+    "options": {
+      "a": "Sternum-14",
+      "b": "Pelvis-3",
+      "c": "Ribs-20",
+      "d": "Face-5"
+    },
+    "answer_letter": "b",
+    "answer_text": "Pelvis-3",
+    "explanation": "Sternum -1 Pelvis -3 Ribs -24 Face -14",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 19,
+    "stem": "Chemical ions responsible for muscle contraction are",
+    "options": {
+      "a": "Ca2+ and K+",
+      "b": "Na+ and K+",
+      "c": "Na+and Ca2+",
+      "d": "Ca2+ and Mg2+"
+    },
+    "answer_letter": "d",
+    "answer_text": "Ca2+ and Mg2+",
+    "explanation": "Chemical ions responsible for muscle contraction are Ca2+ and Mg2+.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 20,
+    "stem": "In the resting state of muscles the troponin",
+    "options": {
+      "a": "Active site on actin filament",
+      "b": "Terminal site on actin filament",
+      "c": "Terminal site on actin tropomyosin",
+      "d": "Middle site on actin tropomyosin"
+    },
+    "answer_letter": "a",
+    "answer_text": "Active site on actin filament",
+    "explanation": "In resting state, troponin binds to tropomyosin and masks the binding sites, Ca2+ binds to the troponin and frees the binding sites of troponin so that contraction can proceed",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 21,
+    "stem": "Joints are classified into three major types. They are I. Fibrous joint II. Hinge joint III. Cartilaginous joint IV. Pivot joint V. Synovial joint Select the option containing correct articles",
+    "options": {
+      "a": "I, III and V",
+      "b": "II, III and IV",
+      "c": "I, II and III",
+      "d": "III, IV and V"
+    },
+    "answer_letter": "a",
+    "answer_text": "I, III and V",
+    "explanation": "Joints have been classified into three major structural forms (i) Fibrous joints don't allow any movement. This type of joint is shown by flat skull bones, which fuse end to end by fibrous connective tissue to form sutures of the cranium (ii) Cartilaginous joints allows only limited movements. Bones are joint together with the help of cartilages. The joint between the adjacent vertebrae in the vertebral column is a cartilaginous joints (iii) Synovial joints are characterized by the presence of fluid filled synovial cavity between the articulating surfaces of the two bones. Such an arrangement allows considerable movement",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 22,
+    "stem": null,
+    "options": null,
+    "answer_letter": "d",
+    "answer_text": null,
+    "explanation": "A-ilium B- acetabulum C-Pubic D-ischium E- Pubic symphysis",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": false,
+    "usable": false
+  },
+  {
+    "number": 23,
+    "stem": "Action potential in the sarcolemma of muscles is generated by",
+    "options": {
+      "a": "Neuroinhibitors",
+      "b": "Acetylcholine",
+      "c": "Methylcholine",
+      "d": "Ethylcholine"
+    },
+    "answer_letter": "b",
+    "answer_text": "Acetylcholine",
+    "explanation": "Acetylcholine. The junction between a motor neuron and the sarcolemma of the muscle fibre is called the neuromuscular junction or motor end plate. A neural signal reaching this junction releases a neurotransmitter, acetylecholine which generates an action potential in the sarcolemma",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 24,
+    "stem": "Pelvic girdle consists of two coxal bones and each coxal bone consists I. ilium II. Incus III. ischium IV. pubis Choose the correct option containing all correct bones",
+    "options": {
+      "a": "I, II and III",
+      "b": "II, III, and IV",
+      "c": "I, III and IV",
+      "d": "I, II and IV"
+    },
+    "answer_letter": "c",
+    "answer_text": "I, III and IV",
+    "explanation": null,
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 25,
+    "stem": "............acts as a shock absorber to cushion when tibia And femur came together",
+    "options": {
+      "a": "Ligament",
+      "b": "Cartilage",
+      "c": "Tendon",
+      "d": "Disc"
+    },
+    "answer_letter": "b",
+    "answer_text": "Cartilage",
+    "explanation": "Cartilage is a vertebrate skeletal connective tissue. It is an amorphous matrix and contains glycoproteins, basophilic chondroitin and fine collagen fibres. Cartilage helps in bone to bone lighation.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 26,
+    "stem": "Ligament connects",
+    "options": {
+      "a": "Bone to bone",
+      "b": "Bone to muscle",
+      "c": "Muscle to muscle",
+      "d": "Both (b) and (c)"
+    },
+    "answer_letter": "a",
+    "answer_text": "Bone to bone",
+    "explanation": "Ligament has a high proportion of elastic fibres and white collagen fibres. This connects bone to bone.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 27,
+    "stem": "Choose the correct statements regarding muscle proteins I. Actin is a thin filament and made up of two F-actins II. The complex protein, tropomyosin is distributed at regular intervals of troponin III. Myosin is a thick filament which is not a polymerized protein IV. The globular head of meromyosin consists of Light Meromyosin (LMM) Option containing correct statement is",
+    "options": {
+      "a": "I, II and III",
+      "b": "I, II and IV",
+      "c": "Only I",
+      "d": "II and IV"
+    },
+    "answer_letter": "c",
+    "answer_text": "Only I",
+    "explanation": "Actin is thin filament and made up of f-actin. Each myosin (thick filament) is a polymerized protein. Many monomeric proteins called meromyosin constitutes one thick filament. Each meromyosin has two important parts, a globular head with a short arm and a tail, the former being called heavy meromyosin and the later is called light meromyosin. The HMM component, i.e., the head and short arm projects outwards at regular distance and angle from each other from the surface of polymerized myosin filament and is called cross arm. The globular head is an active ATPase enzyme and has binding sites for ATP and active sites for actin Each actin (thin) filament is made up of two ‘F' (filamentous) actins which are helically wound to each other. Each F-actin is a polymer of monomeric G (globular) actins. Two filaments of another protein, tropomyosin also run close to the ‘F' actins throughout its length. A, complex protein troponin is distributed at regular intervals on the tropomyosin. In the resting state, a sub-unit of troponin masks the active binding sites for myosin on the actin filaments",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 28,
+    "stem": "Folding and unfolding of actin and myosin leads to amoeboid movement. This is hypothesized by",
+    "options": {
+      "a": "Allen",
+      "b": "Goldacre and Lasch",
+      "c": "Berthold",
+      "d": "Jennigs"
+    },
+    "answer_letter": "b",
+    "answer_text": "Goldacre and Lasch",
+    "explanation": "Folding and unfolding of actin and myosin leads to amoeboid movement. This is hypothezised by goldacre and larch.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 29,
+    "stem": "In the centre of each I-band there is an elastic fibre called",
+    "options": {
+      "a": "I-line",
+      "b": "Z-line",
+      "c": "A-line",
+      "d": "H-zone"
+    },
+    "answer_letter": "b",
+    "answer_text": "Z-line",
+    "explanation": "The thick filaments lies parallel to one another and thin filaments are present in orderly array between the thick filaments. In the centre of the I-band, there is a band of amorphous material called Z-line. In the middle of the A-band a comparatively less dark zone called H-zone of band is present. The area between the two Z-lines is called sarcomere. M-line is present, in the middle of H-zone",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 30,
+    "stem": "Fibrous joints in humans",
+    "options": {
+      "a": "Allows any movement",
+      "b": "Allows little movement",
+      "c": "Don't allow any movement",
+      "d": "None of the above"
+    },
+    "answer_letter": "c",
+    "answer_text": "Don't allow any movement",
+    "explanation": "Fibrous Joints These are the immovable or fixed joints. These joints don't allow any movement due to the presence of strong white and tough cartilaginous fibres, e. g., joints in tooth socket and between skull bone",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 31,
+    "stem": "Which ribs show ‘bucket- handle' type of movement?",
+    "options": {
+      "a": "Rib no. 1-2",
+      "b": "Rib no.3-5",
+      "c": "Rib no. 6-10",
+      "d": "Rib no. 11-12"
+    },
+    "answer_letter": "c",
+    "answer_text": "Rib no. 6-10",
+    "explanation": "Rib number 6-10 show bucket handle type of movement.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 32,
+    "stem": "Intercalated disc is found in",
+    "options": {
+      "a": "Muscles of heart",
+      "b": "Vertebrae",
+      "c": "Muscles of legs",
+      "d": "Pubic symphysis"
+    },
+    "answer_letter": "a",
+    "answer_text": "Muscles of heart",
+    "explanation": "Intercalated disc is found in cardiac muscle. It is an irregular transverse thickening of sarcolemma that contains desmo somes and hold cardiac muscle fibres together and gap junction that aid in conduction of muscle action potentials.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 33,
+    "stem": "Acoelus vertebrae in frog is",
+    "options": {
+      "a": "5th vertebrae",
+      "b": "Atlas vertebrae",
+      "c": "8th vertebrae",
+      "d": "None of these"
+    },
+    "answer_letter": "b",
+    "answer_text": "Atlas vertebrae",
+    "explanation": "The first vertebrae of vertebrates is generally called atlas. It is acoelous in frog, i. e., the centrum of atlas is convex at both ends. It is the smallest vertebra and looks more ring-like.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 34,
+    "stem": "Which one of the following is not a part of ear osicles?",
+    "options": {
+      "a": "Malleus",
+      "b": "Incus",
+      "c": "Stapes",
+      "d": "Elium"
+    },
+    "answer_letter": "d",
+    "answer_text": "Elium",
+    "explanation": "Elium",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 35,
+    "stem": "Knee joint is",
+    "options": {
+      "a": "Cartilaginous",
+      "b": "Fibrous",
+      "c": "Gliding joint",
+      "d": "Synovial"
+    },
+    "answer_letter": "d",
+    "answer_text": "Synovial",
+    "explanation": "Knee joint, elbow, ankle and interphalangeal joint are example of hinge joint (a type of synovial joint). A hinge joint allows movement primarily in one plane.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 36,
+    "stem": "The set of ions necessary for muscle contraction is",
+    "options": {
+      "a": "Ca2+ and Mg2+",
+      "b": "Na+ and Mg2+",
+      "c": "Na+ and K+",
+      "d": "Na+ and Ca2+"
+    },
+    "answer_letter": "a",
+    "answer_text": "Ca2+ and Mg2+",
+    "explanation": "Ca2+ and Mg2+ are necessar for muscle contraction. Myosin+ Actin ATP → Ca2+ Actomyosin ATP +H2O Myosin ATP are → Ca2+ / Mg2+ ADP + Pi + energy",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 37,
+    "stem": "Gout is a disease that affects the joints and leads to arthritis. It is associated with an abnormality of",
+    "options": {
+      "a": "Pyrimidine metabolism",
+      "b": "Purine metabolism",
+      "c": "Fat metabolism",
+      "d": "Protein metabolism"
+    },
+    "answer_letter": "b",
+    "answer_text": "Purine metabolism",
+    "explanation": "Gout is associated with purine metabolism resulting in over production of uric acid crystals in the ragion of joints.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 38,
+    "stem": "Sigmoid notch is formed by",
+    "options": {
+      "a": "Cavity formed by humerus",
+      "b": "Cavity formed by radio-ulna",
+      "c": "Cavity formed by tibio-fibula",
+      "d": "Cavity formed by femur"
+    },
+    "answer_letter": "b",
+    "answer_text": "Cavity formed by radio-ulna",
+    "explanation": "In rabbit, at the elbow joints, ulna projects beyond the radius as an olecranon process, which has a deep sub-terminal sigmoid notch for articulation with the distal end of humerus.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 39,
+    "stem": "The longest bone of the human body is",
+    "options": {
+      "a": "Humerus",
+      "b": "Tibia",
+      "c": "Vertebra",
+      "d": "Femur"
+    },
+    "answer_letter": "d",
+    "answer_text": "Femur",
+    "explanation": "In humans, femur or the thing bone is the longest bone of the body. It articulates with the acetabulum to from hip joint.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 40,
+    "stem": "Axis vertebra is identified by",
+    "options": {
+      "a": "Sigmoid notch",
+      "b": "Deltoid ridge",
+      "c": "Odontoid process",
+      "d": "Centrum"
+    },
+    "answer_letter": "c",
+    "answer_text": "Odontoid process",
+    "explanation": "Axis is the second cervical vertebra, which is identified by a prominent odontoid process. The odontoid process of axis vertebra fits in the odontoid fossa of first cervical vertebera (i. e., atlas) forming the actual pivot joint at which the skull rotates around together with the atlas.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 41,
+    "stem": "Total number of bones found in right upper limb is",
+    "options": {
+      "a": "25",
+      "b": "26",
+      "c": "30",
+      "d": "60"
+    },
+    "answer_letter": "c",
+    "answer_text": "30",
+    "explanation": "Each arm consists of 30 bones of, which one humerus, one radius, one ulna, eight carpal bones, five metacarpal bones and fourteen are phalanges bones, i. e. , 1+1+1+8+5+14=33",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 42,
+    "stem": "Common among all mammals is",
+    "options": {
+      "a": "Ventral nerve cord",
+      "b": "Seven cervical vertebrae",
+      "c": "All are carnivores",
+      "d": "All are producers"
+    },
+    "answer_letter": "b",
+    "answer_text": "Seven cervical vertebrae",
+    "explanation": "Presence of seven cervical vertebrae in the neck is common feature in all mammals. These vertebrae are acoelous, covered by cartilaginous pads, i. e., epiphysis.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 43,
+    "stem": "Muscle fatigue is due to",
+    "options": {
+      "a": "Lactic acid",
+      "b": "Citric acid",
+      "c": "Na",
+      "d": "K"
+    },
+    "answer_letter": "a",
+    "answer_text": "Lactic acid",
+    "explanation": "Due to continuous contraction, a muscle exhausts it's stored ATP and glycogen molecules and accumulates lactic acid, which gradually retards and finally stops the contraction activity of muscle cell. The situation is known as fatigue of a muscle.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 44,
+    "stem": "How many ear ossicles you have?",
+    "options": {
+      "a": "3",
+      "b": "4",
+      "c": "5",
+      "d": "6"
+    },
+    "answer_letter": "d",
+    "answer_text": "6",
+    "explanation": "6 ear ossicles are present in human three in each ear. Each middle ear contains three tiny bones (i) Malleus (ii) Incus (iii) Stapes which are collectively called ear ossicles",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 45,
+    "stem": "Joints are the point of contact between I. bones II. Cartilages and bones III. bones and muscles IV. cartilage and muscles Select the containing correct articles",
+    "options": {
+      "a": "I and II",
+      "b": "II and III",
+      "c": "III and IV",
+      "d": "IV and I"
+    },
+    "answer_letter": "a",
+    "answer_text": "I and II",
+    "explanation": "Joints are the points of contact between the bones or between the bones and cartilages. Force generated by the muscles is used to carry out the movements through joints",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 46,
+    "stem": "Which of the following statements regarding locomotion and movements is wrong?",
+    "options": {
+      "a": "All the locomotion are movements",
+      "b": "All the movements are locomotion",
+      "c": "Locomotion and movements in higher organisms are brought by skeletal muscles",
+      "d": "None of the above"
+    },
+    "answer_letter": "b",
+    "answer_text": "All the movements are locomotion",
+    "explanation": "Locomotion and movements may be linked by stating that all the locomotions are movements but all movements are not locomotions",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 47,
+    "stem": "Muscular dystrophy in humans is a",
+    "options": {
+      "a": "Viral disease",
+      "b": "Bacterial disease",
+      "c": "Genetic disease",
+      "d": "Fungal disease"
+    },
+    "answer_letter": "c",
+    "answer_text": "Genetic disease",
+    "explanation": "Muscular dystrophy Progressive degradation of skeletal muscle mostly due to genetic disorder",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 48,
+    "stem": "Which of the following statement Is/ are correct / incorrect? I. A-bands of the muscle is dark and contain myosin. II. I-bands are the light bands and contain actin III. During muscle contraction, the A-band contracts. IV. The part between the two Z-lines is called as sarcomere. V. The central part of thin filament, not overlapped by thick filament is called H-zone.",
+    "options": {
+      "a": "I,II, and III are correct, while IV and V are incorrect",
+      "b": "I,III,V are correct, while II,IV are incorrect",
+      "c": "I and II are correct, while III, IV and V are incorrect",
+      "d": "I,II,III and V are correct, while IV is incorrect"
+    },
+    "answer_letter": "c",
+    "answer_text": "I and II are correct, while III, IV and V are incorrect",
+    "explanation": "I, II, and IV statements are correct, while III and V are incorrect.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 49,
+    "stem": "Bones become fragile in",
+    "options": {
+      "a": "Osteoporosis",
+      "b": "Gout",
+      "c": "Arthritis",
+      "d": "None of these"
+    },
+    "answer_letter": "a",
+    "answer_text": "Osteoporosis",
+    "explanation": "Bones become fragile in osteoporosis, i. e., reduction in bone tissue mass causing weakness of skeletal strength. It is characterized by pain in the bone, specifically in the back and vertebral crush, usually in weight bearing vertebrae.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 50,
+    "stem": "Where the saddle joints are presents in humans?",
+    "options": {
+      "a": "Between carpals and matacarpals",
+      "b": "Atlas and axis",
+      "c": "Radius and ulna",
+      "d": "Carpals and phallanges"
+    },
+    "answer_letter": "a",
+    "answer_text": "Between carpals and matacarpals",
+    "explanation": "Between carpals and matacarpals",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 51,
+    "stem": "During muscle contraction, ATP provides energy for",
+    "options": {
+      "a": "Cross bridge detachment",
+      "b": "Building up action potential",
+      "c": "Releasing Ca2+ from sarcoplasmic reticulum",
+      "d": "Cross-bridge attachment of myosin to actin"
+    },
+    "answer_letter": "a",
+    "answer_text": "Cross bridge detachment",
+    "explanation": "Cross-bridge ditachment. When ATP binds to myosin filament there is a detachment of myosin and actin filament. Due to detachment, the sliding (contraction) takes place and the hydrolysis of ATP to ADP takes place. In that step again, the cross bridge formation between actin and myosin takes place",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 52,
+    "stem": "Arrange the given steps of muscle contraction in the series of events from first to last I. Myosin head binds to the exposed active site on action to form a cross bridge II. The Z-line attached to these actin are also pulled in wards there by causing shortening of sarcomere also called contraction III. This pulls the attached actin filaments towards the centre of A -band The correct option is",
+    "options": {
+      "a": "I → II → III",
+      "b": "III → II → I",
+      "c": "I → III → II",
+      "d": "III → I → II"
+    },
+    "answer_letter": "c",
+    "answer_text": "I → III → II",
+    "explanation": "By utilizing the energy from ATP hydrolysis, the myosin head binds to the exposed active sites on actin to form a cross bridge. This pulls the attached actin filaments towards the centre of A- band. The Z-line attached to these actin are also pulled inwards thereby causing the shortening of sarcomere, i.e., contraction",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 53,
+    "stem": "The contractile protein of skeletal muscle involving ATPase activity as",
+    "options": {
+      "a": "Tropomyosin",
+      "b": "Myosin",
+      "c": "α - actinin",
+      "d": "Troponin"
+    },
+    "answer_letter": "b",
+    "answer_text": "Myosin",
+    "explanation": "The kinesin, myosin and dynein proteins of skeletal muscle involve ATPase activity.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 54,
+    "stem": "Striped muscles are characterized by",
+    "options": {
+      "a": "Syncytial",
+      "b": "Spindle shape",
+      "c": "Uninucleate",
+      "d": "None of these"
+    },
+    "answer_letter": "a",
+    "answer_text": "Syncytial",
+    "explanation": "Striped muscles are also known as skeleton muscle or voluntary muscle. These muscles are made up of large number of fibres. Skeleton muscle fibres are multinucleated, syncytial, asepted.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 55,
+    "stem": "...A... band contains actin and is called ...B.... band, whereas the ....C... band called ....D... band contains myosin Choose the correct options for A, B and C to complete the given NCERT statement",
+    "options": {
+      "a": "A-Light, B-I, C-dark, D-A",
+      "b": "A-Dark, B-I, C-light, D-A",
+      "c": "A-Dark, B-A, C-light, D-I",
+      "d": "A-Light, B-A, C-dark, D-I"
+    },
+    "answer_letter": "a",
+    "answer_text": "A-Light, B-I, C-dark, D-A",
+    "explanation": "A-Light, B-1, C-dark, D-A",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 56,
+    "stem": "Human cranium has...........bones.",
+    "options": {
+      "a": "8",
+      "b": "14",
+      "c": "20",
+      "d": "None of these"
+    },
+    "answer_letter": "a",
+    "answer_text": "8",
+    "explanation": "Cranium (brain case) is a strong and firm bony box with a helmet like covering over the brain called vault of skull. Its cavity is called cranial cavity. Eight bones are articulated with each other to form the cranium.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 57,
+    "stem": "Which of the following are the properties of cardiac muscles? I. They are the muscles of the heart II. They are non-striated III. They are involuntary in their functions IV. They are made up of fascicles Select the correct option",
+    "options": {
+      "a": "I and III",
+      "b": "II and IV",
+      "c": "I and IV",
+      "d": "II and III"
+    },
+    "answer_letter": "a",
+    "answer_text": "I and III",
+    "explanation": "Cardiac muscle as the name suggests, the muscles of heart. Many cardiac muscle cells assemble in a branching pattern to from a cardiac muscle. Based on appearance, they are striated. They are involuntary in nature as the nervous system does not control their activities directly",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 58,
+    "stem": "Both proteins, actin and myosin are arranged in a rod-like structure in the muscles",
+    "options": {
+      "a": "Radially",
+      "b": "Parallely",
+      "c": "Horizontally",
+      "d": "Obliquely"
+    },
+    "answer_letter": "b",
+    "answer_text": "Parallely",
+    "explanation": "Both proteins, i.e., actin and myosin are arranged as rod-like structure, parallel to each other and also to the longitudinal axis of the myofibrils. Actin filaments are thinner as compared to myosin filaments, hence they are commonly called thin and thick filaments respectively",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 59,
+    "stem": "Ligament is mainly made up of",
+    "options": {
+      "a": "Reticulin",
+      "b": "Elastin",
+      "c": "Myosin",
+      "d": "Collagen"
+    },
+    "answer_letter": "d",
+    "answer_text": "Collagen",
+    "explanation": "Ligament is tough cord or fibrous band of dense regular connective tissue that contains numerous parallel arrangements of Collagen fibres. It connects bone or cartilages and serves to serves to strengthen joints.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 60,
+    "stem": "Skeletal muscles are closely associated with the ...A... components of the body. They have ...B... appearance under the microscope and hence are called ...C... muscles Choose the correct options to fill A, B and C, so as to complete the given NCERT statement",
+    "options": {
+      "a": "A-muscular, B-stripped, C-striated",
+      "b": "A-visceral, B-stripped, C-striated",
+      "c": "A-skeletal, B-stripped, C-striated",
+      "d": "A-microfibrillar, B-stripped, C-striated"
+    },
+    "answer_letter": "c",
+    "answer_text": "A-skeletal, B-stripped, C-striated",
+    "explanation": "A-Skeletal, B-Stripped, C-Striated",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 61,
+    "stem": "Lactic acid in muscles is formed due to",
+    "options": {
+      "a": "Aerobic breakdown of sucrose",
+      "b": "Anaerobic breakdown of glycogen",
+      "c": "Anaerobic breakdown of galactose",
+      "d": "Anaerobic breakdown of fructose"
+    },
+    "answer_letter": "b",
+    "answer_text": "Anaerobic breakdown of glycogen",
+    "explanation": "Lactic acid is formed due to anaerobic break down of glycogen (muscle)",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 62,
+    "stem": "Identify the correct statements I. Acetylcholine is released when the neural signal reaches to the motor end plate II. Muscle contraction is initiated by signals sent by CNS via a sensory neuron III. During muscle contraction, isotropic bands get elongated IV. Repeated activation of the muscles can lead to lactic acid accumulation in them The option with correct choices is",
+    "options": {
+      "a": "I and III",
+      "b": "I and IV",
+      "c": "II and III",
+      "d": "I and II"
+    },
+    "answer_letter": "b",
+    "answer_text": "I and IV",
+    "explanation": "The junction between a motor neuron and sarcolemma of muscle is called neuromuscular junction (i) A neural signal reaching this junction (motor end plate) release a neurotransmitter (ii) Repeated activation of muscles can lead to the accumulation of lactic acid due to anaerobic break down of glucose in them",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 63,
+    "stem": "Number of bones in skull is",
+    "options": {
+      "a": "26",
+      "b": "28",
+      "c": "107",
+      "d": "29"
+    },
+    "answer_letter": "d",
+    "answer_text": "29",
+    "explanation": "Skull provides a bony protection of the brain the blais. The skull consists of 29 bones. The bones of skull is divided into following parts: Cranial bones -8 Facial bones -14 Hyoid bone -1 Bones of middle ear -6",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 64,
+    "stem": "Fascicles are held together by the structure",
+    "options": {
+      "a": "Connective tissue",
+      "b": "Connective fibres",
+      "c": "Fascia",
+      "d": "All of these"
+    },
+    "answer_letter": "c",
+    "answer_text": "Fascia",
+    "explanation": "Fascia. Each organized skeletal muscle in our body is made of a number of muscle bundles or fascicles held together by a common collagenous connective tissue layer called fascia. Each muscle bundle contains a number of muscle fibres",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 65,
+    "stem": "Select the correct statements I. During muscle contraction, chemical energy changes into mechanical energy II. Muscle fatitue occurs due to lactic acid formation III. The reaction time is different to different muscle IV. Muscle contraction don't need ATP Choose the option with the correct statements",
+    "options": {
+      "a": "All except I",
+      "b": "All except II",
+      "c": "All except III",
+      "d": "All except IV"
+    },
+    "answer_letter": "d",
+    "answer_text": "All except IV",
+    "explanation": "When ATP binds to myosin filament there is a detachment of myosin and actin filament. Due to detachment, the sliding (contraction) takes place and the hydrolysis of ATP to ADP takes place. In that step again, the cross bridge formation between actin and myosin takes place",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 66,
+    "stem": "Choose the correct statements for flagellar movements",
+    "options": {
+      "a": "They are found in coanocytes of sponges",
+      "b": "They are performs locomotion in euglenoids",
+      "c": "They helps in the circulation of blood (flagella)",
+      "d": "All of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of the above",
+    "explanation": "Flagellar movements (i) Flagella of choanocytes maintains a regular current of water in the body (sponges) (ii) Performs locomotion in euglenoids and other flagellar protists (Chlamydomonas), sperm, etc. (iii) Helps in the circulation of food (iv) Flagellate choanocytes brings about the circulation of water in canal system of sponges",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 67,
+    "stem": "Our vertebral column is formed by the",
+    "options": {
+      "a": "26 serially arranged units called vertebrae",
+      "b": "27 serially arranged units called vertebrae",
+      "c": "33 serially arranged units called vertebrae",
+      "d": "35 serially arranged units called vertebrae"
+    },
+    "answer_letter": "a",
+    "answer_text": "26 serially arranged units called vertebrae",
+    "explanation": "Human vertebral column is formed by 20 serially arranged units called vertebrae. In the embryonic state, they were 33 but later they fuse and forms 26 vertebrae. It extends from the base of the skull and constitutes the main framework of the trunk. Each vertebra has a central hollow portion (neural canal) through, which the spinal canal passes",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 68,
+    "stem": "The sensation of fatigue in the muscles after prolonged strenuous physical work, is caused by",
+    "options": {
+      "a": "a decrease in the supply of oxygen",
+      "b": "minor were and tear of muscle fibers",
+      "c": "the deletion of glucose",
+      "d": "the accumulation of lactic acid"
+    },
+    "answer_letter": "d",
+    "answer_text": "the accumulation of lactic acid",
+    "explanation": "The reduction in force of contraction of a muscle after prolonged stimulation is called muscle fatigue. The accumulation of lactic acid leads to muscle fatigue. Lactic acid is produced by glycolysis in absence of O2.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 69,
+    "stem": "Visceral muscles are also called",
+    "options": {
+      "a": "Smooth muscles",
+      "b": "Non-striated muscles",
+      "c": "Involuntary muscles",
+      "d": "All of these"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of these",
+    "explanation": "Visceral muscles are located in the inner wall of hollow visceral organs of the body like the alimentary canal, reproductive tract, etc. They don't exhibit any striation and are smooth in appearance hence they are called smooth muscles (non-striated muscles). Their activities are not under the voluntary control of the nervous system and are therefore, called involuntary muscles. They assist, for example, in the transportation of food through the digestive tract and gametes through the genital tract",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 70,
+    "stem": "Given diagram shows the right pectoral girdle and upper arm (frontal view) of human female Identify A to G and choose the correct option",
+    "options": {
+      "a": "A-1st Vertebra, B-Scapula, C-Humerus, D-Radius, E-Ulna, F-Carpals, G-Metacarpals",
+      "b": "A-Scapula, B-Clavicle, C-Humerus, D-Radius, E-Ulna, F-Carpals, G-Metacarpal",
+      "c": "A-Ilium, B-Scapula, C-Humerus, D-Radius, E-Ulna, F-Carpals, G-Metacarpals",
+      "d": "A-Clavicle, B-Scapula, C-Humerus, D-Radius, E-Ulna, F-Carpals, G-Metacarpals"
+    },
+    "answer_letter": "d",
+    "answer_text": "A-Clavicle, B-Scapula, C-Humerus, D-Radius, E-Ulna, F-Carpals, G-Metacarpals",
+    "explanation": "Right pectoral girdle and upper arm (frontal view)",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 71,
+    "stem": "Identify A, B and C in the given diagram and choose the correct option",
+    "options": {
+      "a": "A-Cervical vertebrae, B-Coccyx, C-Sacrum",
+      "b": "A-Cervical vertebrae, B-Coccyx, C-Atlas",
+      "c": "A-Cervical vertebrae, B-Coccyx, C-Axis",
+      "d": "A-Cervical vertebrae, B-Sacrum, C-Coccyx"
+    },
+    "answer_letter": "d",
+    "answer_text": "A-Cervical vertebrae, B-Sacrum, C-Coccyx",
+    "explanation": "(i) Non-striated muscles are involuntary. They don't obey according to our like heart muscles (ii) Microfilament are involved in the movement of Amoeba and ciliatory protist",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 72,
+    "stem": "Movement of our limbs, jaws, tongue, etc., requires",
+    "options": {
+      "a": "Ciliary movement",
+      "b": "Amoeboid movement",
+      "c": "Muscular movement",
+      "d": "Flagellar movement"
+    },
+    "answer_letter": "c",
+    "answer_text": "Muscular movement",
+    "explanation": "The contractile property of the muscles is effectively used for locomotion and other movements by human beings and majority of multicellular organisms. Locomotion requires a prefect coordinated activity of muscular, skeletal and neural systems",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 73,
+    "stem": "Tick the wrong option regarding human beings",
+    "options": {
+      "a": "Cranial bones-12",
+      "b": "Facial bones-14",
+      "c": "Mendible bones-1",
+      "d": "Zygomatic bones-2"
+    },
+    "answer_letter": "a",
+    "answer_text": "Cranial bones-12",
+    "explanation": null,
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 74,
+    "stem": "Cross arms of the myosin monomer consists of",
+    "options": {
+      "a": "Outward projection of G-actin filament",
+      "b": "Outward projection of the head region of meromyosin",
+      "c": "Outward projection of the tail region of meromyosin",
+      "d": "Both (b) and (c)"
+    },
+    "answer_letter": "b",
+    "answer_text": "Outward projection of the head region of meromyosin",
+    "explanation": "Outward projection of head region of meromyosin. Each myosin (thick filament) is a polymerized protein. Many monomeric proteins called meromyosin constitutes one thick filament. Each meromyosin has two important parts, a globular head with a short arm and a tail, the former being called heavy meromyosin and the later is called light meromyosin. The HMM component, i.e., the head and short arm projects outwards at regular distance and angle from each other from the surface of polymerized myosin filament and is called cross arm. The globular head is an active ATPase enzyme and has binding sites for ATP and active sites for actin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 75,
+    "stem": "Which of the following option shows correct order of some stages of muscle contraction from the beginning to the end of the process?",
+    "options": {
+      "a": "stimuli →Neurotransmitter secretion→ Release of Ca2+ →Cross bridges formation→Excitation of T- system→ Sliding of action filaments",
+      "b": "Stimuli→ Neurotransmitter secretion→Excitation of T-system →Release of Ca2+ →Cross bridges formation → Sliding of actin filaments→ ‘H' band diminishes",
+      "c": "Stimuli→ Excitation of T-system→ Neurotransmitter secretion→ Cross bridges formation→ sliding of action filaments→ ‘H' band diminishes",
+      "d": "Stimuli→ Neurotransmitter secretion→ Cross bridges formation→ Excitation of T-system→ Sliding of action filaments"
+    },
+    "answer_letter": "b",
+    "answer_text": "Stimuli→ Neurotransmitter secretion→Excitation of T-system →Release of Ca2+ →Cross bridges formation → Sliding of actin filaments→ ‘H' band diminishes",
+    "explanation": "The contraction of skeletal muscle includes ultrastructural and biochemical events. Ultrastructural events leads with stimuli excitation of T-system followed by crossbridge formation (myosin and actin filaments involved) and the cross bridge breakage. The biochemical events explain that stimuti leads to neurotransmitter secretion, excitation of T- system and release of Ca2+.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 76,
+    "stem": "Fused vertebrae in human are I. Sacral II. Coccygeal III. Thoracic IV. Cervical V. Lumber",
+    "options": {
+      "a": "I and II",
+      "b": "III and IV",
+      "c": "IV and V",
+      "d": "II and V"
+    },
+    "answer_letter": "a",
+    "answer_text": "I and II",
+    "explanation": "Sacral and coccygeal (caudal) vertebrae are fused vertebrae in human beings Sacral vertebrae First five sacral vertebrae gets fused to form sacrum. It is a strong and short supporting pelvic girdle as it (sacrum) articulates with the ilium of pelvic girdle Caudal or coccygeal vertebrae Mainly 3 to 4 caudal vertebrae gets fused to form a small triangular bone called coccyx. It is the vestigial tail in humans",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 77,
+    "stem": "Which of the following statements are false regarding the muscle structure? I. In the centre of each I-band is an elastic fibre (Z-line) which bisects it II. Thin filament are firmly attached to the Z-line III. M-line is a fibrous membrane in the middle of A-band IV. A sarcomere comprises one full-A band and two half I-bands",
+    "options": {
+      "a": "I and II",
+      "b": "III and IV",
+      "c": "II and III",
+      "d": "None of these"
+    },
+    "answer_letter": "d",
+    "answer_text": "None of these",
+    "explanation": "None of these. The thick filaments lies parallel to one another and thin filaments are present in orderly array between the thick filaments. In the centre of the I-band, there is a band of amorphous material called Z-line. In the middle of the A-band a comparatively less dark zone called H-zone of band is present. The area between the two Z-lines is called sarcomere. M-line is present, in the middle of H-zone. In the centre of each I-band is an elastic fibre called Z-line which bisects it. The thin filaments are firmly attached to the Z-line. The thick filaments in the A-band are also held together in the middle of this band by thin fibrous membrane called M-line. The A and I-band are arranged alternately throughout the length of myofibrils. The portion of the myofibrils between two successive Z-lines is considered as the functional unit of contraction called sarcomere",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 78,
+    "stem": "Which of the following lubricates ligament or tendons and is an important constituent of synovial fluid of bones?",
+    "options": {
+      "a": "Pectins",
+      "b": "Lipids",
+      "c": "Hyaluronidase",
+      "d": "Hyaluronic acid"
+    },
+    "answer_letter": "d",
+    "answer_text": "Hyaluronic acid",
+    "explanation": "Hyaluronic acid lubricates ligaments and tendons and is an important constituent of synovial fluid of bone joints, vitreous humour of eyes, etc.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 79,
+    "stem": "Troponin is a",
+    "options": {
+      "a": "Digestive enzyme",
+      "b": "Muscle protein",
+      "c": "High energy reservoir",
+      "d": "Water soluble vitamin"
+    },
+    "answer_letter": "b",
+    "answer_text": "Muscle protein",
+    "explanation": "Troponin is a muscle protein, associated with actin in thin filaments.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 80,
+    "stem": "Nucleus pulposes is found in",
+    "options": {
+      "a": "Brain",
+      "b": "Nucleus",
+      "c": "Intervertebral disc",
+      "d": "Liver"
+    },
+    "answer_letter": "c",
+    "answer_text": "Intervertebral disc",
+    "explanation": "Nucleus pulposes is the central soft part of intervertebral disc representing remains of notochord (shock absorber).",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 81,
+    "stem": "Colle's fracture is associated with",
+    "options": {
+      "a": "Femur",
+      "b": "Ulna",
+      "c": "Humerus",
+      "d": "Redius"
+    },
+    "answer_letter": "d",
+    "answer_text": "Redius",
+    "explanation": "A fracture of the distal end of radius, in which the distal fragment displaced posteriorly is called Colles' fracture.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 82,
+    "stem": "For how long, contraction of the muscles continues in sliding filament theory?",
+    "options": {
+      "a": "Till ATP binds to myosin head",
+      "b": "Till ADP binds to myosin head",
+      "c": "Till Ca2+ present in sarcoplasm",
+      "d": "Till polymerization of myosin head is going on"
+    },
+    "answer_letter": "c",
+    "answer_text": "Till Ca2+ present in sarcoplasm",
+    "explanation": "Sliding of actin and myosin filaments constitutes till the Ca2+ ions are pumped back to the sarcoplasmic cisternae, resulting in masking the actin filaments. This causes the return of Z lines back to their original position, i.e., relaxation",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 83,
+    "stem": "Osteoporosis is a",
+    "options": {
+      "a": "Age related disorder",
+      "b": "Gene related disorder",
+      "c": "Viral disease",
+      "d": "Bacterial disease"
+    },
+    "answer_letter": "a",
+    "answer_text": "Age related disorder",
+    "explanation": "Osteoporosis Age-related disorder characterized by decreased bone mass and increased chanes of pracheres. Decreased level of oestrogen is a common cause of this disease",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 84,
+    "stem": "Which statement is correct for muscle contraction?",
+    "options": {
+      "a": "Length of H-zone is decreased",
+      "b": "Length of A-band remains constant",
+      "c": "Length of I-band gets increased",
+      "d": "Length of two Z-line get increased"
+    },
+    "answer_letter": "b",
+    "answer_text": "Length of A-band remains constant",
+    "explanation": "During muscle contraction, actin and myosin interact to form actomyosin. According to sliding filament theory, cross bridge are formed by myosin filament to slide actin filament. During muscle contraction, length of A- band remains constant.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 85,
+    "stem": "The membrane sarcolemma is found over",
+    "options": {
+      "a": "Heart",
+      "b": "Muscle fiber",
+      "c": "Both (a) and (b)",
+      "d": "Nerve fiber"
+    },
+    "answer_letter": "b",
+    "answer_text": "Muscle fiber",
+    "explanation": "Sarcolemma is the tough elastic membrane formed by the modified plasma membrane over the muscle fibres.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 86,
+    "stem": "Human vertebral column is formed by",
+    "options": {
+      "a": "21 vertebrae",
+      "b": "30 vertebrae",
+      "c": "26 vertebrae",
+      "d": "33 vertebrae"
+    },
+    "answer_letter": "d",
+    "answer_text": "33 vertebrae",
+    "explanation": "Human vertebral column is formed by 33 vertebrae which are as follow: Cervical vertebrae - 7 Thoracic vertebrae - 12 Lumbar vertebrae - 5 Sacrum, sacral vertebrae - 5 Coccyx, coccygeal vertebrae - 4",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 87,
+    "stem": "The lactic acid generated during muscle contraction is converted to glycogen in",
+    "options": {
+      "a": "Muscles",
+      "b": "Kidney",
+      "c": "Pancreas",
+      "d": "Liver"
+    },
+    "answer_letter": "d",
+    "answer_text": "Liver",
+    "explanation": "During anaerobic situation, lactic acid formation becomes start by the body cells. Later on, this lactic acid is delivered by the blood to the liver, where lactic acid dehydrogenase enzyme converts lactic acid to pyruvic acid.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 88,
+    "stem": "Which of the following is important for muscle contraction and nerve impulse transmission?",
+    "options": {
+      "a": "Ca2+ ions",
+      "b": "Mg2+ ions",
+      "c": "Mn2+ ions",
+      "d": "Fe2+ ions"
+    },
+    "answer_letter": "a",
+    "answer_text": "Ca2+ ions",
+    "explanation": "Ca2+ ions is essential of muscle contraction, neuro- muscular functions and nerve impulse transmission.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 89,
+    "stem": "Which of the following statements is true with reference to the structure of a muscle fibre?",
+    "options": {
+      "a": "H-zone is present in the middle of A-band",
+      "b": "A-band is present in the middle of sarcomere",
+      "c": "M-line is present in the middle of H-zone",
+      "d": "All of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of the above",
+    "explanation": "All of the above. The thick filaments lies parallel to one another and thin filaments are present in orderly array between the thick filaments. In the centre of the I-band, there is a band of amorphous material called Z-line. In the middle of the A-band a comparatively less dark zone called H-zone of band is present. The area between the two Z-lines is called sarcomere. M-line is present, in the middle of H-zone",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 90,
+    "stem": "Striated appearance of the myofibrils is due to",
+    "options": {
+      "a": "Actin proteins",
+      "b": "Myosin proteins",
+      "c": "Both (a) and (b)",
+      "d": "None of these"
+    },
+    "answer_letter": "c",
+    "answer_text": "Both (a) and (b)",
+    "explanation": "Each myofibril has an alternate dark and light bands on it. A detailed study of the myofibril has established that the striated appearance is due to the distribution pattern of two important proteins, i.e., actin and myosin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 91,
+    "stem": "Latissimus dorsi muscles are",
+    "options": {
+      "a": "Muscles of fore arm",
+      "b": "Muscles of lower jaw",
+      "c": "Muscles of chest",
+      "d": "Muscles of shoulder"
+    },
+    "answer_letter": "d",
+    "answer_text": "Muscles of shoulder",
+    "explanation": "Latissimus dorsi is one of the pair of large triangular muscles on thoracic and lumbar areas of the back. The latissimus dorsi extends, adducts and rotates the arm medially, draws the shoulder back and down.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 92,
+    "stem": "A disease associated with joint is humans",
+    "options": {
+      "a": "Glaucoma",
+      "b": "Arthritis",
+      "c": "Hernia",
+      "d": "Horner's syndrome"
+    },
+    "answer_letter": "b",
+    "answer_text": "Arthritis",
+    "explanation": "Arthritis. Arthritis Inflammation of joints Rheumatoid arthritis Hard tissue deposites over articular cartilage along with the higher secretion of synovial fluid, causing pain and stiffness which leads to rheumatoid arthritis Osteoarthritis Tearing of articular cartilage and development of bony lumps at places causing pain, stiffness and permanent bending which lead to osteoarthritis",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 93,
+    "stem": "Standing on tip toe is an example of",
+    "options": {
+      "a": "Elevation",
+      "b": "Flexion",
+      "c": "Extension",
+      "d": "Retraction"
+    },
+    "answer_letter": "a",
+    "answer_text": "Elevation",
+    "explanation": "Elevation involves the raising of a part, e. g., standing on tiptoe, massetor raises the lower jaw, etc. Flexion involves the bending of a part over another, e. g., forearm towards upper arm by biceps, while extension involves straightening of a bent part, e. g., bent forearm is straightened or extended by triceps.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 94,
+    "stem": "An acromian process is characteristically found in the",
+    "options": {
+      "a": "Pelvic girdle of mammals",
+      "b": "Skull of frog",
+      "c": "Pectoral girdle of mammals",
+      "d": "Sperm of mammals"
+    },
+    "answer_letter": "c",
+    "answer_text": "Pectoral girdle of mammals",
+    "explanation": "An acromian process is found in pectoral girdle of mammals.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 95,
+    "stem": "Which of the below given bones divide olfactory capsules in rebbit into left and right halves? I. Nasals II. Premaxillae III. Maxillae IV. Mesethmoid",
+    "options": {
+      "a": "I",
+      "b": "IV",
+      "c": "II",
+      "d": "III"
+    },
+    "answer_letter": "d",
+    "answer_text": "III",
+    "explanation": "The olfactory capsule in the case of mammals (e. g., rabbit) is taken into the facial region. These capsules are dorsally bounded by an elongated, flat, membranous, nasal bone, ventrally by Y- shaped vomers and laterally by premaxilla and maxilla bone. Medially the two chambers are separated by a cartilaginous internasal septum of mesethmoid bone.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 96,
+    "stem": "The muscle band that remains unchanged during contraction and relaxation of the skeletal muscle is",
+    "options": {
+      "a": "I",
+      "b": "H",
+      "c": "A",
+      "d": "A-line"
+    },
+    "answer_letter": "c",
+    "answer_text": "A",
+    "explanation": "During contraction and relaxation of muscles, both I-band and H-zone progressively shorten and disappears. Dark A-band (anisotropic) undergo no change during contraction and relaxation of muscle fibres.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 97,
+    "stem": "Which of the following statements about the joints of humans is false?",
+    "options": {
+      "a": "Joints are essential for all types of movements involving bony parts",
+      "b": "Joints are the contact between bones or between bones and cartilages",
+      "c": "Fibrous joints are immovable",
+      "d": "Cartilaginous joints permits great movement"
+    },
+    "answer_letter": "d",
+    "answer_text": "Cartilaginous joints permits great movement",
+    "explanation": "Cartilaginous joints allows only some movements at the joints through the compression of the discs of cartilages, e. g., vertebrae of vertebral column",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 98,
+    "stem": "Each actin (thin filament) of is made up of",
+    "options": {
+      "a": "Two ‘F' (filamentous) actins",
+      "b": "Two filament tropomyosin",
+      "c": "Tropin",
+      "d": "All of the above"
+    },
+    "answer_letter": "a",
+    "answer_text": "Two ‘F' (filamentous) actins",
+    "explanation": "Two f-actins",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 99,
+    "stem": "Choose the correct statements",
+    "options": {
+      "a": "Synovial joints are freely movable",
+      "b": "Ball and socket, and hinge joints are the synovial joints",
+      "c": "Synovial joints are characterized by synovial cavity with fluid between the articulating surface of the two bones",
+      "d": "All of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of the above",
+    "explanation": "Structure of synovial joint is as follows (i) Synovial Cavity (a) Contains mucin, a lubricant for joint surfaces (b) Reduces friction between the joint surface (c)Allows the movements of nutrients and respiratory gases (ii) Hyaline Cartilage (a) Contains no blood vessels or nerves (b) Reduces the friction between bones during movement (c)Because of its elastic property, it also acts as shock absorber (iii) Fibrous Capsule (a) Formed by the number of ligaments (b) Arrangement in such a way, as to cope effectively with the particular stresses suffered by the joints (iv) Synovial membrane (a) Secretes synovial fluid (a clear sticky fluid) into the synovial cavity (b) Acts as water proof seal, preventing escape of synovial fluid (c) Allows movement of nutrients and respiratory gases",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 100,
+    "stem": "Select the correct statement with reference to muscle structure I. Each myosin is a polymerized protein II. Many meromyosin constitutes one thick filament (myosin) III. Each meromyosin's tail is called heavy meromyosin (HMM) and head is called light meromyosin (LMM) IV. The globular head is an active ATPase enzyme and has binding sites for ATP and active sites for actin Choose the option with correct statements",
+    "options": {
+      "a": "All except I and II",
+      "b": "All except III and IV",
+      "c": "All except III",
+      "d": "All except I and IV"
+    },
+    "answer_letter": "c",
+    "answer_text": "All except III",
+    "explanation": "All except III",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 101,
+    "stem": "Arrange the following steps of muscle contraction in the sequence of events occurring first I. Receptor sites on sarcolemma II. Nerve impulse III. Release of Ca2+ IV. Acetylcholine release V. Shortening of sarcomere VI. Synaptic cleft VII. Spread of impulse over sarcolemma on T-tubule The correct option is",
+    "options": {
+      "a": "II → IV → VI → I → VII → III → V",
+      "b": "II → IV → I → VI → VII → III → V",
+      "c": "II → IV → I → VI → VII → V → III",
+      "d": "IV → II → I → VI → VII → V → III"
+    },
+    "answer_letter": "a",
+    "answer_text": "II → IV → VI → I → VII → III → V",
+    "explanation": "Nerve impulse causes ↓ Acetylcholine release reaches to ↓ Synaptic cleft ↓ Sarcolemma have receptor which senses the acetylcholine ↓ Spread of the impulse through out the T-tubules ↓ Release of calcium from sarcoplasmic reticulum ↓ Breakdown of troponin ↓ Thin and thick filaments slides on each other and contraction starts",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 102,
+    "stem": "The region at the ends of the A-band of two adjoining sarcomeres is called",
+    "options": {
+      "a": "H-zone",
+      "b": "Z-band",
+      "c": "I-band",
+      "d": "M-zone"
+    },
+    "answer_letter": "c",
+    "answer_text": "I-band",
+    "explanation": "In the centre of each I-band is an elastic fibre called Z-line which bisects it. The thin filaments are firmly attached to the Z-line. The thick filaments in the A-band are also held together in the middle of this band by thin fibrous membrane called M-line. The A and I-band are arranged alternately throughout the length of myofibrils. The portion of the myofibrils between two successive Z-lines is considered as the functional unit of contraction called sarcomere",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 103,
+    "stem": "Intervertebral disc consists of a shock absorber connective tissue known as",
+    "options": {
+      "a": "Hyaline cartilage",
+      "b": "Elastic cartilage",
+      "c": "Fibro cartilage",
+      "d": "Reticulo cartilage"
+    },
+    "answer_letter": "c",
+    "answer_text": "Fibro cartilage",
+    "explanation": "Fibrocartilage possess thick dense bundles of collagen fibres in matrix. White fibrocartilage is the strongest cartilage. It occurs in joints between vertebrae functioning as shock absorber and also in pubic symphysis.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 104,
+    "stem": "Transverse ligament is found in",
+    "options": {
+      "a": "Axis",
+      "b": "Atlas",
+      "c": "Sacrum",
+      "d": "Thoracic vertebra"
+    },
+    "answer_letter": "b",
+    "answer_text": "Atlas",
+    "explanation": "A transverse ligament is found in atlas. It divides the neural foramen of atlas into a smaller anterior (front) odontoid fossa and a posterior, larger vertebral foramen.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 105,
+    "stem": "The region between two successive Z-lines in a myofibril is",
+    "options": {
+      "a": "Sarcomere",
+      "b": "Sarcosome",
+      "c": "Fascia",
+      "d": "Anisotropic band"
+    },
+    "answer_letter": "a",
+    "answer_text": "Sarcomere",
+    "explanation": "Sarcomere is the smallest contractile unit of muscle, which extends from one Z-disc to the next.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 106,
+    "stem": "Choose the correct statements",
+    "options": {
+      "a": "Axial skeleton comprises 80 bones",
+      "b": "Skull, vertebral column, sternum and ribs constitutes axial skeleton",
+      "c": "Skull have total 22 bones",
+      "d": "All of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of the above",
+    "explanation": "All of the above",
+    "needs_figure": false,
+    "duplicate": true,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 107,
+    "stem": "The ‘wish bone' or ‘merry throught bone' of bird is",
+    "options": {
+      "a": "Sternum",
+      "b": "Scapula",
+      "c": "Coracoid",
+      "d": "Clavicle"
+    },
+    "answer_letter": "d",
+    "answer_text": "Clavicle",
+    "explanation": "Clavicle is the wish bone of birds.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 108,
+    "stem": "Macrophages and leucocytes in blood exhibits",
+    "options": {
+      "a": "Amoeboid movement",
+      "b": "Ciliary movement",
+      "c": "Muscular movement",
+      "d": "Flagellar movement"
+    },
+    "answer_letter": "a",
+    "answer_text": "Amoeboid movement",
+    "explanation": "Specialized cells in human body like macrophages and leucocytes in blood exhibits amoeboid movement. It is affected by pseudopodia formed by the streaming of protoplasm (as in Amoeba). Cytoskeletal elements like microfilaments are also involved in amoeboid movement",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 109,
+    "stem": "A cricket player is fast chasing a ball in the field. Which one of the following groups of bones are directly contributing in this movement?",
+    "options": {
+      "a": "Femur, malleus , tibia, metatarsals",
+      "b": "Pelvis, ulna, patella, tarsals",
+      "c": "Sternum, femur, tibia, fibula",
+      "d": "Tarsals, femur, metatarsals, tibia"
+    },
+    "answer_letter": "d",
+    "answer_text": "Tarsals, femur, metatarsals, tibia",
+    "explanation": "Tarsals, femur, metatarsals and tibia are parts of hind limb bones that mainly take part during chasing a ball in the field by a cricket player.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 110,
+    "stem": "Pelvic girdle of rabbit consists of",
+    "options": {
+      "a": "Ilium, ischium and pubis",
+      "b": "Ilium, ischium and coracoids",
+      "c": "Coracoid, scapula and clavicle",
+      "d": "Ilium, coracoid and scapula"
+    },
+    "answer_letter": "a",
+    "answer_text": "Ilium, ischium and pubis",
+    "explanation": "The pelvic girdle of rabbit consists of two halves or innominate bones, each innominate bone consisting of 3 parts; ilium, ischium and pubis.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 111,
+    "stem": "Ilium, ischium, pubis are the",
+    "options": {
+      "a": "Cervical vertebrae",
+      "b": "Pectoral bones",
+      "c": "Coaxal bones",
+      "d": "Thoracic bones"
+    },
+    "answer_letter": "c",
+    "answer_text": "Coaxal bones",
+    "explanation": "Innominate (mean no name) are called hip bones (coaxae). Coaxal bone are (i) Ischium (ii) Pubis (iii) Ilium",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 112,
+    "stem": "Low level of Ca2+ ions in muscles result in",
+    "options": {
+      "a": "Rapid spasms",
+      "b": "Wild contractions",
+      "c": "Both (a) or (b)",
+      "d": "None of the above"
+    },
+    "answer_letter": "c",
+    "answer_text": "Both (a) or (b)",
+    "explanation": "Rapid spasm is also called wild contraction of the muscles. It takes place due to the low level of Ca2+ ions in the sarcoplasmic reticulum or during the muscular contraction the level of Ca2+ lowers ions than the normal concentration",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 113,
+    "stem": "In a vertebrate, which germ layer forms the skeleton muscles?",
+    "options": {
+      "a": "Ectoderm",
+      "b": "Endoderm",
+      "c": "Mesoderm",
+      "d": "Both (a) and (c)"
+    },
+    "answer_letter": "c",
+    "answer_text": "Mesoderm",
+    "explanation": "Germ Layer Structure Formed Ectoderm Nervous system Mesoderm Connective tissue like bones, skeleton muscle Endoderm Respiratory system",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 114,
+    "stem": "Muscle is attached to bone by",
+    "options": {
+      "a": "Tendon",
+      "b": "Ligament",
+      "c": "Insertion",
+      "d": "Cartilage"
+    },
+    "answer_letter": "a",
+    "answer_text": "Tendon",
+    "explanation": "Tendons are the white fibrous connective tissue, which joins muscles to bones.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 115,
+    "stem": "Which of the following pairs is correcrly matched?",
+    "options": {
+      "a": "Cartilaginous joint- skull bones",
+      "b": "Hinge joint- Between vertebrae",
+      "c": "Fibrous joint- Between phalanges",
+      "d": "Gliding joint- Between zygapophyses of the successive vertebrae"
+    },
+    "answer_letter": "d",
+    "answer_text": "Gliding joint- Between zygapophyses of the successive vertebrae",
+    "explanation": "Gliding joint is present between zygapophyses of the successive vertebrae. In this joint, articular ends of two bones are either flat or slightly curved to allow sliding on gliding movement.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 116,
+    "stem": "Choose the correct properties of muscle fibres I. Muscle fibre is lined by the plasma membrane called sarcolemma II. Cytoplasm of the muscle fibre is called protoplasm III. Sarcolemma of the muscle fibre encloses the sarcoplasm IV. Muscle fibre is syncitium Select the correct option",
+    "options": {
+      "a": "All except II",
+      "b": "All except I",
+      "c": "All except III",
+      "d": "All except IV"
+    },
+    "answer_letter": "a",
+    "answer_text": "All except II",
+    "explanation": "Each muscle fibre is lined by the plasma membrane called sarcolemma enclosing the sarcoplasm. Muscle fibre is a syncitium as the sarcoplasm contains many nuclei. The endoplasmic reticulum, i.e., sarcoplasmic reticulum of the muscle fibres is the store house of calcium ions. A characteristic feature of muscle fibre is the presence of large number of parallely arranged filaments in the sarcoplasm called myofilaments or myofibrils",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 117,
+    "stem": "Identify the state of sarcomere in the diagram and choose the correct option accordingly",
+    "options": {
+      "a": "A-Contracting, B-Relaxed, C-Maximally contracted",
+      "b": "A-Maximally contracted, B-Contracting, C-Relaxed",
+      "c": "A-Relaxed, B-Contracting, C-Maximally contracted",
+      "d": "A-Relaxed, B-Maximally contracted, C-Contracting"
+    },
+    "answer_letter": "c",
+    "answer_text": "A-Relaxed, B-Contracting, C-Maximally contracted",
+    "explanation": "A-Relaxed, B-Contracting, C-Maximally contracted",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 118,
+    "stem": "In Paraecium, cilia helps in",
+    "options": {
+      "a": "Movement of cytopharynx",
+      "b": "Locomotion",
+      "c": "Both (a) and (b)",
+      "d": "Reproduction"
+    },
+    "answer_letter": "c",
+    "answer_text": "Both (a) and (b)",
+    "explanation": "Locomotory structures need not to be different from those affecting the other types of movements. For example, in Paramecium, cilia helps in the movement of food through cytopharynx and in locomotion as well. Hydra can use its tentacles for capturing its prey and also use them for locomotion. We use limbs for changes in body postures and locomotion as well",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 119,
+    "stem": "What will happen if ligaments are cut or broken?",
+    "options": {
+      "a": "Bones will move freely at joints",
+      "b": "No movement at joint",
+      "c": "Bone will become unfixed",
+      "d": "Bone will become fixed"
+    },
+    "answer_letter": "c",
+    "answer_text": "Bone will become unfixed",
+    "explanation": "Ligaments are specialized connective tissues, which connect bones together.Hence if they are cut or broken, the bone will become unfixed.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 120,
+    "stem": "This joint is made for power",
+    "options": {
+      "a": "Joint between vertebrae",
+      "b": "Mandibular joint",
+      "c": "Knee joint",
+      "d": "Suture in cranium"
+    },
+    "answer_letter": "b",
+    "answer_text": "Mandibular joint",
+    "explanation": "Movement of organ occur due to pulling of the bones caused by the force generated by contracting muscles. Movement takes place along the joints. These all function as lever, which are divided into three categories. These levers are aimed at powar and speed. The mandibular joint is for power. It is a joint between the head of mandible and the mandibular fossa and articular fubercle of the temporal bone. It is also called temporomandibular joint.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 121,
+    "stem": "Slow muscle fibres are found in",
+    "options": {
+      "a": "Eye",
+      "b": "Leg",
+      "c": "Stomach",
+      "d": "Heart"
+    },
+    "answer_letter": "b",
+    "answer_text": "Leg",
+    "explanation": "Gastrocnemius muscle of leg have slow muscle fibres. Slow fibres are specialized to enable them to continue contraction for extending periods, long after a fast muscle would have become fatigued.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 122,
+    "stem": "Decreased level of oestrogen is human body leads to",
+    "options": {
+      "a": "Myasthenia gravis",
+      "b": "Muscular dystrophy",
+      "c": "Osteoporosis",
+      "d": "Gout"
+    },
+    "answer_letter": "c",
+    "answer_text": "Osteoporosis",
+    "explanation": "Osteoporosis. Osteoporosis Age-related disorder characterized by decreased bone mass and increased chanes of pracheres. Decreased level of oestrogen is a common cause of this disease",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 123,
+    "stem": "Sarcomere is a",
+    "options": {
+      "a": "Functional unit of contraction",
+      "b": "Portion of myofibril present in between two M-lines",
+      "c": "Complete bundle of muscles",
+      "d": "Portion of myofibril present in between two A-bands"
+    },
+    "answer_letter": "a",
+    "answer_text": "Functional unit of contraction",
+    "explanation": "Functional unit of contraction is called sarcomere. It is present between the two Z-lines",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 124,
+    "stem": "I-bands of myofibrils are bisected by",
+    "options": {
+      "a": "A-bands",
+      "b": "H-zone",
+      "c": "Z-lines",
+      "d": "M-lines"
+    },
+    "answer_letter": "c",
+    "answer_text": "Z-lines",
+    "explanation": "I-band or anisotropic band contains the actin filaments that's why they are thinner then myosin filament. They are bisected by Z-line into two",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 125,
+    "stem": "In which of the following, growth is possible through increase in volume?",
+    "options": {
+      "a": "Cartilage",
+      "b": "Striated muscle",
+      "c": "Never fiber",
+      "d": "Lens of eye"
+    },
+    "answer_letter": "a",
+    "answer_text": "Cartilage",
+    "explanation": "Growth occurs in body parts or cells through four different phages, as growth in cartilage occurs by secretion of extracellular matrix. Striated muscles grow through increase in volume. Nerve fibres grow by extension and growth of axons and dendrites, while lens of eye grow by multiplication of cells.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 126,
+    "stem": "First vertebrae in human is called",
+    "options": {
+      "a": "Axis",
+      "b": "Atlas",
+      "c": "Lumber",
+      "d": "Cervical"
+    },
+    "answer_letter": "b",
+    "answer_text": "Atlas",
+    "explanation": "The first vertebra is the atlas and it articulates with the occipital condyles. It is articulated to the skull",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 127,
+    "stem": "Consider the following statements. VI. In man, vertebral column has 33 bones organized as 28 bones. VII. Pelvic girdle is made up of two fused bones only. VIII. Osteoporosis is characterized by micro-architectural deterioration of the bone.",
+    "options": {
+      "a": "I is correct",
+      "b": "II is correct",
+      "c": "III is correct",
+      "d": "I is incorrect"
+    },
+    "answer_letter": "c",
+    "answer_text": "III is correct",
+    "explanation": "Osteoporosis is a disease, in which bones loses minerals and fibres from its matrix. Imbalances of hormones like calcitonin, parathyroid and sex hormones, deficiencies of calcium and vitamin-D are the main causes of osteoporosis.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 128,
+    "stem": "Bones of the limbs along with their girdles constitutes the",
+    "options": {
+      "a": "Apendicular skeleton",
+      "b": "Axial skeleton",
+      "c": "Apex skeleton",
+      "d": "Axis skeleton"
+    },
+    "answer_letter": "a",
+    "answer_text": "Apendicular skeleton",
+    "explanation": "Appendicular skeleton lies laterally and is attached to axial skeleton. It is made up of girdles (pectoral and pelvic) and limb bones (forelimb and hindlimb). Pectoral girdle and pelvic girdle supports forelimb and hindlimb respectively. The appendicular skeleton consists of 126 bones",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 129,
+    "stem": "Hydra can use its tentacles for",
+    "options": {
+      "a": "Capturing its prey",
+      "b": "Locomotion",
+      "c": "Digestion",
+      "d": "Both (a) and (b)"
+    },
+    "answer_letter": "d",
+    "answer_text": "Both (a) and (b)",
+    "explanation": "Both (a) and (b). Locomotory structures need not to be different from those affecting the other types of movements. For example, in Paramecium, cilia helps in the movement of food through cytopharynx and in locomotion as well. Hydra can use its tentacles for capturing its prey and also use them for locomotion. We use limbs for changes in body postures and locomotion as well",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 130,
+    "stem": "Which one of the following is wrongly matched?",
+    "options": {
+      "a": "Myosin-Contractile protein",
+      "b": "Tendon- Connective tissue",
+      "c": "Smooth muscle- Involuntary muscle",
+      "d": "Red muscle- Myoglobin"
+    },
+    "answer_letter": "c",
+    "answer_text": "Smooth muscle- Involuntary muscle",
+    "explanation": "Troponin is a component of thin filaments (along with actin and tropomyosin) and is the protein (globular ) to which calcium binds to accomplish the regulation of muscle (cardiac and skeletal) contraction.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 131,
+    "stem": "Hinge joint is present between",
+    "options": {
+      "a": "Humerus and ulna",
+      "b": "Femur and pectoral girdle",
+      "c": "Humerus and pelvic girdle",
+      "d": "All of the above"
+    },
+    "answer_letter": "a",
+    "answer_text": "Humerus and ulna",
+    "explanation": "Hinge joint is a perfect joint or synovial joint. Movement takes place only in one direction or one plane, e. g., joint between humerus and ulna (e. g., elbow joint), knee joint.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 132,
+    "stem": "In the body, the membrane surrounding the bone is known as",
+    "options": {
+      "a": "Periosteum",
+      "b": "Endosteum",
+      "c": "Perichodrium",
+      "d": "Chondrocytes"
+    },
+    "answer_letter": "a",
+    "answer_text": "Periosteum",
+    "explanation": "The bone in the body is surrounded by periosteum. The periosteum comprises two distinct layer, a thin outer layer of fibrous connective tissue and a layer of osteoblasts.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 133,
+    "stem": "Which of the following is a part of pectoral girdle?",
+    "options": {
+      "a": "Ilium",
+      "b": "Ischium",
+      "c": "Acetabulum",
+      "d": "Glenoid cavity"
+    },
+    "answer_letter": "d",
+    "answer_text": "Glenoid cavity",
+    "explanation": "Pectoral girdle or shoulder girdle is composed of two separate halves. Each half consists of the scapula of shoulder bone, coracoid process and clavicle or collar bone. At the junction of scapula and clavicle, is a concave depression, called glenoid cavity, which articulates with the head of the humerus to form a ball and socket joint.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 134,
+    "stem": "The joint of femur, with pelvic girdle is",
+    "options": {
+      "a": "Hinge joint",
+      "b": "Pivot joint",
+      "c": "Non-movable joint",
+      "d": "Ball and socket joint"
+    },
+    "answer_letter": "d",
+    "answer_text": "Ball and socket joint",
+    "explanation": null,
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 135,
+    "stem": "Which one is wrongly matched?",
+    "options": {
+      "a": "Tendon – Connective tissue",
+      "b": "Smooth muscle – Involuntary muscle",
+      "c": "Red muscle – Myoglobin",
+      "d": "Troponin – Fibrous protein"
+    },
+    "answer_letter": "d",
+    "answer_text": "Troponin – Fibrous protein",
+    "explanation": "Troponin is globular protein not fibrous protein is tropomyocin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 136,
+    "stem": "Which of the following statements are wrong with reference to muscles? I. Cardiac fibres are branched with one or more nuclei II. Smooth muscles are unbranched and cylindrical III. Striated muscles never performs anaerobic respiration IV. Cardiae muscles are non-striated Correct option with all wrong statements is-",
+    "options": {
+      "a": "II and III",
+      "b": "I and IV",
+      "c": "III and IV",
+      "d": "I and III"
+    },
+    "answer_letter": "a",
+    "answer_text": "II and III",
+    "explanation": "Hyaluronic acid lubricate the ligaments and tendons and is an important constituent of synovial fluid of the bone joints, vitreous humur of eyes. etc.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 137,
+    "stem": "Cytoplasmic streaming movement is the characteristic of",
+    "options": {
+      "a": "Prokaryotes",
+      "b": "Eukaryotes",
+      "c": "Virus",
+      "d": "All of these"
+    },
+    "answer_letter": "b",
+    "answer_text": "Eukaryotes",
+    "explanation": "Cytoplasmic streaming movement is also called cyclosis. Cyclosis helps in the circulation of material in the cells (inside eukaryotic cells)",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 138,
+    "stem": "Olecranon fossa is present over",
+    "options": {
+      "a": "Scapula",
+      "b": "Ulna",
+      "c": "Radius",
+      "d": "Humerus"
+    },
+    "answer_letter": "d",
+    "answer_text": "Humerus",
+    "explanation": "Humerus is the bone of upper arm. It articulates with ulna of lower arm. Two depressions just above trochlea-the olecranon fossa upon posterior and coracoids fossa upon anterior surfaces respectively receive olecranon process of ulna, when our arm extends and coronoid process of ulna when our arm relaxes.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 139,
+    "stem": "In which of the following condition, progressive degeneration of skeletal muscles happens?",
+    "options": {
+      "a": "Myasthenia gravis",
+      "b": "Muscular dystrophy",
+      "c": "Tetany",
+      "d": "Arthritis"
+    },
+    "answer_letter": "b",
+    "answer_text": "Muscular dystrophy",
+    "explanation": "Muscular dystrophy. Muscular dystrophy Progressive degradation of skeletal muscle mostly due to genetic disorder",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 140,
+    "stem": "Gout happens due to accumulation of is joints",
+    "options": {
+      "a": "Glucose crystals",
+      "b": "Uric acid crystals",
+      "c": "Urea crystals",
+      "d": "Ammonia crystals"
+    },
+    "answer_letter": "b",
+    "answer_text": "Uric acid crystals",
+    "explanation": "Gout is generally a old age disorder in which inflammation of joints accurs due to the line accumulation of uric acid crystals",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 141,
+    "stem": "Identify the correctly labeled diagram",
+    "options": {
+      "a": "",
+      "b": "",
+      "c": "",
+      "d": ""
+    },
+    "answer_letter": "a",
+    "answer_text": null,
+    "explanation": null,
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": false,
+    "usable": false
+  },
+  {
+    "number": 142,
+    "stem": "Number of tarsals, metatarsals and phalanges in human skeleton is",
+    "options": {
+      "a": "7,5,14",
+      "b": "8,5,14",
+      "c": "9,5,14",
+      "d": "5,6,7"
+    },
+    "answer_letter": "a",
+    "answer_text": "7,5,14",
+    "explanation": "Hindlimb Leg bones Each lower limb has 30 bones Femur (2) – Thigh Patella (2) – Knee Tibia (2) – Shank Fibula (2) – Shank Tarsal (14 = 2 × 7) – Ankle Metatarsal (10 = 2 × 5) – Sole Phalangies – (28 = 2 × 14) – Toes",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 143,
+    "stem": "Human skull is",
+    "options": {
+      "a": "Monocondylic",
+      "b": "Dicondylic",
+      "c": "Procoelous",
+      "d": "Heterocoelous"
+    },
+    "answer_letter": "b",
+    "answer_text": "Dicondylic",
+    "explanation": "The human skull articulates with the superior region of the vertebral column with the help of two occipital condyles, that's why human skull is called dicondylic skull",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 144,
+    "stem": "In the thin filament of skeletal muscle fibre, a small globular protein that masks the active sites on the F- actin L, is",
+    "options": {
+      "a": "G-actin",
+      "b": "Actin",
+      "c": "Tropomyosin",
+      "d": "Troponin"
+    },
+    "answer_letter": "d",
+    "answer_text": "Troponin",
+    "explanation": "The thin filament of skeletal muscle fibre is composed of three distinct proteins, i. e., actin, tropomyosin and troponin. Troponin-I inhibits the F-actin –mysosin intraction and also binds to other components of troponin. Tropomyosin is fibrous molecule that attaches to F-actin in the groove between its filaments.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 145,
+    "stem": "Haversian canal is found in the bone of",
+    "options": {
+      "a": "Mammals",
+      "b": "Reptiles",
+      "c": "Aves",
+      "d": "Pisces"
+    },
+    "answer_letter": "a",
+    "answer_text": "Mammals",
+    "explanation": "Presence of Haversian canal is the characteristic feature of mammalian bones.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 146,
+    "stem": "Identify the synovial joints among the given articles I. Ball and socket II. Hinge joint III. Pivot joints IV. Sutures of skull V. Vertebral joints Select the option containing correct articles",
+    "options": {
+      "a": "I, II, III and IV",
+      "b": "I, III, IV and V",
+      "c": "II, III, IV and V",
+      "d": "I, II and III"
+    },
+    "answer_letter": "d",
+    "answer_text": "I, II and III",
+    "explanation": "Synovial joints are of following types (i) Ball and Socket Joint Between humerous and pectoral girdle (ii) Hinge Joints Knee joint (iii) Pivot Joint Between atlas and axis (iv) Gliding joints Between carpals (v) Saddle joints Between carpals and metacarpals of thumb",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 147,
+    "stem": "Atlas and axis are joined by",
+    "options": {
+      "a": "Hinge joint",
+      "b": "Pivot joint",
+      "c": "Saddle joint",
+      "d": "None of these"
+    },
+    "answer_letter": "b",
+    "answer_text": "Pivot joint",
+    "explanation": "Atlas and axis are joined by pivot joint. It is also known as rotatoria (rotatory joint). Pivot joint fixes one of the two bones in its place and bear a peg like process over, which the other bone rotates.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 148,
+    "stem": "The number of cervical vertebrae present in giraffe is",
+    "options": {
+      "a": "14",
+      "b": "5",
+      "c": "4",
+      "d": "12"
+    },
+    "answer_letter": "c",
+    "answer_text": "4",
+    "explanation": "Almost all mammals (including giraffe) have seven cervical vertebrae, of which first is atlas and second is axis.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 149,
+    "stem": "Each myofibrils of muscles contains",
+    "options": {
+      "a": "Regular dark bands",
+      "b": "Regular light bands",
+      "c": "Both (a) and (b)",
+      "d": "Alternate dark and light bands"
+    },
+    "answer_letter": "d",
+    "answer_text": "Alternate dark and light bands",
+    "explanation": "Each myofibrils contains alternate dark and light bands. Light bands contains actin and is called I- band or isotropic band, whereas the dark bands are called A or anisotropic bands containing myosin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 150,
+    "stem": "Functional unit of skeletal muscle is called",
+    "options": {
+      "a": "Sarcomere",
+      "b": "Twitch",
+      "c": "Z-band",
+      "d": "None of these"
+    },
+    "answer_letter": "a",
+    "answer_text": "Sarcomere",
+    "explanation": "The skeleton muscles bring about voluntary movement under conscious control of brain and hence, called voluntary muscles. The segment of a fibril between two adjacent Z-bands is called a sarcomere.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 151,
+    "stem": "Globular head with a short arm and a tail are the two imperfect part of",
+    "options": {
+      "a": "F-actin",
+      "b": "G-actin",
+      "c": "Tropomyosin",
+      "d": "Meromyosin"
+    },
+    "answer_letter": "d",
+    "answer_text": "Meromyosin",
+    "explanation": "Globular head with short arm and the tail are the part of HMM (Heavy Meromyosin) and LMM (Light Meromysoin) respectively. These are the parts of meromyosin filament. Many meromyosin filaments polymerized to form thick filaments (myosin)",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 152,
+    "stem": "In rabbit, end of a long bone is connected to another by",
+    "options": {
+      "a": "Tendon",
+      "b": "ligaments",
+      "c": "Muscle",
+      "d": "Cartilage"
+    },
+    "answer_letter": "b",
+    "answer_text": "ligaments",
+    "explanation": "Ligaments consist of mainly collagen fibres and some elastic fibres. It connects end of a long bone to another.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 153,
+    "stem": "Synsacrum of fowl consists of about",
+    "options": {
+      "a": "29 vertebrae",
+      "b": "3 vertebrae",
+      "c": "16 vertebrae",
+      "d": "Single vertebrae"
+    },
+    "answer_letter": "c",
+    "answer_text": "16 vertebrae",
+    "explanation": "Synsacrum is the thoracic region of vertebral column in fowl. It consists of about 16 fused vertebrae and provides support to ilia bones of immense pelvic girdle.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 154,
+    "stem": "Actin and myosin filaments of muscles are also called",
+    "options": {
+      "a": "Thick and thin filaments respectively",
+      "b": "Thin and thick filaments respectively",
+      "c": "Black and white filaments respectively",
+      "d": "White and black filaments respectively"
+    },
+    "answer_letter": "b",
+    "answer_text": "Thin and thick filaments respectively",
+    "explanation": "Thin and thick filament respectively. Both proteins, i.e., actin and myosin are arranged as rod-like structure, parallel to each other and also to the longitudinal axis of the myofibrils. Actin filaments are thinner as compared to myosin filaments, hence they are commonly called thin and thick filaments respectively",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 155,
+    "stem": "A sarcomere in the myofibrils of muscle is found in between",
+    "options": {
+      "a": "2 M-lines",
+      "b": "2 Z-lines",
+      "c": "2 H-lines",
+      "d": "2 A-bands"
+    },
+    "answer_letter": "b",
+    "answer_text": "2 Z-lines",
+    "explanation": "2 Z-lines. The thick filaments lies parallel to one another and thin filaments are present in orderly array between the thick filaments. In the centre of the I-band, there is a band of amorphous material called Z-line. In the middle of the A-band a comparatively less dark zone called H-zone of band is present. The area between the two Z-lines is called sarcomere. M-line is present, in the middle of H-zone",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 156,
+    "stem": "Identify the muscle which represents the following characteristics and choose the correct option accordingly I. Transportation of food through the digestive tract II. Transportation of gametes through the genital tract",
+    "options": {
+      "a": "Skeletal muscles",
+      "b": "Visceral muscles",
+      "c": "Cardiac muscles",
+      "d": "Striated muscles"
+    },
+    "answer_letter": "b",
+    "answer_text": "Visceral muscles",
+    "explanation": "Visceral muscles. Visceral muscles are located in the inner wall of hollow visceral organs of the body like the alimentary canal, reproductive tract, etc. They don't exhibit any striation and are smooth in appearance hence they are called smooth muscles (non-striated muscles). Their activities are not under the voluntary control of the nervous system and are therefore, called involuntary muscles. They assist, for example, in the transportation of food through the digestive tract and gametes through the genital tract",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 157,
+    "stem": "Middle ear contains three tiny bones I. Maxillae II. Malleus III. Incus IV. Stapes V. Vomer",
+    "options": {
+      "a": "I, II and III",
+      "b": "II, III and IV",
+      "c": "III, IV and V",
+      "d": "I, II and V"
+    },
+    "answer_letter": "b",
+    "answer_text": "II, III and IV",
+    "explanation": "Each middle ear contains three tiny bones (i) Malleus (ii) Incus (iii) Stapes which are collectively called ear ossicles",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 158,
+    "stem": "I. Myoglobin in very less quantity II. Appear pale or whitish III. Mitochondria are very few IV. Sarcoplasmic reticulum in large quantity Given characteristics of muscles fibres be long to",
+    "options": {
+      "a": "White fibres",
+      "b": "Green fibres",
+      "c": "Red fibres",
+      "d": "Pink fibres"
+    },
+    "answer_letter": "a",
+    "answer_text": "White fibres",
+    "explanation": "White Skeletal Muscle (Fast twitch fibre) Their fibres are much thicker and of light colour due to the absense of myoglobin. The number of mitochondria is low in white fibres. They have little or no store of oxygen. They are meant for fast and strenous physical activity over a short duration as they get tired soon. They carryout anaerobic contraction with accumulating lactic acid, e. g., muscles of eye ball, flight muscle of fast flying birds such as sparrows",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 159,
+    "stem": "Which ion binds with troponin during muscle contraction?",
+    "options": {
+      "a": "HCO3 -",
+      "b": "Ca2+",
+      "c": "Cl-",
+      "d": "Na+"
+    },
+    "answer_letter": "b",
+    "answer_text": "Ca2+",
+    "explanation": "Ca2+",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 160,
+    "stem": "Muscle contraction is initiated by the signal sent by",
+    "options": {
+      "a": "CNS",
+      "b": "PNS",
+      "c": "ANS",
+      "d": "Neutral transmitters"
+    },
+    "answer_letter": "a",
+    "answer_text": "CNS",
+    "explanation": "Muscle contraction is initiated by a signal sent by Central Nervous System (CNS), via motor neurons. A motor neuron along with the muscle fibres connected to it constitutes a motor unit",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 161,
+    "stem": "Haversian canals are found in",
+    "options": {
+      "a": "Internal ear of mammal",
+      "b": "External ear of mammal",
+      "c": "Long bone of rabbit",
+      "d": "Spinal cord"
+    },
+    "answer_letter": "c",
+    "answer_text": "Long bone of rabbit",
+    "explanation": "Haversian canals are characteristic feature of long bone of mammals. The Haversian canals are interconnected by Volkmann's canals to form Haversian system. Its main function is transportation of nutrients and O2 through blood.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 162,
+    "stem": "What is the purpose of locomotion performed by animals? I. Search of food II. Search of shelter III. Search of mate IV. Search of suitable breeding grounds V. Search of favourable climate conditions VI. Escaping from enemies/predators Choose the correct option",
+    "options": {
+      "a": "All except V",
+      "b": "All except IV",
+      "c": "All except II",
+      "d": "All of these"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of these",
+    "explanation": "Methods of locomotion performed by animals vary with their habitats and the demand of the situations. However, locomotion is generally performed for the search of food, shelter, mate, suitable breeding grounds, favourable climate condition or to escape from enemies/predators",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 163,
+    "stem": "Flat bone on the ventral midline of thorax is called",
+    "options": {
+      "a": "Coccyx",
+      "b": "Sternum",
+      "c": "Sacrum",
+      "d": "Ribs"
+    },
+    "answer_letter": "b",
+    "answer_text": "Sternum",
+    "explanation": null,
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 164,
+    "stem": "Which muscle component is the smallest among the given options?",
+    "options": {
+      "a": "Muscle fibre",
+      "b": "Myofibril",
+      "c": "Actin",
+      "d": "Sarcomere"
+    },
+    "answer_letter": "c",
+    "answer_text": "Actin",
+    "explanation": "Actin and myosin polymerise to form myofibrils. Several myofibrils forms muscle fibre and several muscle fibres form muscle fasciculus",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 165,
+    "stem": "Choose the wrongly matched option",
+    "options": {
+      "a": "Frontal bone-1",
+      "b": "Parietal bones-2",
+      "c": "Temporal bone-1",
+      "d": "Sphenoid bone-1"
+    },
+    "answer_letter": "c",
+    "answer_text": "Temporal bone-1",
+    "explanation": "Temporal bone are two in number",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 166,
+    "stem": "Cartilage has slightly pliable matrix due to",
+    "options": {
+      "a": "Chondroitin salts",
+      "b": "Osteoblast",
+      "c": "Chondroclast",
+      "d": "Osteoclast"
+    },
+    "answer_letter": "a",
+    "answer_text": "Chondroitin salts",
+    "explanation": "Chondroitin salt. Bone and cartilage are specialized connective tissues. The former has a very hard matrix due to calcium salts in it and the later has slightly pliable matrix due to chondroitin salts",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 167,
+    "stem": "In humans, true ribs connects to ...A... and ...B... dorsally and ventealiy respectively Dorsally to Ventrally to",
+    "options": {
+      "a": "Sternum Vertebral column",
+      "b": "Sternum Stapes",
+      "c": "Vertebral column Sternum",
+      "d": "Vertebral column Incus"
+    },
+    "answer_letter": "c",
+    "answer_text": "Vertebral column Sternum",
+    "explanation": "True ribs are the ribs, which connects dorsally to vertebrae column and ventrally to the sternum. First seven pairs of ribs are the true ribs",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 168,
+    "stem": "Myofilaments or myofibrils are",
+    "options": {
+      "a": "Obliquely arranged filaments of muscle fibre",
+      "b": "Parallely arranged filaments of muscle fibre",
+      "c": "Horizontally arranged filaments of muscle fibre",
+      "d": "Radially arranged filaments of muscle fibre"
+    },
+    "answer_letter": "b",
+    "answer_text": "Parallely arranged filaments of muscle fibre",
+    "explanation": "Parallely arranged filament of muscle fibre. Each muscle fibre is lined by the plasma membrane called sarcolemma enclosing the sarcoplasm. Muscle fibre is a syncitium as the sarcoplasm contains many nuclei. The endoplasmic reticulum, i.e., sarcoplasmic reticulum of the muscle fibres is the store house of calcium ions. A characteristic feature of muscle fibre is the presence of large number of parallely arranged filaments in the sarcoplasm called myofilaments or myofibrils",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 169,
+    "stem": "Select the correct statements with reference to muscles I. Cardiac muscles are non-striated II. All non-striated muscles are involuntary III. All movements leads to locomotion IV. Micro filaments all involved in amoeboid movements Correct option with all wrong statements is-",
+    "options": {
+      "a": "I and III",
+      "b": "I and II",
+      "c": "III and IV",
+      "d": "II and IV"
+    },
+    "answer_letter": "d",
+    "answer_text": "II and IV",
+    "explanation": null,
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 170,
+    "stem": "Ciliary movement occurs in most of our internal tubular organs which are lined by ...A epithelium. The coordinated movement of cilia in the ...B... help us in removing dust particles. Passage of ova through female reproductive tract is facilitated by the ...C... movement Identify A, B and C to complete the given NCERT statement",
+    "options": {
+      "a": "A-squamous, B-trachea, C-ciliary",
+      "b": "A-cuboidal, B-trachea, C-ciliary",
+      "c": "A-ciliated B-trachea, C-amoeboid",
+      "d": "A-stratified, B-trachea, C-amoeboid"
+    },
+    "answer_letter": "c",
+    "answer_text": "A-ciliated B-trachea, C-amoeboid",
+    "explanation": "A-Ciliated B-Trachea, C-Amoeboid",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 171,
+    "stem": "The clavicle articulates with.........of scapula.",
+    "options": {
+      "a": "Acromion process",
+      "b": "Glenoid cavity",
+      "c": "Acetabulum cavity",
+      "d": "Ball and socket joint"
+    },
+    "answer_letter": "b",
+    "answer_text": "Glenoid cavity",
+    "explanation": "Each half pectoral girdle consists of suprascapula, scapula, coracoids, precoracoid, epicoracoid and paraglenoid cartilage, Clavicle is a slender rod, separated from the coracoids by a wide gap called coracoids foramen. Posteriorly scapula forms the upper half of a deep cup-like depression the glenoid cavity for articulation with the humerus bone of forelims.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 172,
+    "stem": "Elbow joint is an example of",
+    "options": {
+      "a": "Pivot joint",
+      "b": "Hinge joint",
+      "c": "Gliding joint",
+      "d": "Ball and socket joint"
+    },
+    "answer_letter": "b",
+    "answer_text": "Hinge joint",
+    "explanation": "In hinge joint, the convex surface of one bone fits into the concave surface of another bone, e. g., knee, elbow and interphalangeal joints.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 173,
+    "stem": "The thin filaments of a muscle fiber are made up of",
+    "options": {
+      "a": "Actin, troponin, tropomyosin",
+      "b": "Actin, troponin",
+      "c": "Myosin,troponin",
+      "d": "Actin, tropomyosin"
+    },
+    "answer_letter": "a",
+    "answer_text": "Actin, troponin, tropomyosin",
+    "explanation": "The thin filaments of a muscle fibre are made up of actin, troponin and tropomyosin.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 174,
+    "stem": "Motor unit is a",
+    "options": {
+      "a": "Neuron",
+      "b": "Muscle fibre",
+      "c": "Motor neuron with muscle fibre",
+      "d": "All of the above"
+    },
+    "answer_letter": "c",
+    "answer_text": "Motor neuron with muscle fibre",
+    "explanation": "Motor neuron with muscle fibre. Muscle contraction is initiated by a signal sent by Central Nervous System (CNS), via motor neurons. A motor neuron along with the muscle fibres connected to it constitutes a motor unit",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 175,
+    "stem": "Based on their location in humans body or animals types of muscles are I. skeletal II. visceral III. cardiac IV. non-visceral The correct option is",
+    "options": {
+      "a": "I and II",
+      "b": "II and IV",
+      "c": "I, II and III",
+      "d": "I, III and IV"
+    },
+    "answer_letter": "c",
+    "answer_text": "I, II and III",
+    "explanation": "Muscle have been classified using different criteria, i.e., location, appearance and nature of regulation of their activities. Based on their location three types of muscles are identified (i) Skeletal (ii) Visceral (iii) Cardiac",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 176,
+    "stem": "In which of the following muscle component actin binding sites all present?",
+    "options": {
+      "a": "Troponin",
+      "b": "Tropomyosin",
+      "c": "Meromyosin",
+      "d": "Troponin and tropomyosin"
+    },
+    "answer_letter": "b",
+    "answer_text": "Tropomyosin",
+    "explanation": "A complex protein, troponin is distributed at regular intervals on the tropomyosin. In the resting state, a subunit of troponin marks the active binding site for myosin on the actin filament",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 177,
+    "stem": "Which one of the following is a skull bone?",
+    "options": {
+      "a": "Coracoid",
+      "b": "Arytenoid",
+      "c": "Atlas",
+      "d": "Pterygoid"
+    },
+    "answer_letter": "d",
+    "answer_text": "Pterygoid",
+    "explanation": "Pterygoid is a small skull bone articulated with the palatine.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 178,
+    "stem": "Centrum of 8th vertebra of frog is",
+    "options": {
+      "a": "Procoelous",
+      "b": "Acoelous",
+      "c": "Amphicoelous",
+      "d": "Amphiplatyan"
+    },
+    "answer_letter": "c",
+    "answer_text": "Amphicoelous",
+    "explanation": "The centrum of 8thvertebra of frog is amphicoelous, i. e., concave at both ends. Its transverse processes are somewhat narrower, pointed and directed straight outwards. The neural spine is somewhat flattened and directed upwards.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 179,
+    "stem": "Which of the following statements is correct?",
+    "options": {
+      "a": "Movable skull bone is mandible",
+      "b": "We move our hands, while walking for balancing",
+      "c": "Cartilaginous joints have little mobility due to fibrocartilage disc between its articular ands, e. g., intervertebral disc between the centre of vertebrae",
+      "d": "All of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of the above",
+    "explanation": "All of the above",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 180,
+    "stem": "Identify A-G in the given diagram and choose the correct option with reference to the hints I-VII I. A-band II. I-band III. Sarcomere IV. H-zone V. Myosin VI. Actin, troponin and tropomyosin VIII. Z-line The correct option is",
+    "options": {
+      "a": "I-E, II-D, III-F, IV-G, V-B, VI-C, VII-A",
+      "b": "I-E, II-D, III-C, IV-G, V-B, VI-A, VII-F",
+      "c": "I-E, II-D, III-F, IV-G, V-C, VI-C, VII-B",
+      "d": "I-E, II-D, III-F, IV-A, V-B, VI-C, VII-G"
+    },
+    "answer_letter": "a",
+    "answer_text": "I-E, II-D, III-F, IV-G, V-B, VI-C, VII-A",
+    "explanation": null,
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 181,
+    "stem": "Sensation of fatigue in muscles after prolonged strenuous physical work is caused due to",
+    "options": {
+      "a": "Decrease in the supply of oxygen",
+      "b": "Minor wear and tear of muscle fibres",
+      "c": "The depletion of glucose",
+      "d": "The accumulation of lactic acid"
+    },
+    "answer_letter": "d",
+    "answer_text": "The accumulation of lactic acid",
+    "explanation": "The reduction in force of contraction of a muscle after prolonged stimulation is called muscle fatigue. The accumulation of lactic acid leads to muscle fatigue. Lactic acid is produced by glycolysis in the absence of O2",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 182,
+    "stem": "In a ...A... state, the edge of thin filaments on either side of thick filaments ...B... overlap the free ends of ...C... filaments leaving the central part of thick filaments. This central part of thick filament, not overlapped by thin filaments is called ...D... zone. Choose the correct options to fill the gaps A, B, C and D, so as to complete the given NCERT statement",
+    "options": {
+      "a": "A-resting, B-partially, C-thick, D-H",
+      "b": "A-resting, B-partially, C-thick, D-A",
+      "c": "A-resting, B-partially, C-thick, D-I",
+      "d": "A-resting, B-partially, C-thick, D-M"
+    },
+    "answer_letter": "a",
+    "answer_text": "A-resting, B-partially, C-thick, D-H",
+    "explanation": "A-Resting, B-Partially, C-Thick, D-H",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 183,
+    "stem": "Muscle pump is",
+    "options": {
+      "a": "Beating of heart",
+      "b": "Squeezing effect of muscles upon veins running through them",
+      "c": "Peristaltic wave that travel along the alimentary canal",
+      "d": "None of the above"
+    },
+    "answer_letter": "b",
+    "answer_text": "Squeezing effect of muscles upon veins running through them",
+    "explanation": "When muscles contract, they have squeezing effect on veins running through them, this is called muscle pump.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 184,
+    "stem": "There are seven cervical vertebrae in almost",
+    "options": {
+      "a": "All vertebrate",
+      "b": "All amphibian",
+      "c": "All reptile",
+      "d": "All mammals"
+    },
+    "answer_letter": "d",
+    "answer_text": "All mammals",
+    "explanation": "Most mammal have 7 cervical vertebrae. There are four exceptions as follows 2-toed sloth = 6 Cervical vertebrae Manatee = 6 Cervical vertebrae Anthear = 8 Cervical vertebrae 3-toed sloth = 9 Cervical vertebrae",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 185,
+    "stem": "Which of the following statements are true for ciliary movements?",
+    "options": {
+      "a": "They takes part in the propulsion of excretory products",
+      "b": "They present in trachea, vasa efferentia and oviducts",
+      "c": "They are seen in Paramecium and other ciliates",
+      "d": "All of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of the above",
+    "explanation": "Ciliary movements (i) Swimming (e. g., Paramecium and other ciliates) (ii) Takes part in the propulsion of excretory products in urinary tubules and flame cells (flatworms) (iii) Cilia present in trachea, vasa efferentia and oviducts helps in pushing out dust particles, sperms and eggs respectively",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 186,
+    "stem": "Synovial joints is humans are characterized by",
+    "options": {
+      "a": "Joining of two bones",
+      "b": "Presence of fluid filled synovial cavity",
+      "c": "Rare movement",
+      "d": "No movement at all"
+    },
+    "answer_letter": "b",
+    "answer_text": "Presence of fluid filled synovial cavity",
+    "explanation": "Synovial Joints Those joints are the perfect joints which allows free movements in one or more directions. Synovial joints are of different types depending upon the nature of articulation and degree of movement. Bones end bear synovial membranes and enclose a cushion of synovial fluid. Synovial fluid lubricates the joints to allow nearly frictionless movement of bones on each other and nourishes the structures participating in the joints. It also serves to keep the bones held together like a film of water between the two glass plates does",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 187,
+    "stem": "What is the approximate number of muscle present in human body?",
+    "options": {
+      "a": "21",
+      "b": "96",
+      "c": "1042",
+      "d": "640"
+    },
+    "answer_letter": "d",
+    "answer_text": "640",
+    "explanation": "Human body has some 639 separate muscles, which make up about 50-60% of the body weight",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 188,
+    "stem": "How many pairs of ribs are present in human skeleton?",
+    "options": {
+      "a": "10 pair",
+      "b": "12 pair",
+      "c": "9 pair",
+      "d": "7 pair"
+    },
+    "answer_letter": "b",
+    "answer_text": "12 pair",
+    "explanation": "12 pairs. Most mammal have 7 cervical vertebrae. There are four exceptions as follows 2-toed sloth = 6 Cervical vertebrae Manatee = 6 Cervical vertebrae Anthear = 8 Cervical vertebrae 3-toed sloth = 9 Cervical vertebrae",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 189,
+    "stem": "Identify A, B, C and D in the given diagram of humans skull. Choose the correct option",
+    "options": {
+      "a": "A-Hyoid bone, B-Maxilla, C-Frontal bone, D-Parietal bone",
+      "b": "A-Hyoid bone, B-Maxilla, C-Parietal bone, D-Frontal bone",
+      "c": "A-Maxilla, B-Hyoid bone, C-Parietal bone, D-Frontal bone",
+      "d": "A-Parietal bone, B-Frontal bone, C-Maxilla, D-Hyoid bone"
+    },
+    "answer_letter": "d",
+    "answer_text": "A-Parietal bone, B-Frontal bone, C-Maxilla, D-Hyoid bone",
+    "explanation": null,
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 190,
+    "stem": "Monomer of the myosin (thick) filament is",
+    "options": {
+      "a": "Troponin",
+      "b": "Tropomyosin",
+      "c": "Meromyosin",
+      "d": "F-actin"
+    },
+    "answer_letter": "c",
+    "answer_text": "Meromyosin",
+    "explanation": "Meromyosin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 191,
+    "stem": "Head of myosin monomer consists of I. actin binding sites II. ATP binding sites III. ADP binding sites IV. AMP binding sites Select the correct options",
+    "options": {
+      "a": "I and II",
+      "b": "III and IV",
+      "c": "I and IV",
+      "d": "II and IV"
+    },
+    "answer_letter": "a",
+    "answer_text": "I and II",
+    "explanation": "Each myosin (thick filament) is a polymerized protein. Many monomeric proteins called meromyosin constitutes one thick filament. Each meromyosin has two important parts, a globular head with a short arm and a tail, the former being called heavy meromyosin and the later is called light meromyosin. The HMM component, i.e., the head and short arm projects outwards at regular distance and angle from each other from the surface of polymerized myosin filament and is called cross arm. The globular head is an active ATPase enzyme and has binding sites for ATP and active sites for actin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 192,
+    "stem": "The joint of radio-ulna with the upper arm is",
+    "options": {
+      "a": "hinge joint",
+      "b": "pivot joint",
+      "c": "socket joint",
+      "d": "None of these"
+    },
+    "answer_letter": "a",
+    "answer_text": "hinge joint",
+    "explanation": "Hing joint produces an angular opening and closing motion like that of a hinged door, e.g., knee, elbow and interphalangeal joints.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 193,
+    "stem": "Suturus of human skull is",
+    "options": {
+      "a": "Fibrous joint",
+      "b": "Hinge joint",
+      "c": "Synovial joint",
+      "d": "Pivots joint"
+    },
+    "answer_letter": "a",
+    "answer_text": "Fibrous joint",
+    "explanation": "Sutures are the dense fibrous connective tissues through which the skull bones fuses with each other to form cranium",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 194,
+    "stem": "Skeletal system consist of a",
+    "options": {
+      "a": "Bones and cartilage",
+      "b": "Brain",
+      "c": "Only bones",
+      "d": "Only cartilage"
+    },
+    "answer_letter": "a",
+    "answer_text": "Bones and cartilage",
+    "explanation": "Skeletal system constitutes hard internal or external living or non-living parts that forms the supporting frame work of the body. It consists of bones and cartilage",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 195,
+    "stem": "The parashenoid bone in frog forms",
+    "options": {
+      "a": "Base of cranium",
+      "b": "Floor of cranium",
+      "c": "Dorsal side of cranium",
+      "d": "Dorsolateral side of cranium"
+    },
+    "answer_letter": "b",
+    "answer_text": "Floor of cranium",
+    "explanation": "Parasphenoid bone is a flattened and inverted T- shaped bone, which forms floor of cranium.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 196,
+    "stem": "Study the following statement I. Accumulation of acidic acid in muscles causes fatigue II. Accumulation of lactic acid in muscles causes fatigue III. Anaerobic respiration takes place in muscles IV. Cori cycle occurs in muscles Choose the correct set of statements",
+    "options": {
+      "a": "I, II and III",
+      "b": "II, III and IV",
+      "c": "I, III and IV",
+      "d": "II, III and IV"
+    },
+    "answer_letter": "d",
+    "answer_text": "II, III and IV",
+    "explanation": "Accumulation of lactic acid from glucose by the process by anaerobic respiration in white muscle causes muscle fatigue. The conversion of lactic acid to blood glucose takes place in liver by Cori cycle",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 197,
+    "stem": "Parts labelled as ‘A', ‘B', ‘C', ‘D' and ‘E' respectively indicate in the given figure are A B C D E",
+    "options": {
+      "a": "ilium femur tibia pubis sacrum",
+      "b": "Pubis tibia femur ilium sacrum",
+      "c": "ilium femur ilium pubis sacrum",
+      "d": "Pubis femur tibia ilium sacrum"
+    },
+    "answer_letter": "d",
+    "answer_text": "Pubis femur tibia ilium sacrum",
+    "explanation": "Chondroitin sulphate is a jelly like substance that provides support and adhesiveness in cartilage, bone, skin and blood vessels.",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 198,
+    "stem": "Contractile fibrils of the muscles are called",
+    "options": {
+      "a": "Neurofibrils",
+      "b": "Collagen fibres",
+      "c": "Myofibrils",
+      "d": "Yellow fibres"
+    },
+    "answer_letter": "c",
+    "answer_text": "Myofibrils",
+    "explanation": "Myofibrils are parallely arranged contractile muscle fibres in the sarcoplasm of fascicle",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 199,
+    "stem": "I. Ca2+ ions pumps back to sarcoplasmic reticulum II. Z-lines back to their original position III. Masking of actin filament IV. Relaxation of muscles Arrange the above given steps in the sequence of event from first to last",
+    "options": {
+      "a": "I → II → III → IV",
+      "b": "I → III → II → IV",
+      "c": "IV → III → II → I",
+      "d": "IV → III → I → II"
+    },
+    "answer_letter": "b",
+    "answer_text": "I → III → II → IV",
+    "explanation": "I → III → II → IV",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 200,
+    "stem": "Where the troponin is found during muscle contraction?",
+    "options": {
+      "a": "Myosin filament",
+      "b": "Meromyosin",
+      "c": "Tropomyosin",
+      "d": "T-tubule"
+    },
+    "answer_letter": "c",
+    "answer_text": "Tropomyosin",
+    "explanation": "The proteins troponin and tropomyosin are closely associated",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 201,
+    "stem": "Read the statements regarding muscle proteins. IX. Actin is a thin filament and is made up of two F-actins. X. The complex protein, tropomyosin is distributed at regular inervals of troponin. XI. Myosin is a thick filament which is also a polymerized protein. XII. The globular head of meromyosin consists of light meromyosin (LMM). Which of the above statements are correct?",
+    "options": {
+      "a": "I,II and III",
+      "b": "I, II and IV",
+      "c": "I and III",
+      "d": "II and IV"
+    },
+    "answer_letter": "c",
+    "answer_text": "I and III",
+    "explanation": "Tropomyosin is fibrous molecule that attaches to F-actin in the groove between its filaments. Troponin T binds to tropomyosin as well as to troponin I and troponin C.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 202,
+    "stem": "Which one is odd pair?",
+    "options": {
+      "a": "Femur-Humerus",
+      "b": "Tibia-Radius",
+      "c": "Axis-Atlas",
+      "d": "Tarsal- Carpals"
+    },
+    "answer_letter": "c",
+    "answer_text": "Axis-Atlas",
+    "explanation": "Atlas is first cervical vertebra and axis is second cervical vertabra, whereas all other options shows the pair of forelimb and hindlimb bones.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 203,
+    "stem": "Actin binding sites are located on",
+    "options": {
+      "a": "Troponin",
+      "b": "Tropomyosin",
+      "c": "Meromyosin",
+      "d": "Both (b) and (c)"
+    },
+    "answer_letter": "b",
+    "answer_text": "Tropomyosin",
+    "explanation": "Each actin filament is made of two ‘F' (filamentous) actins helically wound to each other. Each ‘F' actin is a polymer of monomeric ‘G' (Globular) actins. Two filaments of other proteins, tropomyosin also run close to the ‘F' actins throughout its length. A complex protein troponin is distributed at regular intervals on the tropomyosin. In the resting state a subunit of troponin marks the active binding sites for myosin on the actin filaments.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 204,
+    "stem": "Neural canal is present in",
+    "options": {
+      "a": "Humerus",
+      "b": "Tibio-fibula",
+      "c": "Vertebral column",
+      "d": "Cranial bones"
+    },
+    "answer_letter": "c",
+    "answer_text": "Vertebral column",
+    "explanation": "Neural canal is present in vertebral column.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 205,
+    "stem": "Vestigial tail in humans is",
+    "options": {
+      "a": "Thoracic vertebrae",
+      "b": "Lumber vertebrae",
+      "c": "Sacral vertebrae",
+      "d": "Caudal vertebrae"
+    },
+    "answer_letter": "d",
+    "answer_text": "Caudal vertebrae",
+    "explanation": "Caudal. Sacral and coccygeal (caudal) vertebrae are fused vertebrae in human beings Sacral vertebrae First five sacral vertebrae gets fused to form sacrum. It is a strong and short supporting pelvic girdle as it (sacrum) articulates with the ilium of pelvic girdle Caudal or coccygeal vertebrae Mainly 3 to 4 caudal vertebrae gets fused to form a small triangular bone called coccyx. It is the vestigial tail in humans",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 206,
+    "stem": "Identify the state of two sarcomeres in the diagram given below",
+    "options": {
+      "a": "Relaxed state",
+      "b": "Contracting state",
+      "c": "Fully contracted state",
+      "d": "Maximally relaxed state"
+    },
+    "answer_letter": "d",
+    "answer_text": "Maximally relaxed state",
+    "explanation": "Sliding-filament theory of muscle contraction (movement of the thin filaments and the relative size of the I-band and H-zones)",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 207,
+    "stem": "Sigmoid notch is present in",
+    "options": {
+      "a": "Femur",
+      "b": "Redius-ulna",
+      "c": "Tibia-fibula",
+      "d": "Humerus"
+    },
+    "answer_letter": "b",
+    "answer_text": "Redius-ulna",
+    "explanation": "Lower part of forelimb has two bones, an inner radius and an outer ulna. The ulna is longer and thicker. At the elbow joint, which projects beyond the radius as an olecranon process that has a deep subterminal sigmoid notch for articulation with trochlea of humerus by a hinge joint.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 208,
+    "stem": "Haversian canals are present in",
+    "options": {
+      "a": "Bone marrow",
+      "b": "Hyaline cartilage",
+      "c": "Bone matrix",
+      "d": "Calcified cartilage"
+    },
+    "answer_letter": "a",
+    "answer_text": "Bone marrow",
+    "explanation": "Running along the length and present in the wall of bone, there are a number of longitudinal canal called the Haversian canal, which are interconnected by a number of small transverse and oblique canal called Volkmann's canal.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 209,
+    "stem": "Each human limb is made of",
+    "options": {
+      "a": "60 bones",
+      "b": "50 bones",
+      "c": "40 bones",
+      "d": "30 bones"
+    },
+    "answer_letter": "d",
+    "answer_text": "30 bones",
+    "explanation": "Limbs consists of 30 bones Total bones = 30 × 4 = 120 bones (forelimb and hindlimb)",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 210,
+    "stem": "Which is common to kidney and skeleton in mammals?",
+    "options": {
+      "a": "Cortex",
+      "b": "Medulla",
+      "c": "Pelvis",
+      "d": "Radius"
+    },
+    "answer_letter": "c",
+    "answer_text": "Pelvis",
+    "explanation": "The term ‘pelvis' is common to both kidney and skeleton in mammals. In relation to kidney, it can be described as a chamber in the kidney into which the urine drains from renal tubules before passing to the ureter. For skeleton, it is related with pelvic girdle or hip girdle.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 211,
+    "stem": "Immediate energy source for muscle contraction is",
+    "options": {
+      "a": "ATP",
+      "b": "ADP",
+      "c": "Glucose",
+      "d": "Lactic acid"
+    },
+    "answer_letter": "a",
+    "answer_text": "ATP",
+    "explanation": "ATP is the source of energy for muscle contraction.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 212,
+    "stem": "Which of the following statements about the molecular arrangement of actin and myosin are correct? I. Each actin (thin filament) is made up of 2F (filamentous) actins II. F-actin is the polymer of G (globular) actin III. 2F = actins are twisted into a helix IV. Two strands of tropomyosin (protein) lies in the grooves of F-actin The correct option is",
+    "options": {
+      "a": "I and II",
+      "b": "III and IV",
+      "c": "I and IV",
+      "d": "All except IV"
+    },
+    "answer_letter": "d",
+    "answer_text": "All except IV",
+    "explanation": null,
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 213,
+    "stem": "Arthritis is",
+    "options": {
+      "a": "Inflammation of liver",
+      "b": "Inflammation of joints",
+      "c": "Degradation of joints",
+      "d": "Inflammation of heart"
+    },
+    "answer_letter": "b",
+    "answer_text": "Inflammation of joints",
+    "explanation": "Arthritis Inflammation of joints Rheumatoid arthritis Hard tissue deposites over articular cartilage along with the higher secretion of synovial fluid, causing pain and stiffness which leads to rheumatoid arthritis Osteoarthritis Tearing of articular cartilage and development of bony lumps at places causing pain, stiffness and permanent bending which lead to osteoarthritis",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 214,
+    "stem": "Humerus fits into glenoid cavity is example of",
+    "options": {
+      "a": "Ball and socket joint",
+      "b": "Pivot joint",
+      "c": "Peg and socket joint",
+      "d": "Condyloid joint"
+    },
+    "answer_letter": "a",
+    "answer_text": "Ball and socket joint",
+    "explanation": "Ball and socket joint is a synovial joint (i. e.,movable joint) which is found in humerus in glenoid cavity and femur in acetabulum.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 215,
+    "stem": "Ribs attached to sternum are",
+    "options": {
+      "a": "First seven pairs",
+      "b": "All ten ribs",
+      "c": "First ten rib pairs",
+      "d": "First five rib pairs"
+    },
+    "answer_letter": "a",
+    "answer_text": "First seven pairs",
+    "explanation": "First seven pairs of ribs are known as true ribs because these are attached to sternum by mears of hyaline cartilage.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 216,
+    "stem": "Locomotion requires a perfect coordinated activity of",
+    "options": {
+      "a": "Muscular system",
+      "b": "Skeletal system",
+      "c": "Neural system",
+      "d": "All of these"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of these",
+    "explanation": "All of the these",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 217,
+    "stem": "Largest muscle in the human body is",
+    "options": {
+      "a": "Sartorius",
+      "b": "Gluteus",
+      "c": "Stapedius",
+      "d": "Masseter"
+    },
+    "answer_letter": "b",
+    "answer_text": "Gluteus",
+    "explanation": "Gluteus maximus (buttock muscle) is the largest muscle in the human body.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 218,
+    "stem": "Red fibres are the fibres containing high content of",
+    "options": {
+      "a": "Myoglobin",
+      "b": "Globular protein",
+      "c": "Glycogen",
+      "d": "Anthocyanin"
+    },
+    "answer_letter": "a",
+    "answer_text": "Myoglobin",
+    "explanation": "Myoglobin. Muscle contains red coloured oxygen containing pigment called the myoglobin. It is generally found in the red muscle in more quantity than other (white fibre)",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 219,
+    "stem": "An individual sarcomere of myofibril consists of",
+    "options": {
+      "a": "Overlapping actin and myosin",
+      "b": "A stack of actin fibres",
+      "c": "A stack of myosin units",
+      "d": "Overlapping actin and relaxin"
+    },
+    "answer_letter": "a",
+    "answer_text": "Overlapping actin and myosin",
+    "explanation": "In the resting state, the edges of thin filaments on either sides of the thick filaments partially overlaps the free ends of thick filaments, leaving the central part of the thick filaments. This central part of the thick filaments which is not overlapped by thin filaments is called H-zone",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 220,
+    "stem": "During the muscle contraction, which zone decreases?",
+    "options": {
+      "a": "I-zone",
+      "b": "Z-zone",
+      "c": "H-zone",
+      "d": "M-zone"
+    },
+    "answer_letter": "c",
+    "answer_text": "H-zone",
+    "explanation": "According to sliding filament theory, when a fibril contracts its ‘A' bands remain intact, while the ‘I' bands progressively shorten and eventually disappear. At this stage, ‘H' zones also disappear because the active filaments of both the sides in each sarcomere may even overlap each other that the ‘M' line and ‘Z' lines and touch the ends of myosin filaments.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 221,
+    "stem": "Main types of movement exhibited by the cells of human body are I. Amoeboid II. Ciliary III. Muscular IV. Flagellar Option containing the correct answer is",
+    "options": {
+      "a": "I and II",
+      "b": "II and III",
+      "c": "III and IV",
+      "d": "I, II, III and IV"
+    },
+    "answer_letter": "d",
+    "answer_text": "I, II, III and IV",
+    "explanation": "Cells of human body exhibits three main types of movements, i.e., amoeboid, ciliary and muscular",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 222,
+    "stem": "Synovial fluid is present in",
+    "options": {
+      "a": "Fibrous joints",
+      "b": "Cartilaginous joints",
+      "c": "Freely movable joints",
+      "d": "Intervertebral joints"
+    },
+    "answer_letter": "c",
+    "answer_text": "Freely movable joints",
+    "explanation": "Synovial fluid is present in perfect movable joints. The synovial membrane secretes synovial fluid, which lubricates and provides nourishment to articular cartilage.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 223,
+    "stem": "The gliding joints are important for gliding movements. One example of such a joint is between the",
+    "options": {
+      "a": "Zygapophysis of adjacent vertebrae",
+      "b": "Humerus and glenoid cavity",
+      "c": "Occipital condyle and odontoid process",
+      "d": "Femur and tibio fibula"
+    },
+    "answer_letter": "a",
+    "answer_text": "Zygapophysis of adjacent vertebrae",
+    "explanation": "An example of gliding joint is zygapophyses of adjacent vertebrae.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 224,
+    "stem": "Which of the following features differentiate bone from cartilage?",
+    "options": {
+      "a": "Haversian canal",
+      "b": "Blood vessel",
+      "c": "Lymph vessel",
+      "d": "All of these"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of these",
+    "explanation": "Haversian canals are longitudinal canals present in long bones of mammals. Lymph vessels and blood vessels are present in bones. so, Haversian canals, blood vessels and jymph vessels are present in bones but absent in cartilage.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 225,
+    "stem": "End of long bones are covered with",
+    "options": {
+      "a": "Muscle",
+      "b": "Cartilage",
+      "c": "Adipose tissue",
+      "d": "Bone marrow"
+    },
+    "answer_letter": "b",
+    "answer_text": "Cartilage",
+    "explanation": "Bone is highly mineralized connective tissue and is made up of osteocyte. In the matrix of bone, are present spaces called lacunae, which contain osteocytes. The external lining of bone is known as periosteum and internal lining is known as endo- osteum. End of long bones are lined by hyaline cartilage or articular cartilage.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 226,
+    "stem": "Identify A to E in the given diagram",
+    "options": {
+      "a": "A-Cross bridge, B-Cross bridge formation, C-Breakage of cross bridge, D-Sliding, E-ATP",
+      "b": "A-Cross bridge, B-Cross bridge formation, C-Sliding/rotation, D-Breakage of cross bridge, E-ATP",
+      "c": "A-Cross bridge, B-Breakage of cross bridge, C-Sliding/rotation, D-Cross bridge formation, E-AMP",
+      "d": "A-Cross bridge, B-Cross bridge formation, C-Sliding/rotation, D-ADP, E-Breakage of cross bridge"
+    },
+    "answer_letter": "b",
+    "answer_text": "A-Cross bridge, B-Cross bridge formation, C-Sliding/rotation, D-Breakage of cross bridge, E-ATP",
+    "explanation": null,
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 227,
+    "stem": "Bones of pectoral and pelvic girdle helps in the articulation of",
+    "options": {
+      "a": "Upper limbs",
+      "b": "Lower limbs",
+      "c": "Both (a) and (b)",
+      "d": "None of these"
+    },
+    "answer_letter": "c",
+    "answer_text": "Both (a) and (b)",
+    "explanation": null,
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 228,
+    "stem": "The number of occipital condyles in man is/are",
+    "options": {
+      "a": "One",
+      "b": "Two",
+      "c": "Three",
+      "d": "Four"
+    },
+    "answer_letter": "b",
+    "answer_text": "Two",
+    "explanation": "The skull region articulates with the superior regien of the vertebral column with the help of two occipital condyles (dicondylic skull).",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 229,
+    "stem": "Action potential in sarcolemma of muscles causes the release of",
+    "options": {
+      "a": "Na+",
+      "b": "Cl-",
+      "c": "Ca2+",
+      "d": "HCO3 -"
+    },
+    "answer_letter": "c",
+    "answer_text": "Ca2+",
+    "explanation": "The action potential in the sarcolemma causes the release of Ca2+ ions in the sarcoplasm. Increase in the Ca2+ level leads to the binding of Ca2+ with a sub unit of troponin on the actin filaments and thereby removes the masking of actin sites for myosin",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 230,
+    "stem": "Choose the incorrect statement about the skeletal muscles",
+    "options": {
+      "a": "Their activities are under the voluntary control of the nervous system",
+      "b": "They are known as voluntary muscles",
+      "c": "They are primarily involved in locomotory actions and changes of body postures",
+      "d": "None of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "None of the above",
+    "explanation": "Skeletal muscle are closely associated with the skeletal components of the body. They have a stripped appearance under the microscope and hence are called striated muscles. As their activities are under the voluntary control they are also called voluntary muscles too. They are primarily involved in locomotory actions and changes of body postures",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 231,
+    "stem": "Find out the correct order of number of bones in the parts of skull such as cranial bone, facial bone, hyoid bone and middle ear bone and middle ear bone respectively.",
+    "options": {
+      "a": "14, 8, 1 and 3",
+      "b": "3, 8, 14 and 1",
+      "c": "14, 8, 3 and 1",
+      "d": "8, 14, 1 and 3"
+    },
+    "answer_letter": "d",
+    "answer_text": "8, 14, 1 and 3",
+    "explanation": "Skull has 29 bones in total, their distribution is as follows: 3. Cranial bones -08 4. Facial bones -14 5. Hyoid bone -01 6. Ossicles (ear bones)-3 in each ear (i. e.,6)",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 232,
+    "stem": "Muscle contains a red coloured oxygen containing pigment called",
+    "options": {
+      "a": "Haemoglobin",
+      "b": "Myoglobin",
+      "c": "Haemocyanin",
+      "d": "Both (a) and (b)"
+    },
+    "answer_letter": "b",
+    "answer_text": "Myoglobin",
+    "explanation": "Muscle contains red coloured oxygen containing pigment called the myoglobin. It is generally found in the red muscle in more quantity than other (white fibre)",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 233,
+    "stem": "Breast bone is also called",
+    "options": {
+      "a": "Sternum",
+      "b": "True rib",
+      "c": "False rib",
+      "d": "Axis vertebrae"
+    },
+    "answer_letter": "a",
+    "answer_text": "Sternum",
+    "explanation": "Sternum (breast bone) It is narrow, elongated and fattened structure, present just under the skin in the middle of the front chest. It is longer in male than in female",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 234,
+    "stem": "Which one of the following item gives its correct total number?",
+    "options": {
+      "a": "Floating ribs in humans-4",
+      "b": "Amino acids found in proteins-16",
+      "c": "Types of diabetes-3",
+      "d": "Cervical vertebrae in humans-8"
+    },
+    "answer_letter": "a",
+    "answer_text": "Floating ribs in humans-4",
+    "explanation": "There are 12 pairs of ribs in human, which from the bony lateral walls of the thoracic cage. The last two pair of ribs (total four) are called floating ribs because their anterior ends are not attached to either the sternum or the cartilage of another rib. The floating ribs protect the kidneys.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 235,
+    "stem": "Acetabulum is",
+    "options": {
+      "a": "Ilium and incus",
+      "b": "Ilium and ischium",
+      "c": "Incus and ischium",
+      "d": "Incus, ischium and llium"
+    },
+    "answer_letter": "d",
+    "answer_text": "Incus, ischium and llium",
+    "explanation": "Acetabulum is the fusion of incus, ischium and ilium. The two halves of pelvic meets ventrally to form the pubic symphysis containing fibrous cartilage",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 236,
+    "stem": "In frog, the vertebra with an anterior convex surface (i.e., double convexties) is",
+    "options": {
+      "a": "Atlas",
+      "b": "Urostyle",
+      "c": "8thvertebra",
+      "d": "9thvertebra"
+    },
+    "answer_letter": "d",
+    "answer_text": "9thvertebra",
+    "explanation": "The 9th or sacral vertebra of frog is acoelous and highly specialised. The anterior face is convex for this give greater strength to them, it would be given if its anterior end are hollowed out, the transverse process are stout and downwardly directed. The ileum of the pelvic girdle articulates with the transverse process of 9th vertebrae.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 237,
+    "stem": "Contraction of the muscles takes place by the sliding of",
+    "options": {
+      "a": "Thick filament over thin filament",
+      "b": "Thin filament over thick filament",
+      "c": "Thin filament over thin filament",
+      "d": "Thick filament over thick filament"
+    },
+    "answer_letter": "b",
+    "answer_text": "Thin filament over thick filament",
+    "explanation": "Thin filament over thick filament. Mechanism of muscle contraction is best explained by sliding and filament theory, which states that the contraction of a muscle fibre takes place by the sliding of the thin filaments over thick filaments",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 238,
+    "stem": "Select the correct function of vertebral column in humans",
+    "options": {
+      "a": "Protects the spinal cord",
+      "b": "Supports the head",
+      "c": "Surface as an attachment for ribs and musculature of back",
+      "d": "All of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of the above",
+    "explanation": "The vertebral column protects the spinal cord, supports the head and serve as a point of attachment for ribs and musculature of back. Sternum is a flat bone on the vertebral midline of thorax",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 239,
+    "stem": "Which muscle band remains unchanged during the contraction and relaxation of the skeletal muscle?",
+    "options": {
+      "a": "I",
+      "b": "H",
+      "c": "A",
+      "d": "E"
+    },
+    "answer_letter": "c",
+    "answer_text": "A",
+    "explanation": "A-band or anisotropic band, which is made up of thick filaments (myosin) remains unchanged during the muscle contraction. Thin fibres slides on thick fibres and causes contraction",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 240,
+    "stem": "Neural canal is",
+    "options": {
+      "a": "Solid portion of vertebrae through which the neural canal passes",
+      "b": "Hollow portion of vertebrae through which the neural canal passes",
+      "c": "Both (a) and (b)",
+      "d": "None of the above"
+    },
+    "answer_letter": "b",
+    "answer_text": "Hollow portion of vertebrae through which the neural canal passes",
+    "explanation": "Hollow portion of vertebrae through which the neural canal passes",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 241,
+    "stem": "Pseudopodia in Protozoa is formed by the streaming of",
+    "options": {
+      "a": "Cytoplasm",
+      "b": "Protoplasm",
+      "c": "Cell membrane",
+      "d": "Cell wall"
+    },
+    "answer_letter": "b",
+    "answer_text": "Protoplasm",
+    "explanation": "Protoplasm",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 242,
+    "stem": "Cartilaginous joints in humans",
+    "options": {
+      "a": "Permit any movement",
+      "b": "Permit little movement",
+      "c": "Permit no movement",
+      "d": "All of these"
+    },
+    "answer_letter": "b",
+    "answer_text": "Permit little movement",
+    "explanation": "Cartilaginous Joints They are slightly moveable joints. Dics of white fibrocartilage is strong but more elastic and compressable than the white fibrous tissue. These joints holds the bones together at joints between the bodies of vertebrae, at pubis and between the sternum and ribs. The bones make some movements at such joints, through compression of the discs of cartilage",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 243,
+    "stem": "What is the Location of troponin in the process of muscle contraction?",
+    "options": {
+      "a": "Attached to myosin filament",
+      "b": "Attached to tropomyosin",
+      "c": "Attached to myosin cross bridge",
+      "d": "Attached to T-tubule"
+    },
+    "answer_letter": "b",
+    "answer_text": "Attached to tropomyosin",
+    "explanation": "The proteins troponin and tropomyosin are closely associated with actin. Troponin is a complex of three polypeptide chains- Tn C, Tn I and YnT. TnC binds to Ca2+ TnI binds to actin TnT binds to tropomyosin.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 244,
+    "stem": "Fascicles in human/animal are the",
+    "options": {
+      "a": "Blood capillaries",
+      "b": "Muscle bundles",
+      "c": "Intercalated discs",
+      "d": "Muscle cytoplasm"
+    },
+    "answer_letter": "b",
+    "answer_text": "Muscle bundles",
+    "explanation": "Each organized skeletal muscle in our body is made of a number of muscle bundles or fascicles held together by a common collagenous connective tissue layer called fascia. Each muscle bundle contains a number of muscle fibres",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 245,
+    "stem": "Which is not the function of endoskeleton?",
+    "options": {
+      "a": "Sight",
+      "b": "Hearing",
+      "c": "Locomotion",
+      "d": "Production of RBCs"
+    },
+    "answer_letter": "a",
+    "answer_text": "Sight",
+    "explanation": "Sight is not the function of endoskeleton.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 246,
+    "stem": "Identify A, B and C in the given diagram. Choose the correct option",
+    "options": {
+      "a": "A-Actin filament, B-Myosin filament, C-Breaking of cross bridge",
+      "b": "A-Myosin filament, B-Myosin filament, C-Breaking of cross bridge",
+      "c": "A-Myosin filament, B-Actin filament, C-Breaking of cross bridge",
+      "d": "A-Actin filament, B-G-actin filament, C-Breaking of cross bridge"
+    },
+    "answer_letter": "a",
+    "answer_text": "A-Actin filament, B-Myosin filament, C-Breaking of cross bridge",
+    "explanation": null,
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 247,
+    "stem": "The joint found in head of upper arm and pectoral girdle is",
+    "options": {
+      "a": "Hinge joint",
+      "b": "Ball and socket joint",
+      "c": "Gliding joint",
+      "d": "Saddle joint"
+    },
+    "answer_letter": "b",
+    "answer_text": "Ball and socket joint",
+    "explanation": "In ball and socket joint, ball of the bone articulates in socket of another bone and allowing free movement in all planes, e. g.head of humerus and glenoid cavity of pectoral girdle, femur and acetabulum of pelvic girdle, joint between incus and stapes.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 248,
+    "stem": "Study the following sentense . XIII. The accumulation of pyruvic acid in the muscle causes fatigue XIV. ATP is resynthesized in the muscle by the phosphorylation of ADP by a phosphogen. XV. Cori and cori's cycle occurs in the muscles. XVI. The phosphogen in the vertebrate muscle is arginine phosphate. The correct set of answers for muscle contraction is",
+    "options": {
+      "a": "I and II",
+      "b": "II and IV",
+      "c": "III and IV",
+      "d": "II and III"
+    },
+    "answer_letter": "d",
+    "answer_text": "II and III",
+    "explanation": "The ATP is actively and continuously replenished by energy rich muscle phosphogen, In muscles, the pyruvic acid produced by glycolysis is transformed into lactic acid in absence of oxygen. Accumulation of lactic acid in the muscle causes fatigue. In the liver, 80% of lactic acid resynthesized by a process called Cori's cycle.",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 249,
+    "stem": "In procoelous vertebrae,",
+    "options": {
+      "a": "Anterior Centrum is convex",
+      "b": "Anterior Centrum is convex",
+      "c": "Anterior Centrum is saddle-shaped",
+      "d": "Posterior Centrum is concave"
+    },
+    "answer_letter": "b",
+    "answer_text": "Anterior Centrum is convex",
+    "explanation": "In procoelus vertebrae, the anterior face of Centrum is concave and posterior face of Centrum is convex. The examples of procoelous vertebrae are typical vertebrae of frog and vertebrae of most reptiles.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 250,
+    "stem": "Select the wrong set of statements with respect to muscles I. Z-line is present in the centre of the light band II. Thin filaments are firmly attached to the M-line III. The central part of the thick filaments, not overlapped by thin filaments is called Z-band IV. Light band contains only thin filaments Correct option with all wrong statements is",
+    "options": {
+      "a": "I and IV",
+      "b": "II and III",
+      "c": "I and III",
+      "d": "II and IV"
+    },
+    "answer_letter": "b",
+    "answer_text": "II and III",
+    "explanation": "(i) Thin filaments are firmly attached to the Z band which bisects the I-band (ii) In the central part of thick filament which is not over lapped by thin filament is called H-band",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 251,
+    "stem": "Pick the true statements with reference to human beings I. Vertebral column consists of 26 vertebrae II. Vertebeal is dorsally placed III. Neural canal invertebra is the passage for spinal cord IV. Netural canal is ventrally placed The option with all correct statements is",
+    "options": {
+      "a": "II, III and IV",
+      "b": "I, III and IV",
+      "c": "I, II and IV",
+      "d": "I, II and III"
+    },
+    "answer_letter": "d",
+    "answer_text": "I, II and III",
+    "explanation": "Vertebral column is dorsally placed",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 252,
+    "stem": "I. Sarcoplasmic reticulum are abundant II. Myoglobin content is high III. Sarcoplasmic reticulum are moderate IV. Aerobic muscles V. Depends on anaerobic respiration for energy VI. Less myoglobin content Select the option with correct statements for red muscle",
+    "options": {
+      "a": "I, II and IV",
+      "b": "I, II and III",
+      "c": "II, III and IV",
+      "d": "II and IV"
+    },
+    "answer_letter": "a",
+    "answer_text": "I, II and IV",
+    "explanation": "Red muscle certain high myoglobin arobically respire and have high number of sarcoplasmic reticulum",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 253,
+    "stem": "Identify A, B, C and D in the given diagram. Choose the correct option",
+    "options": {
+      "a": "A-Ilium, B-Ischium, C-Pubis, D-Patella",
+      "b": "A-Ilium, B-Pubis, C-Ischium, D-Patella",
+      "c": "A-Ilium, B-Patella, C-Ischium, D-Pubis",
+      "d": "A-Ilium, B-Patella, C-Pubis, D-Ischium"
+    },
+    "answer_letter": "b",
+    "answer_text": "A-Ilium, B-Pubis, C-Ischium, D-Patella",
+    "explanation": null,
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 254,
+    "stem": "Rib cage is formed by",
+    "options": {
+      "a": "Thoracic vertebrae",
+      "b": "Ribs",
+      "c": "Sternum",
+      "d": "All of these"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of these",
+    "explanation": "Rib cage is formed by the combination of (i) thoracic vertebrae (ii) ribs (iii) sternum",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 255,
+    "stem": "The term 'innominate' is related with",
+    "options": {
+      "a": "Nerve",
+      "b": "Artery",
+      "c": "Skeleton",
+      "d": "None of these"
+    },
+    "answer_letter": "c",
+    "answer_text": "Skeleton",
+    "explanation": "Innominate (means no name) bone is one of the two bones that from each half of the pelvic girdle in adult vertebrates. This bone is formed by the fusion of ilium, ischium and pubis.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 256,
+    "stem": "Inflammation of joints due to accumulation of uric acid crystals is called as",
+    "options": {
+      "a": "Gout",
+      "b": "Myasthenia gravis",
+      "c": "Osteoporosis",
+      "d": "Osteomalacia"
+    },
+    "answer_letter": "a",
+    "answer_text": "Gout",
+    "explanation": "Gout is an inherited disorder of purine metabolism, occurring especially in men. Body forms excess amounts of uric acid and the crystals of sodium urate are deposited in the synovial joints, giving rise to severe arthritis.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 257,
+    "stem": "F-actin is a polymer of",
+    "options": {
+      "a": "G (molecular) actin",
+      "b": "G (globular) actin",
+      "c": "G (meromyosin) action",
+      "d": "All of these"
+    },
+    "answer_letter": "b",
+    "answer_text": "G (globular) actin",
+    "explanation": "Each actin (thin) filament is made up of two ‘F' (filamentous) actins which are helically wound to each other. Each F-actin is a polymer of monomeric G (globular) actins. Two filaments of another protein, tropomyosin also run close to the ‘F' actins throughout its length. A, complex protein troponin is distributed at regular intervals on the tropomyosin. In the resting state, a sub-unit of troponin masks the active binding sites for myosin on the actin filaments",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 258,
+    "stem": "For muscle contraction, in myofibrils the formation of a protein is essential, such protein was discovered by",
+    "options": {
+      "a": "Jean Hanson",
+      "b": "Cori and Cori",
+      "c": "Albert Szent Gyorgyi",
+      "d": "Hugh Huxley"
+    },
+    "answer_letter": "c",
+    "answer_text": "Albert Szent Gyorgyi",
+    "explanation": "Albert Szent Gyorgyi (1942) have studied the biochemical and electrical events during muscle contraction.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 259,
+    "stem": "Select the incorrect option about the human skull",
+    "options": {
+      "a": "It has 6 ear osscicles",
+      "b": "It includes 14 facial bones",
+      "c": "It is dicondylic",
+      "d": "Hyoid is included in the skull bone"
+    },
+    "answer_letter": "d",
+    "answer_text": "Hyoid is included in the skull bone",
+    "explanation": "Hyoid is a horseshoe-shaped bone present in the neck between the lower jaw and sound box or larynx. It is also called the tongue bone. It is not articulated to any bone but simply suspended from the temporal bones by means of ligments. It supports tongue and provides insertion to save the tongue muscles",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 260,
+    "stem": "Identify A, B and C along the given diagram",
+    "options": {
+      "a": "A-Troponin, B-Tropomyosin, C-Factin",
+      "b": "A-Thick filament, B-Troponin, C-Tropomyosin",
+      "c": "A-Myosin filament, B-Troponin, C-Tropomyosin",
+      "d": "A-Meromyosin, B-Troponin, C-Tropomyosin"
+    },
+    "answer_letter": "a",
+    "answer_text": "A-Troponin, B-Tropomyosin, C-Factin",
+    "explanation": "A-Troponin, B-Tropomyosin, C-Factin",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 261,
+    "stem": "The glenoid cavity is associated with",
+    "options": {
+      "a": "Scapula",
+      "b": "Humerus",
+      "c": "Both (a) and (b)",
+      "d": "None of these"
+    },
+    "answer_letter": "c",
+    "answer_text": "Both (a) and (b)",
+    "explanation": "Glenoid cavity is associated with both scapula and humerus. It is deep cup like concavity, located at the end of scapula close to coeacoid process.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 262,
+    "stem": "Hardness of the bones is due to",
+    "options": {
+      "a": "Hard matrix made up of calcium salts",
+      "b": "Soft matrix made up of sodium salts",
+      "c": "Hard matrix made up of sodium salts",
+      "d": "Soft matrix made up of chondroitin salts"
+    },
+    "answer_letter": "d",
+    "answer_text": "Soft matrix made up of chondroitin salts",
+    "explanation": "Bone and cartilage are specialized connective tissues. The former has a very hard matrix due to calcium salts in it and the later has slightly pliable matrix due to chondroitin salts",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 263,
+    "stem": "Ribs that are attached to the thoracic vertebrate and ventrally connected to the sternum with the help of hyaline cartilage are called",
+    "options": {
+      "a": "True ribs",
+      "b": "False rib",
+      "c": "Floating ribs",
+      "d": "Rib cage"
+    },
+    "answer_letter": "a",
+    "answer_text": "True ribs",
+    "explanation": "True ribs. Most mammal have 7 cervical vertebrae. There are four exceptions as follows 2-toed sloth = 6 Cervical vertebrae Manatee = 6 Cervical vertebrae Anthear = 8 Cervical vertebrae 3-toed sloth = 9 Cervical vertebrae",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 264,
+    "stem": "The number of floating ribs in the human body is",
+    "options": {
+      "a": "6 pairs",
+      "b": "5 pairs",
+      "c": "3 pairs",
+      "d": "2 pairs"
+    },
+    "answer_letter": "d",
+    "answer_text": "2 pairs",
+    "explanation": "Two pairs of floating ribs are found in human body",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 265,
+    "stem": "Scapula is a triangular bone situated",
+    "options": {
+      "a": "Dorsal part of thorax between 2nd an 7th ribs",
+      "b": "Ventral part of thorax between 2nd an 7th ribs",
+      "c": "Medial part of thorax between 2nd an 7th ribs",
+      "d": "None of the above"
+    },
+    "answer_letter": "a",
+    "answer_text": "Dorsal part of thorax between 2nd an 7th ribs",
+    "explanation": "Scapula is a large triangular flat bone situated in the dorsal part of the thorax between the second and the seventh ribs. The dorsal, flat, triangular body of the scapula has a slightly elevated ridge called the spine which projects as a flat, expanded process called the acromion The clavicle articulates with this. Below the acromion depression called the glenoid cavity, which articualates with the head of the humerus to form the shoulder joint. Each clavicle is a long slender bone with two curvatures. This bone is commonly called the collar bone",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 266,
+    "stem": "Matrix of bone is composed of",
+    "options": {
+      "a": "Chondrin",
+      "b": "Ossein",
+      "c": "Osteon",
+      "d": "Auxin"
+    },
+    "answer_letter": "b",
+    "answer_text": "Ossein",
+    "explanation": "The intercellular substance of bone is hard and dense. About 35% to 38% part of matrix of bone is organic mainly containing bone protein ossein. About 60% to 65% part of matrix is inorganic referred as hydroxyapatite; mainly containing calcium and phosphorus.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 267,
+    "stem": "Relaxation of the muscle takes place due to I. pumping of Ca2+ ions in sarcoplasmic reticulum II. presence of ATP III. confirmational changes in troponin and masking the actin filament Option containing correct statement is",
+    "options": {
+      "a": "I and III",
+      "b": "I and II",
+      "c": "II and III",
+      "d": "I, II and III"
+    },
+    "answer_letter": "d",
+    "answer_text": "I, II and III",
+    "explanation": "Ca2+ ions binds to the troponin and unmark the tropomyosin sites for attaching ATP so that, the contraction takes place during the muscle contraction. A band never shortens. It is the light band, which slides over the I-band and causes the shortning I, H-band. In relexed state Ca2+ are pumped back into sarcoplasmic reticulum and this causes the troponin confirmation changes that load troponin to occupy the active site of actin filament",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 268,
+    "stem": "Which one of the following is a sesamoid bone?",
+    "options": {
+      "a": "Pelvis",
+      "b": "Patella",
+      "c": "Pterygoid",
+      "d": "Pectoral girdle"
+    },
+    "answer_letter": "b",
+    "answer_text": "Patella",
+    "explanation": "The bones, which are formed by the ossification of tendon (fibrous connective tissue, which attaches muscles to bone) are called sesamoid bone, e. g., patella. The patella or knee cap, is a small triangular bone that sits in front of the joint formed by the femur, tibia and fibula.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 269,
+    "stem": "Identify A, B and C is the given diagram choose the correct option",
+    "options": {
+      "a": "A-Sternum, B-Vertebral column, C-Ribs",
+      "b": "A-Ribs, B-Vertebral column, C-Sternum",
+      "c": "A-Ribs, B-Sternum, C-Coccyx",
+      "d": "A-Sternum, B-Ribs, C-Vertebral column"
+    },
+    "answer_letter": "d",
+    "answer_text": "A-Sternum, B-Ribs, C-Vertebral column",
+    "explanation": "Bone articulates in the socket of other, e. g., head of humerous and glenoid cavity of pectoral girdle. Femur and acetabulum of pelvic girdle. Joints between incus and stapes",
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 270,
+    "stem": "Mechanism of muscle contraction is best explained by",
+    "options": {
+      "a": "Physical filament theory",
+      "b": "Chemical filament theory",
+      "c": "Sliding filament theory",
+      "d": "Jumping filament theory"
+    },
+    "answer_letter": "c",
+    "answer_text": "Sliding filament theory",
+    "explanation": "Mechanism of muscle contraction is best explained by sliding and filament theory, which states that the contraction of a muscle fibre takes place by the sliding of the thin filaments over thick filaments",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 271,
+    "stem": "Identify A, B, C and D in the given diagram and choose the correct option",
+    "options": {
+      "a": "A-Fascicle, B-Muscle fibre, C-Sarcolemma, D-Blood capillary",
+      "b": "A-Muscle fibre, B-Fascicle, C-Sarcolemma, D-Blood capillary",
+      "c": "A-Muscle fibre, B-Fascicle, C-Sarcoplasm, D-Blood capillary",
+      "d": "A-Muscle fibre, B-Endoplamic reticulum, C-Sarcolemma, D-Blood capillary"
+    },
+    "answer_letter": "a",
+    "answer_text": "A-Fascicle, B-Muscle fibre, C-Sarcolemma, D-Blood capillary",
+    "explanation": null,
+    "needs_figure": true,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 272,
+    "stem": "Identify A, B, C and D, in the given diagram and choose the correct option",
+    "options": {
+      "a": "A-Actin binding site, B-ATP binding site, C-Head, D-Cross arm",
+      "b": "A-Actin binding site, B-ATP binding site, C-Head, D-Side arm",
+      "c": "A-Actin binding site, B-ATP binding site, C-Head, D-Long arm",
+      "d": "A-Actin binding site, B-ATP binding site, C-Head, D-Short arm"
+    },
+    "answer_letter": "a",
+    "answer_text": "A-Actin binding site, B-ATP binding site, C-Head, D-Cross arm",
+    "explanation": null,
+    "needs_figure": true,
+    "duplicate": true,
+    "parse_ok": true,
+    "usable": false
+  },
+  {
+    "number": 273,
+    "stem": "Choose the correct statement about muscles",
+    "options": {
+      "a": "Muscles are the specialized tissues of mesodermal origin",
+      "b": "About 40-50% of the body weight is contributed by muscles",
+      "c": "Muscles have special properties like excitability, contractibility and extensibility",
+      "d": "All of the above"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of the above",
+    "explanation": "Muscle is a specialized tissue of the mesodermal origin. About 40-50% of the body weight of human adult is contributed by muscles. They have special properties like excitability, contractibility, extensibility and elasticity",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 274,
+    "stem": "During muscles contraction",
+    "options": {
+      "a": "Thick filaments slide over thin filaments",
+      "b": "I-band gets reduced",
+      "c": "Both (a) and (b)",
+      "d": "None of the above"
+    },
+    "answer_letter": "b",
+    "answer_text": "I-band gets reduced",
+    "explanation": "During shortening of the muscles, i.e., contraction, the I-bands get reduced, whereas the A-bands retains the length",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 275,
+    "stem": "When body part moves towards the median axis the muscle is called",
+    "options": {
+      "a": "Abductor",
+      "b": "Adductor",
+      "c": "Supinator",
+      "d": "Pronator"
+    },
+    "answer_letter": "b",
+    "answer_text": "Adductor",
+    "explanation": "Adductor is a muscle that draws a part towards a median axis.",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 276,
+    "stem": "According to the functions the skeletal muscles is/are",
+    "options": {
+      "a": "Antagonists",
+      "b": "Synergists",
+      "c": "Prime movers",
+      "d": "All of these"
+    },
+    "answer_letter": "d",
+    "answer_text": "All of these",
+    "explanation": null,
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 277,
+    "stem": "Formula of vertebral column of man is",
+    "options": {
+      "a": "C4 T4 L4 S8 C8",
+      "b": "C7 T12 L5 S1 C1",
+      "c": "C7 T12 L1 S5 C1",
+      "d": "C7 T8 L5 S6 C7"
+    },
+    "answer_letter": "b",
+    "answer_text": "C7 T12 L5 S1 C1",
+    "explanation": "The formula for vertebral column is C7 T12 L5 S1 C1 C7 – 7 bones in cervical vertebrae T12 – 12 bones in thoracic vertebrae L5 – 5 bones in lumbar vertebrae S1 – 1 bone in saccral vertebrae C1 – 1 bone in coccyx vertebrae",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  },
+  {
+    "number": 278,
+    "stem": "Sliding filament theory was given by",
+    "options": {
+      "a": "AF Huxley and T Huxley",
+      "b": "Leeuwenhoek and Hooke",
+      "c": "AF Huxley and HF Huxley",
+      "d": "HF Huxley and Robert Hooke LOCOMOTION AND MOVEMENT"
+    },
+    "answer_letter": "c",
+    "answer_text": "AF Huxley and HF Huxley",
+    "explanation": "Sliding filament was proposed by AF Huxley and HE Huxley in 1954. It is also called Rachek power stroke mechanism which explains the physical events involved in muscle contraction n-gl.com",
+    "needs_figure": false,
+    "duplicate": false,
+    "parse_ok": true,
+    "usable": true
+  }
+]

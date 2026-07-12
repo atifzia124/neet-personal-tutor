@@ -276,11 +276,12 @@ async def seed() -> None:
                 questions = questions_by_subject.get(subj, [])
             elif mock_def["select"].startswith("concepts_prefix:"):
                 prefix = mock_def["select"].split(":", 1)[1]
+                prefixes = [p for p in prefix.split(",") if p]
                 # round-robin across matching concepts for a balanced paper
                 buckets = [
                     qs
                     for slug, qs in sorted(questions_by_concept.items())
-                    if slug.startswith(prefix)
+                    if any(slug.startswith(p) for p in prefixes)
                 ]
                 questions = []
                 i = 0
@@ -326,6 +327,12 @@ async def seed() -> None:
         reading_manifest = [
             ("biotechnology-principles-and-processes", "ch09_blocks.json"),
             ("biotechnology-and-its-applications", "ch10_blocks.json"),
+            ("breathing-and-exchange-of-gases", "ch14_blocks.json"),
+            ("body-fluids-and-circulation", "ch15_blocks.json"),
+            ("excretory-products-and-their-elimination", "ch16_blocks.json"),
+            ("locomotion-and-movement", "ch17_blocks.json"),
+            ("neural-control-and-coordination", "ch18_blocks.json"),
+            ("chemical-coordination-and-integration", "ch19_blocks.json"),
         ]
         for chap_slug, fname in reading_manifest:
             chapter = (

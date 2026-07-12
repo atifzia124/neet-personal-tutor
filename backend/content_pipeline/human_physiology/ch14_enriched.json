@@ -1,0 +1,3520 @@
+{
+  "1": {
+    "concept": "resp-gas-transport",
+    "explanation": "Each haemoglobin molecule can bind to a maximum of four oxygen molecules due to its four heme groups.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option is incorrect because haemoglobin can carry more than two oxygen molecules.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "This option is incorrect as haemoglobin is capable of carrying four oxygen molecules, not three.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "This option is wrong because haemoglobin can carry multiple oxygen molecules, not just one.",
+        "misconception": ""
+      }
+    }
+  },
+  "2": {
+    "concept": "resp-gas-transport",
+    "explanation": "Hypoxia can occur due to a decrease in oxygen availability in the atmosphere and a reduction in red blood cells, both of which impair oxygen transport to tissues.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While lesser O2 in the atmosphere contributes to hypoxia, it is not the only cause.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Lesser RBC in blood can lead to hypoxia, but it does not account for atmospheric oxygen levels.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Lesser CO2 in the atmosphere does not cause hypoxia; it is the lack of oxygen that leads to this condition.",
+        "misconception": "Confusing CO2 levels with O2 levels"
+      }
+    }
+  },
+  "3": {
+    "concept": "resp-gas-transport",
+    "explanation": "Oxyhaemoglobin releases oxygen in tissues where the O2 tension is low and CO2 tension is high, promoting oxygen delivery to cells.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option is incorrect because high O2 concentration and low CO2 concentration would not favor oxygen release.",
+        "misconception": "O2 concentration drives release"
+      },
+      "B": {
+        "rationale": "This option is incorrect as low O2 concentration and high CO2 concentration are necessary for oxygen release, not the other way around.",
+        "misconception": "CO2 concentration alone drives release"
+      },
+      "D": {
+        "rationale": "This option is incorrect because high O2 tension and low CO2 tension would promote oxygen binding rather than release.",
+        "misconception": "High O2 promotes release"
+      }
+    }
+  },
+  "4": {
+    "concept": "resp-gas-exchange",
+    "explanation": "All the listed organisms (sponges, coelenterates, and flatworms) utilize simple diffusion for gas exchange across their body surfaces due to their thin body structures and aquatic habitats.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option excludes flatworms, which also perform gas exchange by diffusion.",
+        "misconception": "Underestimating the gas exchange capabilities of flatworms."
+      },
+      "B": {
+        "rationale": "This option excludes sponges, which also rely on diffusion for gas exchange.",
+        "misconception": "Overlooking the respiratory methods of sponges."
+      },
+      "C": {
+        "rationale": "This option excludes coelenterates, which are also capable of gas exchange through diffusion.",
+        "misconception": "Ignoring the gas exchange mechanisms in coelenterates."
+      }
+    }
+  },
+  "5": {
+    "concept": "resp-breathing",
+    "explanation": "Breathing consists of inspiration, where atmospheric air is drawn into the lungs, and expiration, where alveolar air is expelled.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Expiration cannot be the process of drawing air in, as it refers to the release of air from the lungs.",
+        "misconception": "Confusion between inspiration and expiration"
+      },
+      "B": {
+        "rationale": "Expiration is not the process of drawing air in; it is the act of releasing air from the lungs.",
+        "misconception": "Misunderstanding the sequence of breathing"
+      },
+      "D": {
+        "rationale": "Diffusion refers to the movement of gases across membranes, not the mechanical process of breathing.",
+        "misconception": "Mixing gas exchange with breathing mechanics"
+      }
+    }
+  },
+  "6": {
+    "concept": "resp-gas-exchange",
+    "explanation": "In a closed environment with many people, oxygen is consumed during respiration while carbon dioxide is produced, leading to a decrease in oxygen levels and an increase in carbon dioxide levels.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Oxygen cannot increase while people are breathing in the same enclosed space.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Both gases cannot decrease simultaneously as oxygen is consumed and carbon dioxide is produced.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "In a closed room, the levels of oxygen cannot increase due to consumption by respiration.",
+        "misconception": ""
+      }
+    }
+  },
+  "7": {
+    "concept": "resp-organs",
+    "explanation": "Humans have 5 lobes in total (3 in the right lung and 2 in the left lung) and approximately 300 million alveoli for gas exchange.",
+    "wrong_options": {
+      "A": {
+        "rationale": "17 lobes and 30 million alveoli are incorrect as the number of lobes and alveoli in human lungs is much higher.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "19 lobes is incorrect as humans have only 5 lobes in total.",
+        "misconception": "Overestimation of lobes"
+      },
+      "D": {
+        "rationale": "18 lobes is incorrect as humans have only 5 lobes, and 300 lakh is equivalent to 30 million, which is also misleading.",
+        "misconception": "Confusion between lakh and million"
+      }
+    }
+  },
+  "8": {
+    "concept": "resp-gas-transport",
+    "explanation": "Carbon monoxide (CO) binds irreversibly to hemoglobin, forming carboxyhemoglobin, which prevents oxygen transport.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Sulfur dioxide (SO2) does not bind to hemoglobin but can cause respiratory issues.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Oxygen (O2) binds reversibly to hemoglobin, allowing for oxygen delivery to tissues.",
+        "misconception": "O2 binds irreversibly"
+      },
+      "D": {
+        "rationale": "Carbon dioxide (CO2) is transported mainly as bicarbonate and binds reversibly to hemoglobin.",
+        "misconception": "CO2 binds irreversibly"
+      }
+    }
+  },
+  "9": {
+    "concept": "resp-gas-transport",
+    "explanation": "Haemoglobin carries oxygen and also binds to some carbon dioxide, making statements I and III correct.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Statement VI is incorrect because blood transports both oxygen and carbon dioxide.",
+        "misconception": "Only oxygen is transported"
+      },
+      "B": {
+        "rationale": "Statement II is incorrect as carbonic anhydrase does not carry oxygen; it catalyzes the conversion of carbon dioxide.",
+        "misconception": "Carbonic anhydrase carries gases"
+      },
+      "C": {
+        "rationale": "Statement IV is incorrect because sulphur dioxide (SO2) is not typically carried by haemoglobin.",
+        "misconception": "Haemoglobin carries multiple gases"
+      }
+    }
+  },
+  "10": {
+    "concept": "resp-gas-transport",
+    "explanation": "RBCs carry about 20-25% of carbon dioxide in the form of carbamino compounds, while the majority is transported as bicarbonate ions.",
+    "wrong_options": {
+      "B": {
+        "rationale": "While RBCs do transport oxygen, they do not transport 99.5% of it; about 97% is carried by hemoglobin in RBCs.",
+        "misconception": "Overestimation of oxygen transport efficiency"
+      },
+      "C": {
+        "rationale": "Only about 1.5% of oxygen is transported in a dissolved state in plasma, not 20%.",
+        "misconception": "Misunderstanding of oxygen transport methods"
+      },
+      "D": {
+        "rationale": "RBCs do carry carbon dioxide, primarily in the form of bicarbonate ions and carbamino compounds.",
+        "misconception": "Belief that RBCs do not transport CO2"
+      }
+    }
+  },
+  "11": {
+    "concept": "resp-regulation",
+    "explanation": "The respiratory center in the brain is primarily stimulated by the CO2 levels in arterial blood, which helps regulate breathing rate and depth.",
+    "wrong_options": {
+      "A": {
+        "rationale": "CO2 content in venous blood does not directly stimulate the respiratory center as effectively as arterial CO2 levels.",
+        "misconception": "Venous blood CO2 is the main regulator."
+      },
+      "C": {
+        "rationale": "O2 content in arterial blood has a lesser effect on stimulating the respiratory center compared to CO2 levels.",
+        "misconception": "O2 levels are the primary stimulus for breathing."
+      },
+      "D": {
+        "rationale": "O2 content in venous blood is not a significant factor in stimulating the respiratory center.",
+        "misconception": "Venous O2 levels regulate respiration."
+      }
+    }
+  },
+  "13": {
+    "concept": "resp-regulation",
+    "explanation": "Breathing is accelerated due to the accumulation of carbon dioxide (CO2) in the body, which stimulates the respiratory center to increase the breathing rate.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Carbon monoxide (CO) does not accumulate in the same way as CO2 and is not a primary factor in regulating breathing.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "A decrease in H+ ions would not trigger an increase in breathing rate; rather, an increase in H+ (due to CO2) does.",
+        "misconception": "Misunderstanding of acid-base balance"
+      },
+      "D": {
+        "rationale": "A decrease in CO2 would not cause accelerated breathing; it would typically lead to a decrease in respiratory rate.",
+        "misconception": "Confusion about gas levels and breathing rate"
+      }
+    }
+  },
+  "15": {
+    "concept": "resp-gas-exchange",
+    "explanation": "Exchange of gases in the lungs occurs through simple diffusion, where oxygen and carbon dioxide move across the alveolar membrane due to concentration gradients.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Active transport requires energy to move substances against their concentration gradient, which is not how gas exchange occurs.",
+        "misconception": "Gas exchange requires energy"
+      },
+      "C": {
+        "rationale": "Osmosis is the movement of water across a semipermeable membrane, not applicable to gas exchange.",
+        "misconception": "Gases exchange like water"
+      },
+      "D": {
+        "rationale": "Plasmolysis refers to the contraction of the protoplast of a plant cell as a result of loss of water, which is unrelated to gas exchange in lungs.",
+        "misconception": "Gas exchange involves cell dehydration"
+      }
+    }
+  },
+  "16": {
+    "concept": "resp-gas-transport",
+    "explanation": "The correct values for partial pressures of gases in arterial blood are approximately 45 mmHg for CO2, 95 mmHg for O2, and 45 mmHg for deoxygenated blood.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option incorrectly states the partial pressure of CO2 as 40 mmHg instead of 45 mmHg.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "This option incorrectly states the partial pressure of CO2 as 45 mmHg but the O2 value is incorrect.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "This option incorrectly states the partial pressure of CO2 as 35 mmHg instead of 45 mmHg.",
+        "misconception": ""
+      }
+    }
+  },
+  "17": {
+    "concept": "resp-organs",
+    "explanation": "Floating ribs, which are the 11th and 12th pairs, do not attach to the sternum or other ribs, making them distinct from other rib pairs.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The 1st to 7th pairs of ribs are true ribs, which attach directly to the sternum.",
+        "misconception": "Confusion between true ribs and floating ribs."
+      },
+      "B": {
+        "rationale": "The 8th and 9th pairs of ribs are false ribs, which attach to the sternum indirectly through the 7th rib.",
+        "misconception": "Misunderstanding the classification of rib pairs."
+      },
+      "C": {
+        "rationale": "The 8th to 10th pairs are also false ribs, not floating ribs, as they connect to the sternum indirectly.",
+        "misconception": "Incorrectly identifying false ribs as floating ribs."
+      }
+    }
+  },
+  "18": {
+    "concept": "resp-organs",
+    "explanation": "The trachea divides into the right and left primary bronchi at the level of the fifth thoracic vertebra (T5).",
+    "wrong_options": {
+      "A": {
+        "rationale": "",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "The trachea does not divide at T6; it divides at T5.",
+        "misconception": "Incorrect vertebral level"
+      },
+      "C": {
+        "rationale": "The division of the trachea occurs above T9, not at T9.",
+        "misconception": "Incorrect vertebral level"
+      },
+      "D": {
+        "rationale": "The trachea divides at T5, not at T4.",
+        "misconception": "Incorrect vertebral level"
+      }
+    }
+  },
+  "19": {
+    "concept": "resp-gas-exchange",
+    "explanation": "The partial pressure of oxygen in the alveolar air is approximately 104 mm Hg, which is essential for efficient gas exchange in the lungs.",
+    "wrong_options": {
+      "A": {
+        "rationale": "45 mm Hg is the typical partial pressure of carbon dioxide in the alveoli, not oxygen.",
+        "misconception": "Confusion between CO2 and O2 partial pressures"
+      },
+      "B": {
+        "rationale": "95 mm Hg is closer to the partial pressure of oxygen in arterial blood, not in alveolar air.",
+        "misconception": "Misunderstanding of oxygen levels in different locations"
+      },
+      "D": {
+        "rationale": "110 mm Hg is higher than the normal partial pressure of oxygen found in alveolar air.",
+        "misconception": "Overestimation of alveolar oxygen pressure"
+      }
+    }
+  },
+  "20": {
+    "concept": "resp-breathing",
+    "explanation": "Inspiration is initiated by the contraction of the diaphragm, which increases the thoracic cavity volume and decreases pressure, allowing air to flow into the lungs.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The extension of the diaphragm does not initiate inspiration; rather, it is the contraction that causes the diaphragm to lower.",
+        "misconception": "Extension of the diaphragm causes inhalation."
+      },
+      "C": {
+        "rationale": "The extension of the lungs does not occur during inspiration; instead, the lungs expand as a result of decreased pressure from diaphragm contraction.",
+        "misconception": "Lungs actively extend to draw in air."
+      },
+      "D": {
+        "rationale": "Contraction of the lungs is not a physiological process; air is drawn in due to the negative pressure created by diaphragm contraction.",
+        "misconception": "Lungs contract to pull air in."
+      }
+    }
+  },
+  "21": {
+    "concept": "resp-gas-transport",
+    "explanation": "At high elevations, the partial pressure of oxygen (ρO2) decreases, making it harder for the body to obtain sufficient oxygen for respiration.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The percentage of oxygen in the atmosphere remains constant at about 21%, regardless of elevation.",
+        "misconception": "Lower % of O2"
+      },
+      "B": {
+        "rationale": "While temperature may be lower at high elevations, it is not the primary reason for breathing difficulties.",
+        "misconception": "Temperature affects breathing"
+      },
+      "C": {
+        "rationale": "High pressure is not a factor at high elevations; rather, it is the lower atmospheric pressure that affects oxygen availability.",
+        "misconception": "High pressure causes difficulty"
+      }
+    }
+  },
+  "22": {
+    "concept": "resp-breathing",
+    "explanation": "Tidal volume is the amount of air inhaled or exhaled during normal breathing without any effort.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Reserve volume refers to the additional air that can be inhaled or exhaled beyond the tidal volume.",
+        "misconception": "Confusion between tidal volume and reserve volume"
+      },
+      "C": {
+        "rationale": "Residual volume is the amount of air remaining in the lungs after a forced exhalation.",
+        "misconception": "Misunderstanding of lung volumes"
+      },
+      "D": {
+        "rationale": "This option is incorrect as tidal volume is a recognized term in respiratory physiology.",
+        "misconception": "Unawareness of established respiratory terms"
+      }
+    }
+  },
+  "24": {
+    "concept": "resp-gas-exchange",
+    "explanation": "Oxygen diffuses from the alveolar air, where its partial pressure is higher (100 mm Hg), into the deoxygenated blood in the capillaries, where its partial pressure is lower (40 mm Hg).",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option incorrectly states the partial pressures, as the partial pressure of oxygen in the alveolar air should be higher than in the capillaries.",
+        "misconception": "Misunderstanding of partial pressure values"
+      },
+      "C": {
+        "rationale": "This option presents incorrect values for the partial pressures of oxygen, as 46 mm Hg is not relevant for oxygen in this context.",
+        "misconception": "Confusion with carbon dioxide partial pressure"
+      },
+      "D": {
+        "rationale": "This option incorrectly states the partial pressures, as the partial pressure of oxygen in the alveolar air should be higher than in the capillaries.",
+        "misconception": "Misunderstanding of partial pressure values"
+      }
+    }
+  },
+  "25": {
+    "concept": "resp-regulation",
+    "explanation": "Oxygen (O2) levels are not the primary regulators of respiration rhythm, as carbon dioxide (CO2) levels play a more significant role in stimulating respiratory centers.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Sulfur dioxide (SO2) is a pollutant that can affect respiratory function but does not regulate respiration rhythm.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Nitrogen (N2) is an inert gas and does not participate in the regulation of respiration.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Carbon monoxide (CO) can interfere with oxygen transport but does not regulate the rhythm of respiration.",
+        "misconception": ""
+      }
+    }
+  },
+  "26": {
+    "concept": "resp-breathing",
+    "explanation": "Vital capacity is defined as the maximum amount of air that can be exhaled after a maximum inhalation, which is calculated as total lung capacity minus residual volume.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option only accounts for inspiratory reserve volume and tidal volume, omitting expiratory reserve volume.",
+        "misconception": "Incomplete understanding of lung volumes"
+      },
+      "B": {
+        "rationale": "This option incorrectly defines vital capacity by subtracting expiratory reserve volume from total lung capacity.",
+        "misconception": "Confusion between lung capacity definitions"
+      },
+      "C": {
+        "rationale": "This option only includes inspiratory and expiratory reserve volumes, neglecting the tidal volume and residual volume.",
+        "misconception": "Misunderstanding of lung volume components"
+      }
+    }
+  },
+  "27": {
+    "concept": "resp-gas-transport",
+    "explanation": "The partial pressure of carbon dioxide in deoxygenated blood is typically around 45 mm Hg, making option D incorrect.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The partial pressure of oxygen in deoxygenated blood is indeed approximately 40 mm Hg.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "The partial pressure of oxygen in oxygenated blood is correctly stated as about 95 mm Hg.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "The partial pressure of oxygen in the alveolar air is accurately reported as around 104 mm Hg.",
+        "misconception": ""
+      }
+    }
+  },
+  "28": {
+    "concept": "resp-gas-exchange",
+    "explanation": "In the alveoli, the partial pressure of oxygen is approximately 104 mm Hg and that of carbon dioxide is about 40 mm Hg, reflecting the gas exchange process during respiration.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The values of 50 mm Hg for oxygen and 50 mm Hg for carbon dioxide do not accurately represent the physiological conditions in the alveoli.",
+        "misconception": "Incorrect gas exchange values"
+      },
+      "C": {
+        "rationale": "A partial pressure of 40 mm Hg for oxygen is too low for alveolar conditions, while 104 mm Hg for carbon dioxide is incorrect.",
+        "misconception": "Misunderstanding of gas pressures"
+      },
+      "D": {
+        "rationale": "The value of 101 mm Hg for oxygen is not representative of the alveolar environment, and 104 mm Hg for carbon dioxide is incorrect.",
+        "misconception": "Incorrect gas exchange values"
+      }
+    }
+  },
+  "29": {
+    "concept": "resp-disorders",
+    "explanation": "Hypoxia refers to a deficiency in the amount of oxygen reaching the tissues, making it the correct answer.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Dyspnea is the term for difficulty in breathing, not specifically related to oxygen supply.",
+        "misconception": "Confusion between breathing difficulty and oxygen deficiency"
+      },
+      "C": {
+        "rationale": "Asphyxia is a condition caused by a lack of oxygen, but it is more severe and often results from choking or suffocation.",
+        "misconception": "Misunderstanding the severity of asphyxia compared to hypoxia"
+      },
+      "D": {
+        "rationale": "Apnea refers to a temporary cessation of breathing, not directly related to oxygen supply to tissues.",
+        "misconception": "Confusion between breathing cessation and oxygen supply"
+      }
+    }
+  },
+  "30": {
+    "concept": "resp-overview",
+    "explanation": "When moving to high altitudes, individuals typically experience an increase in red blood cell production and an increased breathing rate to compensate for lower oxygen availability.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option is incorrect because it includes an incorrect change (I) that does not typically occur.",
+        "misconception": "Increase in red blood cell size"
+      },
+      "B": {
+        "rationale": "This option is incorrect as it includes an increase in thrombocyte count, which is not a typical response to high altitude.",
+        "misconception": "Thrombocyte count increase"
+      },
+      "C": {
+        "rationale": "This option is incorrect because it suggests changes that do not align with physiological adaptations to high altitude.",
+        "misconception": "Red blood cell size increase"
+      },
+      "D": {
+        "rationale": "This option is incorrect as it includes an increase in red blood cell size, which does not typically occur at high altitudes.",
+        "misconception": "Increase in red blood cell size"
+      }
+    }
+  },
+  "31": {
+    "concept": "resp-breathing",
+    "explanation": "The correct order of increasing volume is based on the definitions of the respiratory volumes, where tidal volume is the smallest and vital capacity is the largest.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option incorrectly places residual volume before expiratory reserve volume, which is larger.",
+        "misconception": "Volume order misunderstanding"
+      },
+      "C": {
+        "rationale": "This option incorrectly places vital capacity before residual volume, which is not accurate as vital capacity is larger.",
+        "misconception": "Volume order misunderstanding"
+      },
+      "D": {
+        "rationale": "This option incorrectly places vital capacity before residual volume and expiratory reserve volume, which is not correct.",
+        "misconception": "Volume order misunderstanding"
+      }
+    }
+  },
+  "32": {
+    "concept": "resp-gas-transport",
+    "explanation": "Chloride shift occurs as bicarbonate ions (HCO3-) move out of red blood cells, leading to the influx of chloride ions to maintain electrical neutrality.",
+    "wrong_options": {
+      "B": {
+        "rationale": "K+ does not play a direct role in the chloride shift process.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "H+ ions are involved in the buffering of blood but are not the primary factor in the chloride shift.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Na+ is not involved in the chloride shift mechanism.",
+        "misconception": ""
+      }
+    }
+  },
+  "33": {
+    "concept": "resp-gas-transport",
+    "explanation": "Decreased CO2 levels and decreased temperature enhance the affinity of hemoglobin for O2, leading to greater oxygen saturation.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Increased CO2 levels would decrease hemoglobin's affinity for O2, reducing saturation.",
+        "misconception": "Higher CO2 increases O2 affinity"
+      },
+      "C": {
+        "rationale": "Increased CO2 and increased temperature both lower hemoglobin's affinity for O2, decreasing saturation.",
+        "misconception": "Higher temperature increases O2 affinity"
+      },
+      "D": {
+        "rationale": "Decreased CO2 levels increase O2 affinity, but increased temperature decreases it, leading to a net effect that does not maximize saturation.",
+        "misconception": "Temperature has no effect on O2 affinity"
+      }
+    }
+  },
+  "34": {
+    "concept": "resp-gas-transport",
+    "explanation": "Buffers in the blood, such as bicarbonate, help maintain pH by neutralizing the acids formed during CO2 transport.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While CO2 is diffused through tissues, it does not explain why blood remains non-acidic.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Although CO2 combines with H2O to form H2CO3, the buffering system prevents blood from becoming acidic.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "WBCs do not play a significant role in CO2 absorption that affects blood acidity.",
+        "misconception": ""
+      }
+    }
+  },
+  "35": {
+    "concept": "resp-gas-exchange",
+    "explanation": "On high mountains, the decrease in partial pressure of oxygen leads to reduced oxygen availability for breathing.",
+    "wrong_options": {
+      "B": {
+        "rationale": "The amount of oxygen in the air remains the same, but its partial pressure decreases at high altitudes.",
+        "misconception": "Decrease in amount of oxygen"
+      },
+      "C": {
+        "rationale": "Carbon dioxide concentration does not significantly increase at high altitudes; rather, it is the low oxygen levels that cause difficulty in breathing.",
+        "misconception": "Increase in carbon dioxide concentration"
+      },
+      "D": {
+        "rationale": "Not all factors contribute to the difficulty in breathing; the primary issue is the decrease in partial pressure of oxygen.",
+        "misconception": "All factors contribute equally"
+      }
+    }
+  },
+  "36": {
+    "concept": "resp-gas-transport",
+    "explanation": "Bohr's effect describes how an increase in pCO2 or a decrease in pH reduces the oxygen affinity of hemoglobin, facilitating oxygen release in tissues.",
+    "wrong_options": {
+      "B": {
+        "rationale": "A decrease in pCO2 or a fall in pH would actually increase the oxygen affinity of hemoglobin, contrary to Bohr's effect.",
+        "misconception": "Inverted Bohr Effect"
+      },
+      "C": {
+        "rationale": "An increase in pH would actually increase the oxygen affinity of hemoglobin, not decrease it as stated in this option.",
+        "misconception": "pH and Affinity Confusion"
+      },
+      "D": {
+        "rationale": "A leftward shift of the oxygen-hemoglobin curve indicates increased affinity for oxygen, which contradicts the effect described by Bohr's effect.",
+        "misconception": "Curve Shift Misunderstanding"
+      }
+    }
+  },
+  "37": {
+    "concept": "resp-disorders",
+    "explanation": "Cigarette smoking is a major cause of emphysema as it damages the alveoli in the lungs, leading to reduced respiratory function.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While pollution can contribute to respiratory issues, it is not the primary cause of emphysema.",
+        "misconception": "Pollution is the main cause of emphysema."
+      },
+      "B": {
+        "rationale": "Smog can exacerbate respiratory conditions but is not a direct cause of emphysema.",
+        "misconception": "Smog directly causes emphysema."
+      },
+      "D": {
+        "rationale": "Poor sanitary conditions can affect overall health but do not specifically cause emphysema.",
+        "misconception": "Sanitary conditions are a direct cause of emphysema."
+      }
+    }
+  },
+  "38": {
+    "concept": "resp-organs",
+    "explanation": "Frogs can use their skin for respiration, while lizards, rabbits, and zebras primarily rely on lungs.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Lizards do not use their skin for respiration; they rely on lungs like most reptiles.",
+        "misconception": "Lizards can respire through their skin."
+      },
+      "B": {
+        "rationale": "Only lizards do not use their skin for respiration, making this option incorrect.",
+        "misconception": "Only lizards can respire through their skin."
+      },
+      "C": {
+        "rationale": "Zebras, being mammals, do not use their skin for respiration; they also rely on lungs.",
+        "misconception": "Mammals can respire through their skin."
+      }
+    }
+  },
+  "39": {
+    "concept": "resp-disorders",
+    "explanation": "Hypoxia is the condition characterized by inadequate oxygen supply to the tissues, leading to cellular dysfunction.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Asphyxia refers to a lack of oxygen due to suffocation or choking, which is a more severe condition than hypoxia.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Pleuracy is an inflammation of the pleura, the membranes surrounding the lungs, and is not directly related to oxygen supply to tissues.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Anoxia is a complete absence of oxygen, which is a more extreme condition than hypoxia, where some oxygen is still present.",
+        "misconception": ""
+      }
+    }
+  },
+  "40": {
+    "concept": "resp-overview",
+    "explanation": "The percentage of oxygen in inhaled air is approximately 21%, which is essential for cellular respiration.",
+    "wrong_options": {
+      "B": {
+        "rationale": "16% is too low for the oxygen concentration in the atmosphere, which can lead to hypoxia.",
+        "misconception": "Underestimation of atmospheric oxygen"
+      },
+      "C": {
+        "rationale": "79% represents the percentage of nitrogen in the air, not oxygen.",
+        "misconception": "Confusion between nitrogen and oxygen percentages"
+      },
+      "D": {
+        "rationale": "4% is significantly lower than the actual oxygen concentration in inhaled air.",
+        "misconception": "Overestimation of oxygen depletion"
+      }
+    }
+  },
+  "41": {
+    "concept": "resp-breathing",
+    "explanation": "Respiration in humans is a passive process, while the diaphragm plays a crucial role in creating the pressure gradient necessary for inhalation.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option incorrectly states that respiration is an active process.",
+        "misconception": "Active vs. Passive Respiration"
+      },
+      "B": {
+        "rationale": "This option incorrectly claims that respiration is active, despite the diaphragm's correct role.",
+        "misconception": "Active vs. Passive Respiration"
+      },
+      "D": {
+        "rationale": "This option incorrectly states that both statements are false.",
+        "misconception": ""
+      }
+    }
+  },
+  "42": {
+    "concept": "resp-regulation",
+    "explanation": "Increased carbon dioxide concentration in the blood stimulates the respiratory center, leading to faster and deeper breathing to expel excess CO2.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Shallower and slow breathing would not effectively remove the excess carbon dioxide from the body.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "There is a significant effect on breathing when carbon dioxide levels rise, as it triggers an increase in respiratory rate.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Slow and deep breathing would not adequately address the increased carbon dioxide levels, which require a quicker response.",
+        "misconception": ""
+      }
+    }
+  },
+  "43": {
+    "concept": "resp-breathing",
+    "explanation": "Inspiration occurs when intra pulmonary pressure is less than atmospheric pressure, creating a negative pressure that allows air to flow into the lungs.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Only considering intra pulmonary pressure being less than atmospheric pressure does not encompass the full mechanism of inspiration.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Negative pressure alone does not explain the role of intra pulmonary pressure in the process of inspiration.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Inspiration requires both conditions to be true, not just one or the other.",
+        "misconception": ""
+      }
+    }
+  },
+  "44": {
+    "concept": "resp-gas-transport",
+    "explanation": "Dissociation of oxygen from oxyhaemoglobin occurs in tissues due to low partial pressure of oxygen (ρO2), high partial pressure of carbon dioxide (ρCO2), and increased hydrogen ion concentration (H+), all of which promote oxygen release.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While low ρO2 contributes to oxygen dissociation, it is not the only factor involved.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "High ρCO2 aids in oxygen release, but it alone does not account for the complete mechanism.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "High H+ concentration facilitates oxygen release, but it is not the sole condition for dissociation.",
+        "misconception": ""
+      }
+    }
+  },
+  "46": {
+    "concept": "resp-organs",
+    "explanation": "All statements accurately describe the functions of the conducting and exchange parts of the respiratory system.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This statement is true as the conducting part does transport air to the alveoli.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "This statement is true as the conducting part filters, humidifies, and warms the air.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "This statement is true as the exchange part is indeed where O2 and CO2 exchange occurs.",
+        "misconception": ""
+      }
+    }
+  },
+  "47": {
+    "concept": "resp-organs",
+    "explanation": "The lungs consist of a network of bronchi, bronchioles, and alveoli, all of which are essential components for gas exchange.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While the network of bronchi is part of the lungs, it does not encompass all components of the lung structure.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Bronchioles are a part of the lung structure, but stating only bronchioles excludes other vital components like bronchi and alveoli.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Alveoli are crucial for gas exchange, but they alone do not represent the entire lung structure.",
+        "misconception": ""
+      }
+    }
+  },
+  "48": {
+    "concept": "resp-organs",
+    "explanation": "The nasopharynx serves as a passage for both air and food, making option B incorrect.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Internal nostrils do open into the nasopharynx, allowing air to pass through.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "The nasopharynx is indeed a portion of the pharynx, connecting the nasal cavity to the oropharynx.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "The nasopharynx does not open through the glottis; it connects to the oropharynx, which leads to the larynx.",
+        "misconception": "Misunderstanding of anatomical connections"
+      }
+    }
+  },
+  "49": {
+    "concept": "resp-disorders",
+    "explanation": "Pneumonia is an infection that primarily affects the lungs, leading to inflammation and fluid accumulation in the alveoli.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The trachea is the windpipe that conducts air to the lungs, but it is not the site of pneumonia infection.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "The larynx is involved in sound production and is not directly affected by pneumonia.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "The vocal cords are located in the larynx and are not the site of pneumonia infection.",
+        "misconception": ""
+      }
+    }
+  },
+  "51": {
+    "concept": "resp-overview",
+    "explanation": "Mitochondria are the organelles where aerobic respiration occurs, producing ATP through oxidative phosphorylation.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The Golgi apparatus is involved in modifying and packaging proteins, not in respiration.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Both options (a) and (b) cannot be correct since only mitochondria are responsible for aerobic respiration.",
+        "misconception": "Misunderstanding the functions of cellular organelles"
+      },
+      "D": {
+        "rationale": "Lungs are involved in gas exchange, not in the process of aerobic respiration.",
+        "misconception": "Confusing respiration with gas exchange"
+      }
+    }
+  },
+  "52": {
+    "concept": "resp-gas-exchange",
+    "explanation": "The total thickness of the diffusion membrane of the alveolus-capillary interface is less than 1 mm to facilitate efficient gas exchange.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Less than 1 cm is incorrect as the thickness is significantly smaller than this measurement.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Less than 2 cm is incorrect because the actual thickness is much thinner than this value.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "More than 1 mm is incorrect as the thickness is actually less than 1 mm.",
+        "misconception": ""
+      }
+    }
+  },
+  "53": {
+    "concept": "resp-breathing",
+    "explanation": "During expiration, the diaphragm relaxes and moves upwards into a dome-shaped position, reducing the volume of the thoracic cavity.",
+    "wrong_options": {
+      "B": {
+        "rationale": "The diaphragm does not take an oblique shape during expiration; it moves upwards.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "The diaphragm does not return to a 'normal' position; it actually becomes dome-shaped.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "The diaphragm does not flatten during expiration; it curves upwards instead.",
+        "misconception": ""
+      }
+    }
+  },
+  "54": {
+    "concept": "resp-gas-transport",
+    "explanation": "The oxygen carrying capacity of whole blood is significantly higher due to the presence of haemoglobin, which allows for more oxygen to be transported compared to its solubility in plasma.",
+    "wrong_options": {
+      "B": {
+        "rationale": "While haemoglobin can combine with oxygen, this fact alone does not explain the higher transport capacity of blood compared to plasma.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "The ability of oxyhaemoglobin to dissociate into haemoglobin and oxygen does not directly address the overall transport capacity of blood versus plasma.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Although increased carbon dioxide concentration affects haemoglobin's affinity for oxygen, it does not relate to the primary fact of oxygen transport capacity.",
+        "misconception": ""
+      }
+    }
+  },
+  "55": {
+    "concept": "resp-gas-transport",
+    "explanation": "The unused oxygen in the blood serves as a reserve that can be utilized during periods of increased physical activity, such as muscular exercises.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The pCO2 of blood does not directly relate to the unused oxygen levels in the blood.",
+        "misconception": "Misunderstanding of gas exchange dynamics"
+      },
+      "B": {
+        "rationale": "Oxygen saturation in hemoglobin is maintained even with a reserve of unused oxygen, but this option does not explain the purpose of the reserve.",
+        "misconception": "Confusion about oxygen binding and reserve function"
+      },
+      "C": {
+        "rationale": "While oxygen release to tissues is important, the statement does not address the role of the reserve during exercise.",
+        "misconception": "Misinterpretation of oxygen delivery mechanisms"
+      }
+    }
+  },
+  "56": {
+    "concept": "resp-organs",
+    "explanation": "Tracheal rings are made of hyaline cartilage, providing structural support to the trachea.",
+    "wrong_options": {
+      "B": {
+        "rationale": "The dorsal side of the thoracic chamber is formed by the vertebral column, not the sternum.",
+        "misconception": "Incorrect anatomy of the thoracic cavity"
+      },
+      "C": {
+        "rationale": "Expiration occurs when there is positive pressure in the lungs, pushing air out.",
+        "misconception": "Pressure dynamics during expiration"
+      },
+      "D": {
+        "rationale": "Inspiration occurs when there is negative pressure in the lungs, allowing air to flow in.",
+        "misconception": "Pressure dynamics during inspiration"
+      }
+    }
+  },
+  "57": {
+    "concept": "resp-overview",
+    "explanation": "Fermentation is an anaerobic process that converts glucose into ethyl alcohol and CO2, while endoparasites typically respire anaerobically, resulting in lower energy yield.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option incorrectly states that endoparasites respire anaerobically, which is not true for all endoparasites.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "This option incorrectly identifies the product of fermentation as methyl alcohol instead of ethyl alcohol.",
+        "misconception": "Misunderstanding of fermentation products"
+      },
+      "C": {
+        "rationale": "This option incorrectly states that endoparasites respire aerobically, which is not accurate for many of them.",
+        "misconception": "Misunderstanding of respiration types"
+      }
+    }
+  },
+  "58": {
+    "concept": "resp-breathing",
+    "explanation": "The ventilation movements of the lungs in mammals are primarily governed by the diaphragm and the intercostal muscles, which work together to facilitate breathing.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While the diaphragm is crucial for lung ventilation, it does not function alone without the intercostal muscles.",
+        "misconception": "Diaphragm alone governs breathing"
+      },
+      "B": {
+        "rationale": "The intercostal muscles assist in ventilation but cannot perform the function without the diaphragm.",
+        "misconception": "Intercostal muscles alone govern breathing"
+      },
+      "D": {
+        "rationale": "This option is incorrect as both the diaphragm and intercostal muscles are essential for lung ventilation.",
+        "misconception": "No muscles are involved in breathing"
+      }
+    }
+  },
+  "59": {
+    "concept": "resp-gas-transport",
+    "explanation": "CO2 diffuses into RBCs where it forms bicarbonate and H+, and at the alveolar site with low pCO2, it is released as CO2.",
+    "wrong_options": {
+      "A": {
+        "rationale": "WBCs are not involved in the transport of CO2; it is primarily the role of RBCs.",
+        "misconception": "WBCs transport gases"
+      },
+      "C": {
+        "rationale": "Carbonate is not the correct form for CO2 transport; bicarbonate is the correct ion formed.",
+        "misconception": "Carbonate is the primary form of CO2 transport"
+      },
+      "D": {
+        "rationale": "O2 is not released from the alveoli; CO2 is the gas released during respiration.",
+        "misconception": "O2 is released instead of CO2"
+      }
+    }
+  },
+  "60": {
+    "concept": "resp-organs",
+    "explanation": "Bronchioles are the narrow tubes in the lungs that lead to the alveoli, where gas exchange occurs.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Alveoli are the tiny air sacs at the end of bronchioles, not the narrow tubes themselves.",
+        "misconception": "Alveoli are tubes"
+      },
+      "B": {
+        "rationale": "Bronchi are larger air passages that branch from the trachea, not narrow tubes.",
+        "misconception": "Bronchi are narrow tubes"
+      },
+      "D": {
+        "rationale": "Tracheae refer to the windpipe that connects the throat to the bronchi, not narrow tubes within the lungs.",
+        "misconception": "Tracheae are narrow tubes"
+      }
+    }
+  },
+  "61": {
+    "concept": "resp-organs",
+    "explanation": "The conducting part of the respiratory system includes all airways from the external nostrils to the terminal bronchioles, which are responsible for the passage of air without gas exchange.",
+    "wrong_options": {
+      "B": {
+        "rationale": "This option is incorrect as it only includes the internal nostrils and trachea, excluding the bronchioles.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "This option is incorrect because it only includes the epiglottis and trachea, not covering the full conducting pathway.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "This option is incorrect as it includes the larynx and bronchi, which are part of both conducting and respiratory zones.",
+        "misconception": ""
+      }
+    }
+  },
+  "62": {
+    "concept": "resp-overview",
+    "explanation": "The correct order of respiration involves breathing, gas exchange in the alveoli, transport of gases in the blood, followed by diffusion between blood and tissues, and finally utilization of oxygen by cells.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option incorrectly places the utilization of O2 before the diffusion of gases between blood and tissues.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "This option incorrectly suggests that gas transport occurs before diffusion across the alveolar membrane.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "This option incorrectly places gas transport before the utilization of O2 by cells.",
+        "misconception": ""
+      }
+    }
+  },
+  "63": {
+    "concept": "resp-gas-exchange",
+    "explanation": "The diffusion membrane of the alveolus capillary consists of three layers: the alveolar epithelium, the capillary endothelium, and the fused basement membrane between them.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Five layers are not present; the structure is simplified to three essential layers for efficient gas exchange.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Two layers would not provide sufficient surface area for gas exchange in the alveoli.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Four layers are not necessary and do not exist in the alveolar-capillary interface.",
+        "misconception": ""
+      }
+    }
+  },
+  "64": {
+    "concept": "resp-gas-transport",
+    "explanation": "Carboxyhaemoglobin is formed when carbon monoxide binds to hemoglobin, indicating exposure to carbon monoxide.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Carbon disulphide does not form carboxyhaemoglobin and is not related to hemoglobin binding.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Chloroform does not interact with hemoglobin to form carboxyhaemoglobin.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Carbon dioxide does not form carboxyhaemoglobin; it is transported as bicarbonate in the blood.",
+        "misconception": ""
+      }
+    }
+  },
+  "65": {
+    "concept": "resp-gas-transport",
+    "explanation": "In the Hamburger shift, bicarbonate ions (HCO3-) move out of red blood cells (RBCs) into the plasma, while chloride ions (Cl-) move into the RBCs to maintain electrical neutrality.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Carbonate ions (CO3-) do not play a significant role in this process; it is bicarbonate ions that are involved.",
+        "misconception": "Confusion between bicarbonate and carbonate"
+      },
+      "C": {
+        "rationale": "H+ ions do not move out of the plasma in this process; instead, bicarbonate ions are exchanged for chloride ions.",
+        "misconception": "Misunderstanding of ion exchange"
+      },
+      "D": {
+        "rationale": "H+ ions do not enter RBCs during the Hamburger shift; the exchange involves bicarbonate and chloride ions.",
+        "misconception": "Incorrect ion involvement"
+      }
+    }
+  },
+  "66": {
+    "concept": "resp-organs",
+    "explanation": "The correct sequence of air passage in humans includes all the anatomical structures involved in respiration from the external nostrils to the alveoli.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option incorrectly places the larynx before the pharynx and includes bronchioles before alveoli.",
+        "misconception": "Incorrect order of respiratory structures"
+      },
+      "B": {
+        "rationale": "This option incorrectly places the larynx after the pharynx and does not include the trachea.",
+        "misconception": "Missing trachea in air passage"
+      },
+      "C": {
+        "rationale": "This option incorrectly places bronchioles before the trachea and does not follow the correct sequence.",
+        "misconception": "Incorrect order of respiratory structures"
+      }
+    }
+  },
+  "67": {
+    "concept": "resp-gas-transport",
+    "explanation": "Oxygen is transported from the lungs to cells primarily through diffusion, moving from areas of higher concentration in the alveoli to lower concentration in the blood.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Facilitated diffusion involves specific transport proteins, which are not necessary for oxygen transport in this context.",
+        "misconception": "Facilitated diffusion is required for all gas transport."
+      },
+      "C": {
+        "rationale": "Transpiration is a process related to water movement in plants, not applicable to oxygen transport in animals.",
+        "misconception": "Transpiration applies to all forms of gas transport."
+      },
+      "D": {
+        "rationale": "Osmosis specifically refers to the movement of water across a semipermeable membrane, not the transport of gases like oxygen.",
+        "misconception": "Osmosis can occur with gases as well."
+      }
+    }
+  },
+  "68": {
+    "concept": "resp-gas-transport",
+    "explanation": "Both enzymes A and B refer to carbonic anhydrase, which catalyzes the reversible reaction between carbon dioxide and water to form carbonic acid, playing a crucial role in gas transport.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Carbonic hydratase is not a recognized enzyme; the correct term is carbonic anhydrase.",
+        "misconception": "Confusion between enzyme names"
+      },
+      "B": {
+        "rationale": "Carbonic hydratase is not a recognized enzyme; the correct term is carbonic anhydrase.",
+        "misconception": "Confusion between enzyme names"
+      },
+      "D": {
+        "rationale": "Carbonic hydratase is not a recognized enzyme; the correct term is carbonic anhydrase.",
+        "misconception": "Confusion between enzyme names"
+      }
+    }
+  },
+  "69": {
+    "concept": "resp-gas-transport",
+    "explanation": "The Hamburger phenomenon describes the process where chloride ions move into erythrocytes to maintain ionic balance as bicarbonate ions are transported out during carbon dioxide transport.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Chlorination refers to the addition of chlorine to water or organic compounds, not related to gas transport in erythrocytes.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "The bicarbonate shift refers to the conversion of carbon dioxide to bicarbonate in blood, but does not specifically address the movement of chloride ions.",
+        "misconception": "Bicarbonate shift involves chloride movement."
+      },
+      "D": {
+        "rationale": "Carbon dioxide transport is a broader term that includes various mechanisms, but does not specifically refer to the chloride ion movement.",
+        "misconception": "All gas transport processes involve chloride ions."
+      }
+    }
+  },
+  "70": {
+    "concept": "resp-gas-exchange",
+    "explanation": "The alveoli are the tiny air sacs in the lungs where the actual exchange of oxygen and carbon dioxide occurs.",
+    "wrong_options": {
+      "B": {
+        "rationale": "The pleura are membranes surrounding the lungs and do not participate in gas exchange.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Bronchioles are air passages that lead to the alveoli but are not the site of gas exchange.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Tracheoles are found in insects and are not part of the human respiratory system.",
+        "misconception": "Confusion between insect and human respiratory systems"
+      }
+    }
+  },
+  "71": {
+    "concept": "resp-gas-transport",
+    "explanation": "Every 100 mL of deoxygenated blood typically carries about 4 mL of CO2, which is a result of cellular respiration.",
+    "wrong_options": {
+      "A": {
+        "rationale": "3 mL of CO2 is less than the actual amount delivered by deoxygenated blood.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "2 mL of CO2 is significantly lower than the expected delivery in deoxygenated blood.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "1 mL of CO2 is far too low compared to the actual physiological values.",
+        "misconception": ""
+      }
+    }
+  },
+  "72": {
+    "concept": "resp-gas-exchange",
+    "explanation": "In the alveoli, there is a high partial pressure of O2 (p O2) and a low partial pressure of CO2 (p CO2), which facilitates gas exchange.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option includes high p CO2, which is not found in the alveoli as they have low p CO2.",
+        "misconception": "Misunderstanding of gas concentrations in alveoli"
+      },
+      "B": {
+        "rationale": "This option includes high p CO2 and low p O2, which are incorrect for the conditions in the alveoli.",
+        "misconception": "Misunderstanding of gas concentrations in alveoli"
+      },
+      "C": {
+        "rationale": "This option includes low p O2 and high H+, which are not conditions found in the alveoli.",
+        "misconception": "Misunderstanding of gas concentrations in alveoli"
+      }
+    }
+  },
+  "73": {
+    "concept": "resp-gas-transport",
+    "explanation": "A left shift of the oxyhaemoglobin curve indicates increased affinity of hemoglobin for oxygen, which occurs under low temperature and high pH conditions.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Normal temperature and pH do not alter the affinity of hemoglobin for oxygen significantly.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Low pH and high temperature decrease hemoglobin's affinity for oxygen, causing a right shift in the curve.",
+        "misconception": "Increased temperature increases oxygen release."
+      },
+      "D": {
+        "rationale": "Low pH and low temperature would also decrease hemoglobin's affinity for oxygen, leading to a right shift.",
+        "misconception": "Low pH alone increases oxygen affinity."
+      }
+    }
+  },
+  "74": {
+    "concept": "resp-regulation",
+    "explanation": "The correct path for the regulation of respiration involves the pneumotaxic centre (PT) influencing the respiratory rhythm centre (R), which then interacts with peripheral chemoreceptors (C2) to modulate the chemosensitive area (C1).",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option incorrectly suggests that the chemosensitive area is activated before the pneumotaxic centre, which is not the sequence in respiratory regulation.",
+        "misconception": "Incorrect sequence of regulation"
+      },
+      "B": {
+        "rationale": "This option implies that the pneumotaxic centre is activated after peripheral chemoreceptors, which misrepresents their functional hierarchy.",
+        "misconception": "Misunderstanding of activation order"
+      },
+      "D": {
+        "rationale": "This option suggests that peripheral chemoreceptors initiate the process, which is not accurate as the pneumotaxic centre plays a primary role in regulating respiration.",
+        "misconception": "Wrong initiation point"
+      }
+    }
+  },
+  "76": {
+    "concept": "resp-regulation",
+    "explanation": "The chemosensitive area is highly sensitive to both CO2 and H+ concentrations, which are critical for regulating respiration.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While CO2 concentration is important, it is not the only factor that the chemosensitive area responds to.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "O2 concentration is not the primary stimulus for the chemosensitive area, which primarily responds to CO2 and H+ levels.",
+        "misconception": "O2 is the main regulator of respiration."
+      },
+      "C": {
+        "rationale": "H+ concentration is indeed important, but this option ignores the role of CO2, making it incomplete.",
+        "misconception": "Only H+ concentration regulates respiration."
+      }
+    }
+  },
+  "77": {
+    "concept": "resp-organs",
+    "explanation": "Vocal cords are located in the larynx, which is responsible for sound production.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The pharynx is a passageway for air and food but does not contain vocal cords.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "The glottis is the opening between the vocal cords, not the location of the vocal cords themselves.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Bronchial refers to the bronchial tubes that lead to the lungs and do not contain vocal cords.",
+        "misconception": ""
+      }
+    }
+  },
+  "78": {
+    "concept": "resp-breathing",
+    "explanation": "Total lung capacity is defined as the maximum amount of air the lungs can hold, which includes vital capacity and residual volume.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option only describes the total lung capacity at the end of forced inspiration, not its complete definition.",
+        "misconception": "Incomplete definition"
+      },
+      "B": {
+        "rationale": "This option incorrectly uses 'TU' which is not a standard term in respiratory volumes.",
+        "misconception": "Terminology error"
+      },
+      "C": {
+        "rationale": "While this option is true, it does not encompass all aspects of total lung capacity as described in option D.",
+        "misconception": "Partial understanding"
+      }
+    }
+  },
+  "80": {
+    "concept": "resp-gas-transport",
+    "explanation": "Carbonic anhydrase is an enzyme present in both blood and plasma that catalyzes the conversion of carbon dioxide and water to bicarbonate and protons, facilitating gas transport.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While carbonic anhydrase is found in blood, it is also present in plasma, making this option incomplete.",
+        "misconception": "Only found in blood"
+      },
+      "B": {
+        "rationale": "Carbonic anhydrase is present in plasma, but it is also found in blood, so this option does not encompass the full context.",
+        "misconception": "Only found in plasma"
+      },
+      "D": {
+        "rationale": "This option is incorrect as carbonic anhydrase is indeed found in both blood and plasma.",
+        "misconception": "Not present in blood or plasma"
+      }
+    }
+  },
+  "81": {
+    "concept": "resp-gas-exchange",
+    "explanation": "The process of exchanging O2 from the atmosphere with CO2 produced by cells is known as breathing, which is a part of respiration.",
+    "wrong_options": {
+      "A": {
+        "rationale": "H2O is not produced by cells in the context of gas exchange; instead, CO2 is produced during cellular respiration.",
+        "misconception": "Confusing water with carbon dioxide"
+      },
+      "B": {
+        "rationale": "O2 is inhaled from the atmosphere, not exchanged with it; the correct gas exchanged is CO2.",
+        "misconception": "Misunderstanding the roles of O2 and CO2 in respiration"
+      },
+      "D": {
+        "rationale": "NO2 is not a product of cellular respiration and is not involved in the gas exchange process.",
+        "misconception": "Incorrectly identifying nitrogen oxides in respiration"
+      }
+    }
+  },
+  "82": {
+    "concept": "resp-regulation",
+    "explanation": "The breathing centre responds primarily to an increase of CO2 in arterial blood, which stimulates the urge to breathe.",
+    "wrong_options": {
+      "A": {
+        "rationale": "An increase of air pressure does not directly trigger the breathing centre.",
+        "misconception": "Air pressure affects breathing"
+      },
+      "B": {
+        "rationale": "A decrease of air pressure does not initiate ventilation; it is the CO2 levels that are more critical.",
+        "misconception": "Pressure changes are primary triggers"
+      },
+      "D": {
+        "rationale": "An increase of O2 in arterial blood does not stimulate the breathing centre as effectively as CO2 levels do.",
+        "misconception": "O2 levels are the main trigger for breathing"
+      }
+    }
+  },
+  "83": {
+    "concept": "resp-gas-exchange",
+    "explanation": "The exchange of O2 and CO2 between blood and tissues occurs due to differences in partial pressures, driving gases from areas of higher concentration to lower concentration.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Inspiratory capacity refers to the maximum amount of air that can be inhaled after a normal expiration, not the exchange of gases at the tissue level.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Osmotic gradient pertains to the movement of water across membranes, which is not involved in gas exchange.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Tidal volume is the amount of air inhaled or exhaled during normal breathing, not a mechanism for gas exchange in tissues.",
+        "misconception": ""
+      }
+    }
+  },
+  "84": {
+    "concept": "resp-gas-transport",
+    "explanation": "Oxyhaemoglobin formation is favoured by high partial pressure of oxygen (ρO2), low partial pressure of carbon dioxide (ρCO2), and low hydrogen ion concentration (H+), as these conditions promote oxygen binding to haemoglobin.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While high ρO2 is favourable, it alone does not encompass all conditions necessary for oxyhaemoglobin formation.",
+        "misconception": "High ρO2 is sufficient"
+      },
+      "B": {
+        "rationale": "Low ρCO2 is beneficial, but it is not the only factor influencing oxyhaemoglobin stability.",
+        "misconception": "Low ρCO2 is the only requirement"
+      },
+      "C": {
+        "rationale": "Low H+ concentration aids in oxyhaemoglobin formation, but it is not the sole condition needed.",
+        "misconception": "Low H+ is the only factor"
+      }
+    }
+  },
+  "85": {
+    "concept": "resp-gas-transport",
+    "explanation": "At high pressures, nitrogen dissolves in the blood and body fats, leading to nitrogen narcosis, which causes drowsiness and loss of strength.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Compressed air itself is not the cause of drowsiness; it is the nitrogen in the air that affects the body.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "While increased carbon dioxide can affect breathing, it is not the primary reason for the symptoms described in deep diving.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "The nervous system does function, but the effects are due to nitrogen's impact rather than a failure of the system itself.",
+        "misconception": ""
+      }
+    }
+  },
+  "86": {
+    "concept": "resp-gas-transport",
+    "explanation": "The Hamburger shift, also known as the chloride shift, refers to the exchange of bicarbonate ions and chloride ions across the red blood cell membrane during carbon dioxide transport.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Hydrogen shift is not a recognized term in the context of gas transport in the blood.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Bicarbonate shift is a part of the process but is not the term used to describe the exchange involving chloride ions.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Sodium shift is not related to the transport of gases in the respiratory system.",
+        "misconception": ""
+      }
+    }
+  },
+  "87": {
+    "concept": "resp-organs",
+    "explanation": "Hiccups are caused by involuntary contractions of the diaphragm, leading to a sudden closure of the vocal cords, which results in a characteristic sound and can be associated with the vibration of the soft palate.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Forceful sudden expiration does not accurately describe the mechanism of hiccups, which involves involuntary contractions rather than forceful expiration.",
+        "misconception": "Misunderstanding of the breathing process"
+      },
+      "B": {
+        "rationale": "Hiccups are not characterized by jerky incomplete inspiration, but rather by a sudden contraction of the diaphragm.",
+        "misconception": "Confusion about the nature of hiccup mechanics"
+      },
+      "D": {
+        "rationale": "While hiccups can occur after eating, they are not specifically a sign of indigestion but rather a reflex action.",
+        "misconception": "Linking hiccups directly to digestive issues"
+      }
+    }
+  },
+  "88": {
+    "concept": "resp-breathing",
+    "explanation": "The dead space air in humans is approximately 150 mL, which refers to the volume of air that does not participate in gas exchange.",
+    "wrong_options": {
+      "A": {
+        "rationale": "500 mL is too high and exceeds the typical volume of dead space air in the human respiratory system.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "250 mL is also higher than the standard measurement for dead space air in humans.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "1.5 mL is significantly lower than the actual volume of dead space air in the respiratory system.",
+        "misconception": ""
+      }
+    }
+  },
+  "89": {
+    "concept": "resp-regulation",
+    "explanation": "The neural system, particularly the respiratory centers in the brain, regulates the respiratory rhythm to meet the metabolic demands of the body.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The arterial system is primarily involved in transporting oxygenated blood, not in regulating respiratory rhythm.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "The systemic vein system is responsible for returning deoxygenated blood to the heart and does not play a role in respiratory regulation.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "The cardiac system is focused on heart function and blood circulation, not directly on the control of respiration.",
+        "misconception": ""
+      }
+    }
+  },
+  "90": {
+    "concept": "resp-breathing",
+    "explanation": "The expiratory reserve volume is typically around 1000 mL in a healthy adult, representing the additional air that can be forcibly exhaled after a normal expiration.",
+    "wrong_options": {
+      "B": {
+        "rationale": "2000 mL is higher than the typical expiratory reserve volume for adults.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "4000 mL exceeds the normal range for expiratory reserve volume.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "5000 mL is not a realistic value for expiratory reserve volume in humans.",
+        "misconception": ""
+      }
+    }
+  },
+  "91": {
+    "concept": "resp-organs",
+    "explanation": "The air in the nasal cavity gets warmed primarily due to the rich blood supply that facilitates heat transfer to the inhaled air.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The presence of hairs in the nasal cavity helps filter air but does not significantly contribute to warming it.",
+        "misconception": "Hairs warm air"
+      },
+      "C": {
+        "rationale": "While the mucous membrane helps humidify and filter the air, it is not the main reason for warming the air.",
+        "misconception": "Mucous membrane warms air"
+      },
+      "D": {
+        "rationale": "Not all options contribute to the warming of air, making this option incorrect.",
+        "misconception": "All features warm air"
+      }
+    }
+  },
+  "92": {
+    "concept": "resp-gas-transport",
+    "explanation": "Haemoglobin is a respiratory pigment because it binds oxygen in the lungs and transports it to tissues throughout the body.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Reproductive pigments are involved in processes related to reproduction, not oxygen transport.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Carbohydrates are organic compounds made of carbon, hydrogen, and oxygen, primarily serving as energy sources, not as respiratory pigments.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Fats are lipids used for energy storage and insulation, not for transporting gases like oxygen.",
+        "misconception": ""
+      }
+    }
+  },
+  "94": {
+    "concept": "resp-gas-transport",
+    "explanation": "A molecule of hemoglobin can bind to four molecules of oxygen due to its four heme groups, each containing an iron atom that can bind one oxygen molecule.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Hemoglobin has four binding sites for oxygen, not just one.",
+        "misconception": "Hemoglobin binds only one oxygen molecule."
+      },
+      "B": {
+        "rationale": "Hemoglobin can bind to more than two oxygen molecules, specifically four.",
+        "misconception": "Hemoglobin binds only two oxygen molecules."
+      },
+      "C": {
+        "rationale": "Hemoglobin is capable of binding four oxygen molecules, not just three.",
+        "misconception": "Hemoglobin binds three oxygen molecules."
+      }
+    }
+  },
+  "95": {
+    "concept": "resp-organs",
+    "explanation": "The trachea is characterized by C-shaped rings of hyaline cartilage and is lined with ciliated, pseudostratified columnar epithelium, which helps in the passage of air and trapping of particles.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The nasopharynx is a part of the pharynx and does not contain C-shaped cartilage rings.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "The glottis is the opening between the vocal cords and does not have cartilage rings.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "The larynx contains cartilage but does not have C-shaped rings like the trachea.",
+        "misconception": ""
+      }
+    }
+  },
+  "96": {
+    "concept": "resp-disorders",
+    "explanation": "Oxygen toxicity primarily leads to failure of ventilation due to the harmful effects of high concentrations of oxygen on lung tissues.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Blood poisoning is not directly related to oxygen toxicity but rather to the presence of toxins or pathogens in the bloodstream.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "While collapsing of alveolar walls can occur in certain conditions, it is not a direct consequence of oxygen toxicity.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "This option incorrectly combines two unrelated conditions, as blood poisoning is not associated with oxygen toxicity.",
+        "misconception": ""
+      }
+    }
+  },
+  "97": {
+    "concept": "resp-breathing",
+    "explanation": "The correct sequence starts with the contraction of the diaphragm, followed by the contraction of intercostal muscles, which together increase the thoracic volume and facilitate inhalation.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option incorrectly places the contraction of intercostal muscles before the diaphragm, which is not the correct order of events.",
+        "misconception": "Order of muscle contraction"
+      },
+      "C": {
+        "rationale": "This option incorrectly places the lifting of the ribs after the increase in thoracic volume, which misrepresents the sequence of events.",
+        "misconception": "Sequence of rib movement"
+      },
+      "D": {
+        "rationale": "This option incorrectly suggests that the ribs are lifted after the diaphragm contracts, which is not the correct physiological sequence.",
+        "misconception": "Incorrect muscle activation order"
+      }
+    }
+  },
+  "98": {
+    "concept": "resp-gas-exchange",
+    "explanation": "Deoxygenated blood and tissues have similar pCO2 levels because tissues produce CO2 during cellular respiration, which is then carried by deoxygenated blood.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Oxygenated blood has a lower pCO2 compared to tissues due to the uptake of oxygen and release of CO2 in the lungs.",
+        "misconception": "pCO2 is the same in oxygenated blood and tissues"
+      },
+      "B": {
+        "rationale": "Oxygenated blood has a significantly lower pCO2 than deoxygenated blood, as it has released CO2 in the lungs.",
+        "misconception": "pCO2 is the same in deoxygenated and oxygenated blood"
+      },
+      "D": {
+        "rationale": "Not all options have the same pCO2; only deoxygenated blood and tissues do.",
+        "misconception": "All blood types have the same pCO2"
+      }
+    }
+  },
+  "99": {
+    "concept": "resp-organs",
+    "explanation": "The epiglottis is a flap that covers the glottis during swallowing to prevent food from entering the larynx, and the trachea divides into bronchi at the mid thoracic cavity.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The term 'bronchioles' is incorrect as the trachea divides into primary bronchi, not bronchioles.",
+        "misconception": "Confusion between bronchi and bronchioles"
+      },
+      "C": {
+        "rationale": "The term 'hind thoracic' is not used in anatomical references for the trachea's division.",
+        "misconception": "Misunderstanding of anatomical terminology"
+      },
+      "D": {
+        "rationale": "The term 'pre thoracic' is not a recognized anatomical term related to the trachea.",
+        "misconception": "Incorrect anatomical terminology"
+      }
+    }
+  },
+  "100": {
+    "concept": "resp-breathing",
+    "explanation": "Tidal volume refers to the amount of air inhaled or exhaled during normal breathing at rest.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Residual volume is the amount of air remaining in the lungs after a forceful exhalation.",
+        "misconception": "Residual volume is the volume of air breathed in and out."
+      },
+      "C": {
+        "rationale": "Vital volume refers to the maximum amount of air a person can exhale after a maximum inhalation.",
+        "misconception": "Vital volume is the normal breathing volume."
+      },
+      "D": {
+        "rationale": "Total lung capacity is the total volume of air the lungs can hold, including all volumes.",
+        "misconception": "Total lung capacity is the volume of air breathed in and out at rest."
+      }
+    }
+  },
+  "101": {
+    "concept": "resp-breathing",
+    "explanation": "Residual volume is the amount of air remaining in the lungs after a forceful expiration, which is always greater than the tidal volume, the amount of air inhaled or exhaled during normal breathing.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Tidal volume is the volume of air exchanged in normal breathing, which is less than the residual volume.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Inspiratory volume refers to the amount of air that can be inhaled after a normal inhalation, which is not necessarily greater than residual volume.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Vital capacity is the maximum amount of air a person can expel from the lungs after a maximum inhalation, which is greater than residual volume.",
+        "misconception": ""
+      }
+    }
+  },
+  "102": {
+    "concept": "resp-regulation",
+    "explanation": "The medulla region of the brain contains the respiratory rhythm center, which regulates the rate and depth of breathing.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The cerebellum is primarily involved in coordination and balance, not in regulating respiration.",
+        "misconception": "Cerebellum controls breathing"
+      },
+      "B": {
+        "rationale": "While the brain stem includes the medulla, it is not specific enough to identify the respiratory rhythm center.",
+        "misconception": "Brain stem is the sole respiratory center"
+      },
+      "D": {
+        "rationale": "The temporal region is associated with auditory processing and memory, not respiratory functions.",
+        "misconception": "Temporal region regulates breathing"
+      }
+    }
+  },
+  "103": {
+    "concept": "resp-breathing",
+    "explanation": "Tidal volume refers to the volume of air that is inspired or expired during normal breathing.",
+    "wrong_options": {
+      "B": {
+        "rationale": "This option describes inspiratory reserve volume, not tidal volume.",
+        "misconception": "Confusion with inspiratory reserve volume"
+      },
+      "C": {
+        "rationale": "This option describes expiratory reserve volume, which is different from tidal volume.",
+        "misconception": "Confusion with expiratory reserve volume"
+      },
+      "D": {
+        "rationale": "This option refers to residual volume, which is the air remaining after forced expiration.",
+        "misconception": "Confusion with residual volume"
+      }
+    }
+  },
+  "104": {
+    "concept": "resp-organs",
+    "explanation": "The diaphragm is a muscular and fibrous structure that separates the thoracic and abdominal cavities in mammals and is dome-shaped when elevated.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The pleural membrane is a thin layer that surrounds the lungs, not a muscular structure.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "The phrenic muscle is not a distinct structure; it refers to the nerve that innervates the diaphragm.",
+        "misconception": "Confusion between nerve and muscle structure"
+      },
+      "D": {
+        "rationale": "The mediastinum is the central compartment of the thoracic cavity, not a muscular partition.",
+        "misconception": ""
+      }
+    }
+  },
+  "105": {
+    "concept": "resp-gas-transport",
+    "explanation": "Hemoglobin has a significantly higher affinity for carbon monoxide than for oxygen, which can lead to carbon monoxide poisoning.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Carbon dioxide is transported by hemoglobin but with a lower affinity compared to oxygen and carbon monoxide.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "While hemoglobin does bind to oxygen, its affinity for carbon monoxide is much greater.",
+        "misconception": "Higher affinity for oxygen"
+      },
+      "D": {
+        "rationale": "Hemoglobin does not have a significant interaction with ammonia, making this option incorrect.",
+        "misconception": ""
+      }
+    }
+  },
+  "106": {
+    "concept": "resp-breathing",
+    "explanation": "The correct sequence starts with the relaxation of the diaphragm and sternum, leading to a reduction in pulmonary volume, an increase in intra-pulmonary pressure, and finally the expulsion of air from the lungs.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option incorrectly places the expulsion of air before the increase in intra-pulmonary pressure.",
+        "misconception": "Misunderstanding of pressure changes"
+      },
+      "C": {
+        "rationale": "This option reverses the order of events, starting with increased pressure instead of diaphragm relaxation.",
+        "misconception": "Incorrect sequence of respiratory mechanics"
+      },
+      "D": {
+        "rationale": "This option incorrectly suggests that pressure increases before the reduction of pulmonary volume.",
+        "misconception": "Confusion about pressure-volume relationship"
+      }
+    }
+  },
+  "107": {
+    "concept": "resp-gas-exchange",
+    "explanation": "All the listed factors—pressure gradient, solubility of gases, and thickness of membranes—significantly influence the rate of diffusion of gases.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While pressure gradient does affect diffusion, it is not the only factor involved.",
+        "misconception": "Only pressure gradient affects diffusion."
+      },
+      "B": {
+        "rationale": "Solubility of gases is a factor, but it alone does not encompass all aspects affecting diffusion.",
+        "misconception": "Only solubility affects diffusion."
+      },
+      "C": {
+        "rationale": "Thickness of membranes is important, but it is just one of several factors influencing diffusion.",
+        "misconception": "Only membrane thickness affects diffusion."
+      }
+    }
+  },
+  "108": {
+    "concept": "resp-disorders",
+    "explanation": "Workers in grinding and stone breaking industries may inhale fine particles, leading to lung fibrosis due to chronic inflammation and scarring of lung tissue.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Cigarette smoking primarily affects the lungs and bronchi, not specifically causing inflammation of the nasopharynx.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "The pneumotoxic center actually decreases the duration of inspiration, not increases it.",
+        "misconception": "Misunderstanding of neural control of breathing"
+      },
+      "D": {
+        "rationale": "About 20-25% of CO2 is carried by hemoglobin as carbaminohemoglobin, not 90%.",
+        "misconception": "Overestimation of CO2 transport by hemoglobin"
+      }
+    }
+  },
+  "110": {
+    "concept": "resp-breathing",
+    "explanation": "All statements I, II, and III are correct regarding human respiration.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Both statements I and II are correct, as a healthy human does breathe 12-16 times/minute and spirometry is used to measure breathing volumes.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Statements II and III are correct; spirometers measure air volume and the diaphragm aids in both inspiration and expiration.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Statements I and III are correct; a healthy human breathes 12-16 times/minute and the diaphragm is essential for breathing.",
+        "misconception": ""
+      }
+    }
+  },
+  "111": {
+    "concept": "resp-gas-transport",
+    "explanation": "About 97% of O2 is transported by hemoglobin in red blood cells (RBC), while only 3% is dissolved in plasma.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option incorrectly states that only 50% of O2 is transported by RBC, which is not accurate.",
+        "misconception": "Misunderstanding of O2 transport percentages"
+      },
+      "C": {
+        "rationale": "This option incorrectly states that 90% of O2 is transported by RBC, which is lower than the actual percentage.",
+        "misconception": "Misunderstanding of O2 transport percentages"
+      },
+      "D": {
+        "rationale": "This option incorrectly states that 80% of O2 is transported by RBC, which is not the correct value.",
+        "misconception": "Misunderstanding of O2 transport percentages"
+      }
+    }
+  },
+  "112": {
+    "concept": "resp-gas-transport",
+    "explanation": "The systemic artery carries oxygenated blood from the heart to the body, while the pulmonary artery carries deoxygenated blood from the heart to the lungs.",
+    "wrong_options": {
+      "B": {
+        "rationale": "The pulmonary trunk is the vessel that splits into the pulmonary arteries, which carry deoxygenated blood to the lungs.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Systemic arteries carry oxygenated blood, not deoxygenated blood.",
+        "misconception": "Confusion between systemic and pulmonary circulation."
+      },
+      "D": {
+        "rationale": "The vena cava carries deoxygenated blood from the body back to the heart, not an artery.",
+        "misconception": "Misunderstanding the role of veins versus arteries."
+      }
+    }
+  },
+  "113": {
+    "concept": "resp-regulation",
+    "explanation": "Receptors in the aortic arch and carotid artery detect CO2 levels and H+ concentration, signaling the rhythm centre to regulate breathing.",
+    "wrong_options": {
+      "A": {
+        "rationale": "A-OH- is incorrect as the receptors do not respond to hydroxide ions.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "A-O2 is incorrect because the primary stimulus for the rhythm centre is CO2 concentration, not O2.",
+        "misconception": "O2 is the main regulator of respiration"
+      },
+      "D": {
+        "rationale": "A-blood circulation is incorrect as the receptors specifically monitor gas concentrations, not general blood circulation.",
+        "misconception": ""
+      }
+    }
+  },
+  "114": {
+    "concept": "resp-gas-exchange",
+    "explanation": "Reactivity of the gases does not influence the rate of diffusion across the alveolar membrane, as diffusion is primarily affected by solubility, membrane thickness, and pressure gradients.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The solubility of gases affects how easily they can diffuse across the alveolar membrane.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "The thickness of the membranes directly impacts the distance gases must diffuse, affecting the rate of diffusion.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "A greater pressure gradient increases the rate of diffusion of gases from areas of high concentration to low concentration.",
+        "misconception": ""
+      }
+    }
+  },
+  "115": {
+    "concept": "resp-breathing",
+    "explanation": "The amount of air inspired or expired during normal breathing, known as tidal volume, is approximately 0.5 liters.",
+    "wrong_options": {
+      "B": {
+        "rationale": "2.5L is much higher than the normal tidal volume for an average adult.",
+        "misconception": "Overestimation of tidal volume"
+      },
+      "C": {
+        "rationale": "1.5L exceeds the typical tidal volume during normal respiration.",
+        "misconception": "Overestimation of tidal volume"
+      },
+      "D": {
+        "rationale": "5.5L is the total lung capacity, not the amount of air exchanged in normal breathing.",
+        "misconception": "Confusion between tidal volume and total lung capacity"
+      }
+    }
+  },
+  "116": {
+    "concept": "resp-gas-exchange",
+    "explanation": "The partial pressure of CO2 is highest in the tissues because it is produced as a metabolic waste product during cellular respiration.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The trachea carries air to the lungs and does not have the highest concentration of CO2.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "While alveoli have a significant amount of CO2, it is lower than in the tissues where CO2 is produced.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "The bronchi are part of the airway and do not accumulate CO2 to the extent found in tissues.",
+        "misconception": ""
+      }
+    }
+  },
+  "117": {
+    "concept": "resp-gas-transport",
+    "explanation": "Dissociation of CO2 from carbamino haemoglobin occurs in the alveoli where the partial pressure of CO2 is low and the partial pressure of O2 is high, promoting the release of CO2 and uptake of O2.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option is partially correct but does not specify the high O2 levels necessary for CO2 dissociation.",
+        "misconception": "Partial pressure dynamics"
+      },
+      "C": {
+        "rationale": "Equal partial pressures of CO2 and O2 do not favor the release of CO2 from haemoglobin.",
+        "misconception": "Equilibrium misunderstanding"
+      },
+      "D": {
+        "rationale": "High levels of CO2 in tissues do not facilitate dissociation in the alveoli where conditions are different.",
+        "misconception": "Tissue vs. alveolar conditions"
+      }
+    }
+  },
+  "118": {
+    "concept": "resp-regulation",
+    "explanation": "The pneumotaxic centre modulates the rhythm and rate of breathing by influencing the activity of the respiratory centres in the brain.",
+    "wrong_options": {
+      "B": {
+        "rationale": "The pneumotaxic centre does not directly affect heart rate; it primarily regulates breathing.",
+        "misconception": "Pneumotaxic centre affects heart rate"
+      },
+      "C": {
+        "rationale": "The pneumotaxic centre is not involved in increasing heart rate; its role is limited to respiratory regulation.",
+        "misconception": "Pneumotaxic centre increases heart rate"
+      },
+      "D": {
+        "rationale": "The pneumotaxic centre does not regulate blood flow; it is focused on controlling the respiratory process.",
+        "misconception": "Pneumotaxic centre increases blood flow"
+      }
+    }
+  },
+  "120": {
+    "concept": "resp-gas-transport",
+    "explanation": "2-3 DPG decreases the affinity of O2 to hemoglobin, facilitating oxygen release to tissues.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option is incorrect because 2-3 DPG actually reduces the affinity of hemoglobin for oxygen.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "This option is incorrect as 2-3 DPG levels are not specifically increased in plane areas; they are regulated by metabolic needs.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "This option is incorrect because option B is the correct statement regarding the effect of 2-3 DPG.",
+        "misconception": ""
+      }
+    }
+  },
+  "121": {
+    "concept": "resp-organs",
+    "explanation": "The epiglottis prevents food from entering the trachea during swallowing, and improper movement can lead to coughing.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The diaphragm is involved in breathing, not in the swallowing process.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "The neck does not play a direct role in the swallowing mechanism.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "While the tongue aids in pushing food towards the throat, it does not prevent food from entering the airway.",
+        "misconception": ""
+      }
+    }
+  },
+  "122": {
+    "concept": "resp-organs",
+    "explanation": "The thoracic chamber is correctly described as being formed by the vertebral column dorsally, the sternum ventrally, the ribs laterally, and the diaphragm on the lower side.",
+    "wrong_options": {
+      "B": {
+        "rationale": "This option incorrectly places the ribs where the sternum should be, misrepresenting the thoracic structure.",
+        "misconception": "Confusion between ribs and sternum"
+      },
+      "C": {
+        "rationale": "This option incorrectly identifies the diaphragm as the dorsal structure instead of the vertebral column.",
+        "misconception": "Misplacement of diaphragm and vertebral column"
+      },
+      "D": {
+        "rationale": "This option incorrectly identifies the ribs as the dorsal structure and the vertebral column as the lower structure.",
+        "misconception": "Misunderstanding of thoracic chamber anatomy"
+      }
+    }
+  },
+  "123": {
+    "concept": "resp-gas-exchange",
+    "explanation": "Alveoli are the tiny air sacs in the lungs where the exchange of oxygen and carbon dioxide occurs between the air and blood capillaries.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Bronchi are the large air passages that lead from the trachea to the lungs but do not participate in gas exchange.",
+        "misconception": "Bronchi are involved in gas exchange."
+      },
+      "B": {
+        "rationale": "The trachea is the windpipe that conducts air to the bronchi but does not facilitate gas exchange.",
+        "misconception": "Trachea is involved in gas exchange."
+      },
+      "D": {
+        "rationale": "Secondary bronchi are branches of the primary bronchi that lead to the lobes of the lungs but are not the site of gas exchange.",
+        "misconception": "Secondary bronchi are involved in gas exchange."
+      }
+    }
+  },
+  "124": {
+    "concept": "resp-disorders",
+    "explanation": "A carboxyhaemoglobin level of 1 to 2% in the blood can significantly impair the central nervous system, leading to severe health consequences including death.",
+    "wrong_options": {
+      "B": {
+        "rationale": "0.20 to 0.30% levels are not high enough to cause severe CNS effects.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "0.30 to 0.40% levels are still below the threshold for severe CNS impairment.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "0.1 to 5% is too broad and includes levels that do not necessarily lead to death.",
+        "misconception": ""
+      }
+    }
+  },
+  "125": {
+    "concept": null,
+    "explanation": "Ketoacidosis occurs when there is an excessive accumulation of ketone bodies in the blood due to rapid fat oxidation, leading to a decrease in blood pH.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Pyruvic acid is produced during glycolysis, not from fat oxidation or ketone body accumulation.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Lactic acid is produced during anaerobic respiration, not related to ketone body accumulation.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "ATP is the energy currency of the cell and is produced during cellular respiration, but it is not a product of ketone body accumulation.",
+        "misconception": ""
+      }
+    }
+  },
+  "126": {
+    "concept": "resp-organs",
+    "explanation": "The larynx is called the sound box because it contains the vocal cords, which are essential for producing sound.",
+    "wrong_options": {
+      "B": {
+        "rationale": "The trachea is primarily a passage for air and does not produce sound.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "The nasopharynx is involved in the passage of air but does not function as a sound-producing structure.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "The glottis is the opening between the vocal cords, not a sound box itself.",
+        "misconception": ""
+      }
+    }
+  },
+  "127": {
+    "concept": "resp-gas-transport",
+    "explanation": "The binding of O2 with hemoglobin is influenced by the partial pressures of O2 and CO2, hydrogen ion concentration, and temperature, making all factors significant.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option excludes hydrogen ion concentration, which also affects O2 binding.",
+        "misconception": "Ignoring the role of pH in gas transport"
+      },
+      "B": {
+        "rationale": "This option excludes the partial pressure of O2, which is crucial for O2 binding.",
+        "misconception": "Overlooking the importance of O2 levels"
+      },
+      "C": {
+        "rationale": "This option excludes the partial pressure of CO2, which plays a role in the Bohr effect.",
+        "misconception": "Neglecting the influence of CO2 on hemoglobin"
+      }
+    }
+  },
+  "128": {
+    "concept": "resp-disorders",
+    "explanation": "Bronchitis is a respiratory disorder that can be aggravated by air pollution, leading to inflammation of the bronchial tubes.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Haemophilia is a genetic disorder affecting blood clotting and is not influenced by pollution.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Rheumatism is primarily a musculoskeletal disorder and is not directly linked to pollution.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Scurvy is a deficiency disease caused by lack of vitamin C and is unrelated to environmental pollution.",
+        "misconception": ""
+      }
+    }
+  },
+  "129": {
+    "concept": "resp-organs",
+    "explanation": "The right lung is divided into 3 lobes (superior, middle, and inferior) while the left lung has 2 lobes (superior and inferior) due to the presence of the heart.",
+    "wrong_options": {
+      "B": {
+        "rationale": "This option incorrectly states that the right lung has 2 lobes and the left lung has 3 lobes.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "This option incorrectly states that both lungs have 2 lobes.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "This option incorrectly states that the left lung has 4 lobes.",
+        "misconception": ""
+      }
+    }
+  },
+  "130": {
+    "concept": "resp-gas-transport",
+    "explanation": "The pulmonary vein carries oxygenated blood from the lungs to the heart, making it the only vein in humans that transports oxygen-rich blood.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The cardiac vein drains deoxygenated blood from the heart muscle itself.",
+        "misconception": "Cardiac vein carries oxygenated blood."
+      },
+      "B": {
+        "rationale": "The hepato pancreatic vein is not a recognized vein in human anatomy and does not transport blood.",
+        "misconception": "Hepato pancreatic vein carries oxygenated blood."
+      },
+      "C": {
+        "rationale": "The portal vein carries deoxygenated blood from the gastrointestinal tract to the liver.",
+        "misconception": "Portal vein carries oxygenated blood."
+      }
+    }
+  },
+  "131": {
+    "concept": "resp-regulation",
+    "explanation": "The rate of breathing is primarily regulated by the levels of carbon dioxide in the blood rather than the amount of freely available oxygen.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The amount of freely available oxygen does not directly control the rate of breathing; it is the carbon dioxide levels that are more critical.",
+        "misconception": "Breathing rate is solely dependent on oxygen levels."
+      },
+      "B": {
+        "rationale": "While carbon dioxide levels do influence breathing, the option suggests it is the only factor, which is misleading.",
+        "misconception": "Breathing is controlled only by carbon dioxide."
+      },
+      "C": {
+        "rationale": "Muscular functions are involved in the mechanics of breathing but do not control the rate of respiration.",
+        "misconception": "Muscular functions alone determine breathing rate."
+      }
+    }
+  },
+  "132": {
+    "concept": "resp-disorders",
+    "explanation": "Emphysema is caused by the destruction of alveolar walls, leading to reduced surface area for gas exchange.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Damage to the trachea does not directly cause emphysema, as it primarily affects the airways rather than the alveoli.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Damaged nostrils do not contribute to emphysema, as the condition is related to the alveoli in the lungs.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "While emphysema affects lung function, it specifically involves damage to the alveolar walls rather than the lungs as a whole.",
+        "misconception": ""
+      }
+    }
+  },
+  "133": {
+    "concept": "resp-gas-transport",
+    "explanation": "Statements I, III, and IV are correct as pO2 influences CO2 binding to hemoglobin, RBCs have high carbonic anhydrase concentration, and deoxygenated blood delivers CO2 to the alveoli.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Statement II is incorrect because pCO2 is high and pO2 is low in tissues, not the other way around.",
+        "misconception": "Misunderstanding of gas levels in tissues"
+      },
+      "C": {
+        "rationale": "Statement II is incorrect as pCO2 is high and pO2 is low in tissues.",
+        "misconception": "Misunderstanding of gas levels in tissues"
+      },
+      "D": {
+        "rationale": "Statement II is incorrect because it misrepresents the gas concentrations in tissues.",
+        "misconception": "Misunderstanding of gas levels in tissues"
+      }
+    }
+  },
+  "134": {
+    "concept": "resp-gas-transport",
+    "explanation": "Blood buffers, such as bicarbonate ions, help maintain pH balance by neutralizing excess hydrogen ions produced during CO2 transport.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While CO2 is continuously diffused, this alone does not prevent blood from becoming acidic.",
+        "misconception": "Diffusion alone prevents acidity"
+      },
+      "B": {
+        "rationale": "H2CO3 is formed from CO2 and water, but it is not neutralized by Na2CO3 in the blood.",
+        "misconception": "Na2CO3 neutralizes H2CO3"
+      },
+      "D": {
+        "rationale": "Leucocytes do not play a significant role in CO2 absorption in the blood.",
+        "misconception": "Leucocytes absorb CO2"
+      }
+    }
+  },
+  "135": {
+    "concept": "resp-regulation",
+    "explanation": "When plain dwellers move to high altitudes, their bodies adapt by increasing breathing rate and red blood cell (RBC) production to enhance oxygen delivery due to lower oxygen availability.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Increased WBC production and thrombocyte count are not typical responses to high altitude adaptation.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Increased thrombocyte count is not a common physiological response to high altitude exposure.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "This option is a repeat of the correct answer and does not include the correct combination of changes.",
+        "misconception": "Confusion with correct answer options"
+      }
+    }
+  },
+  "136": {
+    "concept": "resp-disorders",
+    "explanation": "Asthma is primarily caused by spasms in the bronchioles and bronchi, leading to difficulty in breathing.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Infection in the lungs can lead to other respiratory issues but is not the direct cause of asthma.",
+        "misconception": "Asthma is caused by lung infections."
+      },
+      "B": {
+        "rationale": "Infection in the trachea does not specifically cause asthma, which is related to bronchial spasms.",
+        "misconception": "Asthma is caused by tracheal infections."
+      },
+      "C": {
+        "rationale": "Infection of the glottis is not associated with asthma, which is characterized by bronchial constriction.",
+        "misconception": "Asthma is caused by glottic infections."
+      }
+    }
+  },
+  "137": {
+    "concept": "resp-gas-transport",
+    "explanation": "Blood carries CO2 mainly in the form of bicarbonate ions (NaHCO3) after it reacts with water to form carbonic acid, which dissociates into bicarbonate and hydrogen ions.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Hb. CO2 refers to carbaminohemoglobin, which is a minor form of CO2 transport compared to bicarbonate.",
+        "misconception": "CO2 is primarily transported as carbamino compounds."
+      },
+      "C": {
+        "rationale": "Carbonic acid is an intermediate form and is not the main form in which CO2 is carried in the blood.",
+        "misconception": "CO2 is mainly transported as carbonic acid."
+      },
+      "D": {
+        "rationale": "Hb. CO2 and CO refers to two different forms, but CO is not a significant transport form of CO2 in blood.",
+        "misconception": "CO is a major component in CO2 transport."
+      }
+    }
+  },
+  "138": {
+    "concept": "resp-breathing",
+    "explanation": "The movement of air into and out of the lungs is driven by pressure gradients created by the contraction and relaxation of respiratory muscles.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Imbibition refers to the absorption of water by solids, not relevant to lung function.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Osmosis is the movement of water across a semipermeable membrane, which does not apply to air movement in the lungs.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Diffusion is the movement of molecules from high to low concentration, but it does not describe the mechanical process of breathing.",
+        "misconception": ""
+      }
+    }
+  },
+  "139": {
+    "concept": "resp-gas-exchange",
+    "explanation": "In atmospheric air, the partial pressure of O2 is higher and that of CO2 is lower compared to alveolar air due to gas exchange processes in the lungs.",
+    "wrong_options": {
+      "B": {
+        "rationale": "This option is incorrect because the partial pressure of O2 in atmospheric air is not higher than in alveolar air.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "This option is incorrect as it suggests both gases have lower partial pressures in atmospheric air, which contradicts established facts.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "This option is incorrect because it implies that O2 has a lower partial pressure in atmospheric air, which is not true.",
+        "misconception": ""
+      }
+    }
+  },
+  "140": {
+    "concept": "resp-organs",
+    "explanation": "The right lung of a rabbit is divided into four lobes: the cranial, middle, caudal, and accessory lobes.",
+    "wrong_options": {
+      "B": {
+        "rationale": "The right lung has more than two lobes, making this option incorrect.",
+        "misconception": "Lungs have only two lobes."
+      },
+      "C": {
+        "rationale": "The right lung does not have six lobes; it has four lobes.",
+        "misconception": "Lungs can have six lobes."
+      },
+      "D": {
+        "rationale": "The right lung is not divided into eight lobes, which is incorrect.",
+        "misconception": "Lungs can have eight lobes."
+      }
+    }
+  },
+  "141": {
+    "concept": "resp-gas-transport",
+    "explanation": "Carbonic anhydrase facilitates the conversion of CO2 to bicarbonate, which is crucial for its transport in the blood.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While the solubility of CO2 in blood is a factor, it is not the primary mechanism for CO2 transport.",
+        "misconception": "CO2 transport is solely based on solubility."
+      },
+      "C": {
+        "rationale": "Although hemoglobin can bind CO2, the majority of CO2 is transported as bicarbonate due to the action of carbonic anhydrase.",
+        "misconception": "Hemoglobin binding is the main transport method for CO2."
+      },
+      "D": {
+        "rationale": "The binding of hemoglobin to O2 does not directly influence the transport of CO2.",
+        "misconception": "O2 binding affects CO2 transport."
+      }
+    }
+  },
+  "142": {
+    "concept": "resp-organs",
+    "explanation": "The alveoli are lined by simple squamous epithelium to facilitate efficient gas exchange due to their thin structure.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While alveoli are lined by simple epithelium, the specific type is squamous, not just any simple epithelium.",
+        "misconception": "Generalization of epithelial types"
+      },
+      "C": {
+        "rationale": "Cuboidal epithelium is not found in alveoli; it is typically found in glandular tissues and some respiratory passages.",
+        "misconception": "Confusion with other epithelial types"
+      },
+      "D": {
+        "rationale": "Columnar epithelium is primarily found in the respiratory tract but not in the alveoli, which require a different structure for gas exchange.",
+        "misconception": "Misunderstanding of epithelial location"
+      }
+    }
+  },
+  "143": {
+    "concept": "resp-organs",
+    "explanation": "The diaphragm is a muscular structure that separates the thoracic cavity from the abdominal cavity and plays a crucial role in respiration.",
+    "wrong_options": {
+      "B": {
+        "rationale": "The pharynx is a part of the digestive and respiratory systems but does not separate the thorax from the abdomen.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "The stomach is an organ involved in digestion and is located in the abdominal cavity, not a partition.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "The duodenum is the first part of the small intestine and is involved in digestion, not in separating body cavities.",
+        "misconception": ""
+      }
+    }
+  },
+  "144": {
+    "concept": "resp-overview",
+    "explanation": "Carbon dioxide (CO2) is released during catabolic reactions as a byproduct of cellular respiration when glucose is broken down for energy.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Anabolic reactions involve the synthesis of complex molecules and do not produce CO2.",
+        "misconception": "Anabolic reactions produce CO2"
+      },
+      "C": {
+        "rationale": "Amphibolic reactions involve both catabolic and anabolic pathways, but CO2 is specifically released during catabolic processes.",
+        "misconception": "Amphibolic reactions always release CO2"
+      },
+      "D": {
+        "rationale": "Not all metabolic reactions release CO2; only catabolic reactions do.",
+        "misconception": "All reactions release CO2"
+      }
+    }
+  },
+  "145": {
+    "concept": "resp-gas-exchange",
+    "explanation": "The respiratory or exchange part of the respiratory system specifically includes the alveoli and their ducts, where gas exchange occurs.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While lungs are part of the respiratory system, the pleural membrane does not participate directly in gas exchange.",
+        "misconception": "Lungs alone are sufficient for gas exchange."
+      },
+      "C": {
+        "rationale": "Bronchi are involved in air passage but do not participate in the actual exchange of gases.",
+        "misconception": "Bronchi are involved in gas exchange."
+      },
+      "D": {
+        "rationale": "The diaphragm is a muscle that aids in breathing but is not part of the gas exchange structure.",
+        "misconception": "Diaphragm is involved in gas exchange."
+      }
+    }
+  },
+  "146": {
+    "concept": "resp-gas-transport",
+    "explanation": "The solubility of CO2 in blood is significantly higher than that of O2, approximately 20-25 times greater, allowing for efficient transport of carbon dioxide from tissues to the lungs.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While CO2 is more soluble than O2, stating it is 10-15 times higher underestimates the actual difference.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Saying CO2 is slightly higher than O2 is incorrect as the difference in solubility is much more pronounced.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "This option incorrectly suggests that CO2 is less soluble than O2, which contradicts established physiological facts.",
+        "misconception": ""
+      }
+    }
+  },
+  "147": {
+    "concept": "resp-gas-transport",
+    "explanation": "Increased partial pressure of O2 does not favor the dissociation of oxyhaemoglobin, while increased CO2, H+, and decreased O2 do promote it.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Both I and II include conditions that favor dissociation, making this option incorrect.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "II and III both promote dissociation, thus this option is incorrect.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Increased partial pressure of O2 (I) does not favor dissociation, making this option incorrect.",
+        "misconception": ""
+      }
+    }
+  },
+  "148": {
+    "concept": "resp-gas-transport",
+    "explanation": "Carbon monoxide binds with haemoglobin to form carboxyhaemoglobin, preventing oxygen transport and leading to suffocation.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Oxygen is essential for respiration and does not form a harmful complex with haemoglobin.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Carbon dioxide is a normal byproduct of metabolism and is transported by haemoglobin without forming a toxic complex.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Nitrogen is an inert gas and does not interact with haemoglobin in a way that would cause harm.",
+        "misconception": ""
+      }
+    }
+  },
+  "149": {
+    "concept": "resp-organs",
+    "explanation": "Fishes use gills for respiration, reptiles, birds, and mammals use lungs, and amphibians like frogs can also respire through moist skin.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option incorrectly states that reptiles, birds, and mammals use gills instead of lungs.",
+        "misconception": "Misunderstanding of respiratory organs"
+      },
+      "B": {
+        "rationale": "This option incorrectly states that amphibians respire through dry skin instead of moist skin.",
+        "misconception": "Misunderstanding of amphibian respiration"
+      },
+      "D": {
+        "rationale": "This option incorrectly states that mammals use gills for respiration instead of lungs.",
+        "misconception": "Misunderstanding of mammalian respiration"
+      }
+    }
+  },
+  "150": {
+    "concept": "resp-organs",
+    "explanation": "The double layered pleura creates a lubricated space that reduces friction during lung expansion and contraction.",
+    "wrong_options": {
+      "B": {
+        "rationale": "A single layered pleura would not provide sufficient lubrication to reduce friction effectively.",
+        "misconception": "Single layer is sufficient for lubrication."
+      },
+      "C": {
+        "rationale": "Ribs provide structural support but do not reduce friction on the lung surface.",
+        "misconception": "Ribs directly reduce lung friction."
+      },
+      "D": {
+        "rationale": "The mucous membrane primarily serves to trap particles and humidify air, not to reduce friction.",
+        "misconception": "Mucous membrane reduces friction."
+      }
+    }
+  },
+  "151": {
+    "concept": "resp-gas-transport",
+    "explanation": "Statements I, III, and V are true as they accurately describe the transport of carbon dioxide in the blood and the properties of oxyhemoglobin, while II and IV contain inaccuracies regarding the percentages and properties of blood components.",
+    "wrong_options": {
+      "B": {
+        "rationale": "This option incorrectly states that I, III, and V are false, which contradicts established facts about gas transport.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "This option incorrectly claims that I, II, and IV are true, which misrepresents the solubility and transport mechanisms of carbon dioxide.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "This option incorrectly asserts that I, II, and IV are false, which misrepresents the properties of oxyhemoglobin and carbon dioxide transport.",
+        "misconception": ""
+      }
+    }
+  },
+  "152": {
+    "concept": "resp-organs",
+    "explanation": "Air entering the lungs is warmed and filtered by the nasal passages and other respiratory structures to prepare it for gas exchange.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Air contains a mixture of gases, including nitrogen, oxygen, carbon dioxide, and trace gases, not only oxygen.",
+        "misconception": "Air is only oxygen"
+      },
+      "C": {
+        "rationale": "Air entering the lungs is typically warm due to the body's temperature regulation, not cool.",
+        "misconception": "Air is cool"
+      },
+      "D": {
+        "rationale": "Air entering the lungs is not enriched with CO2 and NO2; it is primarily composed of oxygen and nitrogen.",
+        "misconception": "Air is enriched with waste gases"
+      }
+    }
+  },
+  "153": {
+    "concept": "resp-regulation",
+    "explanation": "The rightward shift of the curve indicates a decrease in the affinity of hemoglobin for oxygen, which occurs due to increased levels of CO2, decreased pH, and increased temperature.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option is actually correct as an increase in CO2 leads to a rightward shift.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "This option is also correct since a fall in pH (acidosis) causes a rightward shift.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "This option is correct as well, as a rise in temperature promotes a rightward shift in the oxygen dissociation curve.",
+        "misconception": ""
+      }
+    }
+  },
+  "154": {
+    "concept": "resp-breathing",
+    "explanation": "Hiccups occur due to involuntary contractions of the diaphragm, which cause a sudden intake of breath that is abruptly stopped by the closure of the vocal cords.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Contraction of the air passage does not directly cause hiccups, as hiccups are primarily related to diaphragm contractions.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Extension of the abdomen is not involved in the mechanism of hiccups, which are caused by diaphragm contractions.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Extension of the lungs does not relate to the mechanism of hiccups, as they are caused by diaphragm contractions.",
+        "misconception": ""
+      }
+    }
+  },
+  "155": {
+    "concept": "resp-gas-transport",
+    "explanation": "CO2 dissociates from carbohaemoglobin in the alveoli when oxygen levels are high and carbon dioxide levels are low, promoting the release of CO2 for exhalation.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option suggests high CO2 levels, which would not favor the dissociation of CO2 from carbohaemoglobin.",
+        "misconception": "High CO2 promotes dissociation"
+      },
+      "B": {
+        "rationale": "High levels of both O2 and CO2 would not facilitate the release of CO2 from carbohaemoglobin.",
+        "misconception": "High O2 and CO2 promote dissociation"
+      },
+      "C": {
+        "rationale": "Low levels of both O2 and CO2 would not support the dissociation of CO2 from carbohaemoglobin.",
+        "misconception": "Low O2 and CO2 promote dissociation"
+      }
+    }
+  },
+  "156": {
+    "concept": "resp-gas-transport",
+    "explanation": "Oxyhaemoglobin is formed when oxygen binds to hemoglobin in red blood cells (RBCs) for transport in the bloodstream.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Oxygen does not bind with white blood cells (WBCs) for transport.",
+        "misconception": "WBCs transport oxygen"
+      },
+      "C": {
+        "rationale": "Oxygen binds to the iron in hemoglobin, but it is the hemoglobin in RBCs that carries it, not iron alone.",
+        "misconception": "Iron alone carries oxygen"
+      },
+      "D": {
+        "rationale": "Oxygen does not bind with plasma; it is primarily transported by hemoglobin in RBCs.",
+        "misconception": "Oxygen is transported by plasma"
+      }
+    }
+  },
+  "157": {
+    "concept": "resp-gas-exchange",
+    "explanation": "The partial pressure of O2 is highest in the alveoli due to the direct exchange of gases with the surrounding air during respiration.",
+    "wrong_options": {
+      "B": {
+        "rationale": "The bronchi are air passages that do not facilitate gas exchange, resulting in lower O2 partial pressure compared to the alveoli.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "The trachea serves as a passage for air but does not participate in gas exchange, leading to lower O2 levels than in the alveoli.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Tissues consume O2 for cellular respiration, resulting in a lower partial pressure of O2 compared to the alveoli.",
+        "misconception": ""
+      }
+    }
+  },
+  "158": {
+    "concept": "resp-breathing",
+    "explanation": "The vital capacity of the human lung, which is the maximum amount of air a person can exhale after a maximum inhalation, is approximately 4600 mL.",
+    "wrong_options": {
+      "A": {
+        "rationale": "500 mL represents the tidal volume, which is the amount of air inhaled or exhaled during normal breathing, not the vital capacity.",
+        "misconception": "Confusing tidal volume with vital capacity"
+      },
+      "C": {
+        "rationale": "5800 mL is often cited as the total lung capacity, which includes vital capacity plus residual volume, not just the vital capacity alone.",
+        "misconception": "Misunderstanding total lung capacity vs. vital capacity"
+      },
+      "D": {
+        "rationale": "2300 mL is less than the typical vital capacity and does not represent any standard respiratory volume in healthy adults.",
+        "misconception": "Underestimating vital capacity"
+      }
+    }
+  },
+  "159": {
+    "concept": "resp-gas-transport",
+    "explanation": "The oxygen dissociation curve is sigmoid due to the cooperative binding of oxygen to hemoglobin, which allows for increased oxygen uptake at higher partial pressures of oxygen.",
+    "wrong_options": {
+      "B": {
+        "rationale": "A parabolic curve does not accurately represent the cooperative nature of oxygen binding to hemoglobin.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "A hyperbolic curve suggests a non-cooperative binding, which is not the case for hemoglobin.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "A straight line implies a constant rate of binding, which does not reflect the actual behavior of hemoglobin with oxygen.",
+        "misconception": ""
+      }
+    }
+  },
+  "160": {
+    "concept": "resp-gas-transport",
+    "explanation": "Zinc is the cofactor for carbonic anhydrase, which catalyzes the conversion of carbon dioxide and water to bicarbonate and protons, playing a crucial role in gas transport.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Iron is not a cofactor for carbonic anhydrase; it is primarily associated with hemoglobin and myoglobin.",
+        "misconception": "Iron is involved in gas exchange."
+      },
+      "C": {
+        "rationale": "Copper does not serve as a cofactor for carbonic anhydrase; it is involved in other enzymatic functions.",
+        "misconception": "Copper is essential for all respiratory enzymes."
+      },
+      "D": {
+        "rationale": "Magnesium is not a cofactor for carbonic anhydrase; it is more commonly associated with other enzymes like ATPases.",
+        "misconception": "Magnesium is a universal cofactor for all enzymes."
+      }
+    }
+  },
+  "161": {
+    "concept": "resp-gas-transport",
+    "explanation": "Haemoglobin is primarily found in red blood cells (RBCs) and is responsible for transporting oxygen throughout the body.",
+    "wrong_options": {
+      "A": {
+        "rationale": "White blood cells (WBCs) are involved in immune response and do not contain haemoglobin.",
+        "misconception": "WBCs also carry oxygen."
+      },
+      "C": {
+        "rationale": "Platelets are cell fragments involved in blood clotting and do not contain haemoglobin.",
+        "misconception": "Platelets have a role in gas transport."
+      },
+      "D": {
+        "rationale": "Tissues do not contain haemoglobin; it is present in RBCs for oxygen transport.",
+        "misconception": "Tissues directly carry oxygen."
+      }
+    }
+  },
+  "162": {
+    "concept": "resp-organs",
+    "explanation": "The inner surface area of bronchioles is approximately 100 m², which facilitates efficient gas exchange in the lungs.",
+    "wrong_options": {
+      "A": {
+        "rationale": "1 m² is too small to accommodate the extensive branching and surface area of the bronchioles.",
+        "misconception": "Underestimation of surface area"
+      },
+      "B": {
+        "rationale": "10 m² is still insufficient for the large surface area required for effective gas exchange.",
+        "misconception": "Underestimation of surface area"
+      },
+      "D": {
+        "rationale": "1000 m² is excessively large and not representative of the actual surface area of bronchioles.",
+        "misconception": "Overestimation of surface area"
+      }
+    }
+  },
+  "163": {
+    "concept": "resp-gas-exchange",
+    "explanation": "The diffusion membrane consists of the thin squamous epithelium of alveoli, the endothelium of alveolar capillaries, and the basement substance in between, facilitating efficient gas exchange.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While the thin squamous epithelium of alveoli is part of the diffusion membrane, it is not the only component.",
+        "misconception": "Only alveolar epithelium is involved in gas exchange."
+      },
+      "B": {
+        "rationale": "The endothelium of alveolar capillaries is crucial, but it alone does not constitute the entire diffusion membrane.",
+        "misconception": "Only capillary endothelium is responsible for gas exchange."
+      },
+      "C": {
+        "rationale": "The basement substance is important, but it is not the sole component of the diffusion membrane.",
+        "misconception": "Basement membrane is the only structure involved in gas exchange."
+      }
+    }
+  },
+  "164": {
+    "concept": "resp-gas-exchange",
+    "explanation": "The alveoli are the primary site of gaseous exchange in humans due to their large surface area and thin walls, facilitating efficient diffusion of oxygen and carbon dioxide.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While the lungs house the alveoli, they are not the direct site of gas exchange.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "The bronchus is a passageway for air but does not participate in gas exchange.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "The diaphragm is a muscle that aids in breathing but is not involved in the exchange of gases.",
+        "misconception": ""
+      }
+    }
+  },
+  "166": {
+    "concept": "resp-gas-transport",
+    "explanation": "Carbon dioxide is primarily transported in the blood as bicarbonate ions (HCO3-) formed from the reaction of CO2 with water.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Haemoglobin primarily carries oxygen, not carbon dioxide.",
+        "misconception": "Haemoglobin carries CO2"
+      },
+      "B": {
+        "rationale": "Oxyhaemoglobin refers to haemoglobin bound to oxygen, not carbon dioxide.",
+        "misconception": "Oxyhaemoglobin carries CO2"
+      },
+      "C": {
+        "rationale": "Carbonate is not a significant form of CO2 transport in the blood.",
+        "misconception": "CO2 is transported as carbonate"
+      }
+    }
+  },
+  "167": {
+    "concept": "resp-organs",
+    "explanation": "The pleural membrane specifically covers the lungs, providing a protective layer and facilitating breathing movements.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The heart is covered by the pericardium, not the pleural membrane.",
+        "misconception": "Confusion between heart and lung coverings"
+      },
+      "C": {
+        "rationale": "The liver is covered by a different membrane called the peritoneum, not the pleural membrane.",
+        "misconception": "Misunderstanding of organ coverings"
+      },
+      "D": {
+        "rationale": "The pleural membrane only covers the lungs, not all the listed organs.",
+        "misconception": "Generalization of organ coverings"
+      }
+    }
+  },
+  "168": {
+    "concept": "resp-gas-exchange",
+    "explanation": "The concentration of CO2 in expired air is approximately 4.5% due to the metabolic processes occurring in the body that produce carbon dioxide as a waste product.",
+    "wrong_options": {
+      "A": {
+        "rationale": "0.04% is the approximate concentration of CO2 in the atmosphere, not in expired air.",
+        "misconception": "Confusion with atmospheric CO2 levels"
+      },
+      "B": {
+        "rationale": "0.03% is also related to atmospheric CO2 levels and not reflective of expired air.",
+        "misconception": "Confusion with atmospheric CO2 levels"
+      },
+      "D": {
+        "rationale": "2.1% is lower than the actual concentration of CO2 in expired air, which is around 4.5%.",
+        "misconception": "Underestimation of CO2 in expired air"
+      }
+    }
+  },
+  "169": {
+    "concept": "resp-gas-transport",
+    "explanation": "The dissociation curve of hemoglobin is sigmoid due to cooperative binding, where the binding of one oxygen molecule increases the affinity for subsequent oxygen molecules.",
+    "wrong_options": {
+      "B": {
+        "rationale": "A parabolic curve does not accurately represent the cooperative nature of hemoglobin's oxygen binding.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "A straight line suggests a constant affinity, which is not the case for hemoglobin's oxygen binding.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "A hyperbolic curve implies a single binding site, which does not reflect the multiple binding sites of hemoglobin.",
+        "misconception": ""
+      }
+    }
+  },
+  "171": {
+    "concept": "resp-gas-transport",
+    "explanation": "Carbon monoxide binds to haemoglobin with a much higher affinity than oxygen, forming carboxyhaemoglobin, which prevents oxygen transport and delivery to tissues.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Carbon monoxide does not primarily affect the nerves of the lungs, but rather interferes with oxygen transport in the blood.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "The diaphragm and intercostal muscles are not directly affected by carbon monoxide; the issue lies in oxygen transport.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "While carbon monoxide can reduce the percentage of oxygen in the air, its primary danger is its binding to haemoglobin, not the reduction of oxygen in the environment.",
+        "misconception": ""
+      }
+    }
+  },
+  "173": {
+    "concept": "resp-breathing",
+    "explanation": "The approximate volume of air a healthy man can expire or inspire per minute is typically around 6000 to 8000 mL, which includes tidal volume and respiratory rate.",
+    "wrong_options": {
+      "A": {
+        "rationale": "5000 to 6000 mL is below the average range for a healthy adult's minute ventilation.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "6000 to 7000 mL is slightly lower than the typical range, as it does not account for higher respiratory rates.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "7000 to 9000 mL exceeds the normal range for minute ventilation in a healthy adult.",
+        "misconception": ""
+      }
+    }
+  },
+  "174": {
+    "concept": "resp-organs",
+    "explanation": "The respiratory bronchiole has the smallest diameter among the options listed, as it is a terminal structure leading to the alveoli.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The right primary bronchus is wider than the respiratory bronchiole, allowing for more airflow.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "The left primary bronchus is also wider than the respiratory bronchiole, facilitating air passage to the left lung.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "The trachea has a larger diameter than the respiratory bronchiole, serving as the main airway.",
+        "misconception": ""
+      }
+    }
+  },
+  "176": {
+    "concept": "resp-gas-transport",
+    "explanation": "Haemoglobin binds to oxygen for transport in the blood, while carbonic anhydrase facilitates the conversion of carbon dioxide to bicarbonate for its transport.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Haemoglobin is primarily responsible for oxygen transport, not carbon dioxide, which is mainly transported as bicarbonate.",
+        "misconception": "Misunderstanding the roles of haemoglobin and carbonic anhydrase"
+      },
+      "C": {
+        "rationale": "Both oxygen and carbon dioxide are transported by blood, not just oxygen.",
+        "misconception": "Belief that only oxygen is transported"
+      },
+      "D": {
+        "rationale": "Blood transports both carbon dioxide and oxygen, not just carbon dioxide.",
+        "misconception": "Belief that only carbon dioxide is transported"
+      }
+    }
+  },
+  "177": {
+    "concept": null,
+    "explanation": "Ketoacidosis occurs when there is an accumulation of ketone bodies in the blood due to excessive fat oxidation, leading to a decrease in blood pH.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Pyruvic acid is produced during glycolysis and is not directly related to fat oxidation or ketone body accumulation.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Lactic acid is produced during anaerobic respiration, not from the oxidation of fats.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "ATP is the energy currency of the cell and is produced during metabolism, but its accumulation does not relate to ketone body levels.",
+        "misconception": ""
+      }
+    }
+  },
+  "178": {
+    "concept": "resp-overview",
+    "explanation": "Oxygen is utilized by organisms to indirectly break down nutrient molecules through cellular respiration, where it acts as the final electron acceptor in the electron transport chain.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Oxygen does not directly break down nutrient molecules; it facilitates the process of aerobic respiration.",
+        "misconception": "Direct breakdown of nutrients"
+      },
+      "C": {
+        "rationale": "Oxygen is not used to obtain nourishment; it is used in the process of energy production from food.",
+        "misconception": "Oxygen provides nourishment"
+      },
+      "D": {
+        "rationale": "While oxygen is involved in burning organic compounds, it does so directly in the context of aerobic respiration, not indirectly.",
+        "misconception": "Burning is indirect"
+      }
+    }
+  },
+  "179": {
+    "concept": "resp-gas-transport",
+    "explanation": "All statements provided are correct based on established physiological principles.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Statement I is incorrect because diffusion membranes are typically composed of a single layer, not three.",
+        "misconception": "Misunderstanding of membrane structure"
+      },
+      "B": {
+        "rationale": "Statement IV is incorrect because high H+ concentration (low pH) actually promotes oxygen binding to hemoglobin, not dissociation.",
+        "misconception": "Confusion about the Bohr effect"
+      },
+      "C": {
+        "rationale": "Statement I is incorrect as diffusion membranes are not made of three layers.",
+        "misconception": "Misunderstanding of membrane structure"
+      }
+    }
+  },
+  "180": {
+    "concept": "resp-breathing",
+    "explanation": "Vital capacity is the maximum amount of air that can be exhaled after a maximum inhalation, reflecting the total volume of air that can be moved in and out of the lungs.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Total lung capacity includes all the air in the lungs after maximum inhalation, not just the air expelled after deep inspiration.",
+        "misconception": "Confusion between total lung capacity and vital capacity"
+      },
+      "B": {
+        "rationale": "Functional residual capacity is the volume of air remaining in the lungs after normal expiration, not related to maximum expiration.",
+        "misconception": "Misunderstanding of lung volume definitions"
+      },
+      "D": {
+        "rationale": "Inspiratory capacity is the maximum amount of air that can be inhaled after a normal expiration, not related to maximum expiration.",
+        "misconception": "Mixing up inspiratory and expiratory capacities"
+      }
+    }
+  },
+  "181": {
+    "concept": "resp-breathing",
+    "explanation": "Vital capacity is defined as the maximum amount of air that can be exhaled after a maximum inhalation, encompassing the total volume of air exchanged during deep breathing.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Tidal volume refers to the amount of air inhaled or exhaled during normal breathing, which is much less than vital capacity.",
+        "misconception": "Confusing tidal volume with total lung capacity"
+      },
+      "C": {
+        "rationale": "Inspiratory reserve volume (IRV) is the additional air that can be inhaled after a normal inhalation, not the total lung capacity.",
+        "misconception": "Misunderstanding IRV as total lung capacity"
+      },
+      "D": {
+        "rationale": "Expiratory reserve volume (ERV) is the additional air that can be exhaled after a normal exhalation, which does not represent the total lung capacity.",
+        "misconception": "Confusing ERV with vital capacity"
+      }
+    }
+  },
+  "182": {
+    "concept": "resp-organs",
+    "explanation": "The thoracic cavity is anatomically designed to be an airtight chamber, allowing for effective pressure changes during breathing.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The contraction of internal intercostal muscles actually pulls the ribs downward and inward, aiding in expiration.",
+        "misconception": "Function of internal intercostal muscles"
+      },
+      "B": {
+        "rationale": "RBCs also transport carbon dioxide, not just oxygen, as part of gas exchange.",
+        "misconception": "RBCs only transport oxygen"
+      },
+      "D": {
+        "rationale": "A healthy adult can inspire approximately 500 mL of air per breath, not per minute, which is known as tidal volume.",
+        "misconception": "Air volume per minute"
+      }
+    }
+  },
+  "183": {
+    "concept": "resp-gas-exchange",
+    "explanation": "The pO2 in the alveoli is similar to that in oxygenated blood due to the diffusion of oxygen during gas exchange in the lungs.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The pO2 in tissues is significantly lower than in the alveoli due to oxygen consumption by cells.",
+        "misconception": "Tissues have similar pO2 as alveoli"
+      },
+      "B": {
+        "rationale": "Oxygenated blood has a higher pO2 than deoxygenated blood, which is low due to oxygen release to tissues.",
+        "misconception": "Oxygenated and deoxygenated blood have similar pO2"
+      },
+      "D": {
+        "rationale": "Deoxygenated blood has a much lower pO2 compared to the alveoli due to the loss of oxygen during circulation.",
+        "misconception": "Deoxygenated blood has similar pO2 as alveoli"
+      }
+    }
+  },
+  "184": {
+    "concept": "resp-gas-transport",
+    "explanation": "Carbon monoxide binds to hemoglobin more effectively than oxygen, thereby reducing the oxygen-carrying capacity of blood.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Carbon monoxide is not directly linked to causing gastric ulcers, which are primarily related to factors like H. pylori infection and NSAID use.",
+        "misconception": "Carbon monoxide causes gastric issues"
+      },
+      "C": {
+        "rationale": "While tobacco smoke can affect blood pressure, carbon monoxide specifically reduces oxygen transport rather than directly raising blood pressure.",
+        "misconception": "Carbon monoxide directly raises blood pressure"
+      },
+      "D": {
+        "rationale": "Although tobacco smoke contains carcinogenic substances, carbon monoxide itself is not classified as a carcinogen.",
+        "misconception": "All components of tobacco smoke are carcinogenic"
+      }
+    }
+  },
+  "185": {
+    "concept": "resp-disorders",
+    "explanation": "Silicosis, fibrosis, and asbestosis are all diseases caused by inhaling harmful dust or fibers in occupational settings.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Emphysema and mountain sickness are not primarily caused by occupational exposure; emphysema is often linked to smoking.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Asthma can be triggered by occupational factors, but emphysema is not an occupational disorder.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Asthma is a respiratory disorder, but AIDS is an immunodeficiency disease and not related to occupational exposure.",
+        "misconception": ""
+      }
+    }
+  },
+  "186": {
+    "concept": "resp-gas-exchange",
+    "explanation": "Gas exchange in humans occurs through diffusion at multiple levels, including between alveoli and pulmonary capillaries, as well as between blood and tissues.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While diffusion is a key process, it does not encompass all aspects of gas exchange in the body.",
+        "misconception": "Gas exchange only occurs by diffusion."
+      },
+      "B": {
+        "rationale": "Gas exchange between blood and tissue is a part of the overall process but does not include all mechanisms involved.",
+        "misconception": "Gas exchange only occurs between blood and tissues."
+      },
+      "C": {
+        "rationale": "Gas exchange between alveoli and pulmonary blood capillaries is crucial, but it is not the only site of gas exchange in the body.",
+        "misconception": "Gas exchange only occurs in the alveoli."
+      }
+    }
+  },
+  "189": {
+    "concept": "resp-breathing",
+    "explanation": "Additional muscles in the abdomen, such as the abdominal muscles, assist in increasing the strength of expiration by providing greater pressure during forced breathing.",
+    "wrong_options": {
+      "A": {
+        "rationale": "While chest muscles contribute to breathing, they primarily aid in inhalation rather than expiration strength.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "The diaphragm is the primary muscle for inspiration, but it does not directly enhance expiration strength.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "The lungs are the organs where gas exchange occurs, but they do not have muscles that impact the strength of breathing.",
+        "misconception": ""
+      }
+    }
+  },
+  "191": {
+    "concept": "resp-gas-transport",
+    "explanation": "Under normal conditions, 100 mL of oxygenated blood delivers approximately 5 mL of O2 to the tissues.",
+    "wrong_options": {
+      "B": {
+        "rationale": "4 mL is less than the typical oxygen delivery capacity of blood.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "3 mL is significantly lower than the expected oxygen content in oxygenated blood.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "2 mL is far below the normal physiological levels of oxygen delivery.",
+        "misconception": ""
+      }
+    }
+  },
+  "192": {
+    "concept": "resp-gas-exchange",
+    "explanation": "ρCO2 is higher in tissues due to catabolism, which produces carbon dioxide as a byproduct of metabolic processes.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Anabolism involves the synthesis of complex molecules and does not produce CO2.",
+        "misconception": "Anabolism produces CO2"
+      },
+      "C": {
+        "rationale": "Building up of carbohydrates is a form of anabolism and does not increase CO2 levels.",
+        "misconception": "Carbohydrate synthesis produces CO2"
+      },
+      "D": {
+        "rationale": "Building up of proteins is also anabolic and does not contribute to increased CO2 in tissues.",
+        "misconception": "Protein synthesis produces CO2"
+      }
+    }
+  },
+  "193": {
+    "concept": "resp-breathing",
+    "explanation": "During inspiration, the diaphragm contracts and flattens, increasing the thoracic cavity volume and allowing air to flow into the lungs.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The diaphragm does not expand; it actually moves downward and flattens during contraction.",
+        "misconception": "Diaphragm expansion"
+      },
+      "B": {
+        "rationale": "The diaphragm shows significant change by contracting during inspiration, not remaining unchanged.",
+        "misconception": "No change in diaphragm"
+      },
+      "D": {
+        "rationale": "The diaphragm relaxes and becomes dome-shaped during expiration, not inspiration.",
+        "misconception": "Diaphragm relaxation during inspiration"
+      }
+    }
+  },
+  "195": {
+    "concept": "resp-disorders",
+    "explanation": "Severe Acute Respiratory Syndrome (SARS) is caused by the SARS coronavirus, which is a variant of the common cold virus.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Pneumococcus pneumoniae is a bacterium that causes pneumonia, not SARS.",
+        "misconception": "Confusion between bacterial and viral infections"
+      },
+      "C": {
+        "rationale": "SARS is a viral respiratory illness, not an acute form of asthma.",
+        "misconception": "Misunderstanding of respiratory diseases"
+      },
+      "D": {
+        "rationale": "SARS affects individuals regardless of their diet, and there is no evidence to suggest it affects non-vegetarians faster than vegetarians.",
+        "misconception": "Dietary influence on viral infections"
+      }
+    }
+  },
+  "196": {
+    "concept": "resp-breathing",
+    "explanation": "Residual volume is the amount of air that remains in the lungs after a maximal exhalation, typically around 1200 mL.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Inspiratory reserve volume refers to the additional air that can be inhaled after a normal inhalation, not the air left in the lungs.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Expiratory reserve volume is the amount of air that can be forcibly exhaled after a normal exhalation, not the air that remains in the lungs.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Tidal volume is the amount of air inhaled or exhaled during normal breathing, which does not account for the air left in the lungs.",
+        "misconception": ""
+      }
+    }
+  },
+  "197": {
+    "concept": "resp-regulation",
+    "explanation": "The respiratory centre, responsible for controlling the rate and depth of breathing, is located in the medulla oblongata.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The cerebellum is primarily involved in coordination and balance, not in regulating respiration.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "The cerebrum is responsible for higher brain functions such as thought and action, not for the autonomic control of breathing.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "The hypothalamus regulates various autonomic functions but does not directly control the respiratory rhythm.",
+        "misconception": ""
+      }
+    }
+  },
+  "198": {
+    "concept": "resp-gas-exchange",
+    "explanation": "Gas exchange in humans occurs in the alveoli, where oxygen is absorbed into the blood and carbon dioxide is released.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The trachea is a passageway for air but does not facilitate gas exchange.",
+        "misconception": "Trachea is involved in gas exchange."
+      },
+      "B": {
+        "rationale": "The bronchus conducts air to the lungs but does not participate in gas exchange.",
+        "misconception": "Bronchus is involved in gas exchange."
+      },
+      "D": {
+        "rationale": "While all these structures are part of the respiratory system, only the alveoli are responsible for gas exchange.",
+        "misconception": "All structures in the respiratory system are involved in gas exchange."
+      }
+    }
+  },
+  "199": {
+    "concept": "resp-breathing",
+    "explanation": "The residual air in lungs, known as functional residual capacity, actually helps maintain alveolar inflation and does not significantly decrease the efficiency of respiration in mammals.",
+    "wrong_options": {
+      "B": {
+        "rationale": "The presence of non-respiratory air sacs in birds enhances the efficiency of respiration by allowing for continuous airflow through the lungs.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Insects utilize a tracheal system for gas exchange, where air directly reaches tissues, rather than relying on circulating body fluids.",
+        "misconception": "Insects use blood for oxygen transport"
+      },
+      "D": {
+        "rationale": "The principle of countercurrent flow in fish gills maximizes oxygen uptake from water, making it an efficient respiratory mechanism.",
+        "misconception": ""
+      }
+    }
+  },
+  "200": {
+    "concept": "resp-gas-transport",
+    "explanation": "In systemic circulation, the partial pressure of oxygen in systemic arteries is typically around 95 mm Hg, while in veins it is approximately 40 mm Hg, making A-45 mm Hg and B-40 mm Hg the correct values for oxygen and carbon dioxide respectively.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Both A and B being 45 mm Hg does not reflect the typical differences in gas pressures between arteries and veins.",
+        "misconception": "Equal pressures in arteries and veins"
+      },
+      "C": {
+        "rationale": "A value of 50 mm Hg for B does not align with the expected carbon dioxide levels in systemic veins.",
+        "misconception": "Misunderstanding of CO2 levels"
+      },
+      "D": {
+        "rationale": "A value of 55 mm Hg for B is too high for carbon dioxide pressure in systemic veins.",
+        "misconception": "Overestimation of CO2 levels"
+      }
+    }
+  },
+  "201": {
+    "concept": "resp-organs",
+    "explanation": "The larynx is located between the epiglottis and the trachea, serving as a passage for air and playing a role in sound production.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The larynx is not located between the epiglottis and glottis, as the glottis is part of the larynx itself.",
+        "misconception": "Confusion about larynx structure"
+      },
+      "B": {
+        "rationale": "The trachea is below the larynx, and bronchioles are part of the lower respiratory tract, not directly connected to the larynx.",
+        "misconception": "Misunderstanding of respiratory tract hierarchy"
+      },
+      "D": {
+        "rationale": "The bronchus is located below the trachea, making it impossible for the larynx to be situated between the bronchus and epiglottis.",
+        "misconception": "Incorrect anatomical positioning"
+      }
+    }
+  },
+  "202": {
+    "concept": "resp-overview",
+    "explanation": "The correct sequence of respiration starts with the utilization of O2 by cells, followed by diffusion between blood and tissues, transport by blood, diffusion across the alveolar membrane, and ends with pulmonary ventilation.",
+    "wrong_options": {
+      "B": {
+        "rationale": "This option incorrectly places the transport of gases before the diffusion processes.",
+        "misconception": "Misunderstanding the order of gas exchange and transport"
+      },
+      "C": {
+        "rationale": "This option incorrectly starts with diffusion between tissues and blood, which occurs after cellular utilization.",
+        "misconception": "Incorrect sequence of gas exchange events"
+      },
+      "D": {
+        "rationale": "This option incorrectly suggests that diffusion across the alveolar membrane occurs before cellular utilization.",
+        "misconception": "Misordering the steps of respiration"
+      }
+    }
+  },
+  "203": {
+    "concept": "resp-breathing",
+    "explanation": "During inspiration, an increase in pulmonary volume decreases intra-pulmonary pressure, allowing air from outside to flow into the lungs.",
+    "wrong_options": {
+      "A": {
+        "rationale": "An increase in pulmonary volume does not decrease intra-pulmonary pressure; it actually does.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "A decrease in pulmonary volume would increase intra-pulmonary pressure, which is incorrect during inspiration.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Air moves from outside to inside the lungs during inspiration, not the other way around.",
+        "misconception": ""
+      }
+    }
+  },
+  "204": {
+    "concept": "resp-breathing",
+    "explanation": "A spirometer cannot measure residual volume (RV) because it only records the air that can be inhaled or exhaled, not the air remaining in the lungs after maximal exhalation.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Inspiratory capacity (IC) can be measured by a spirometer as it includes the tidal volume and inspiratory reserve volume.",
+        "misconception": ""
+      },
+      "C": {
+        "rationale": "Expiratory reserve volume (ERV) can be measured by a spirometer as it represents the amount of air that can be forcibly exhaled after a normal exhalation.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "Inspiratory reserve volume (IPV) can be measured by a spirometer as it indicates the additional air that can be inhaled after a normal inhalation.",
+        "misconception": ""
+      }
+    }
+  },
+  "205": {
+    "concept": "resp-gas-transport",
+    "explanation": "Binding of CO2 to oxyhaemoglobin occurs in tissues where the concentration of CO2 is high and the concentration of O2 is low, promoting the release of O2 and the uptake of CO2.",
+    "wrong_options": {
+      "B": {
+        "rationale": "This option is incorrect because a low concentration of CO2 and a high concentration of O2 in tissues would favor the binding of O2 rather than CO2.",
+        "misconception": "O2 and CO2 binding dynamics"
+      },
+      "C": {
+        "rationale": "This option is incorrect as low concentrations of both CO2 and O2 do not favor the binding of CO2 to oxyhaemoglobin.",
+        "misconception": "Gas exchange conditions"
+      },
+      "D": {
+        "rationale": "This option is incorrect because high levels of both CO2 and O2 would not promote the binding of CO2 to oxyhaemoglobin.",
+        "misconception": "Opposing gas concentrations"
+      }
+    }
+  },
+  "206": {
+    "concept": "resp-overview",
+    "explanation": "Aerobic respiration encompasses all stages including external respiration, gas transport, internal respiration, and cellular respiration.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option excludes cellular respiration, which is a crucial part of aerobic respiration.",
+        "misconception": "Incomplete understanding of respiration stages"
+      },
+      "B": {
+        "rationale": "This option omits external respiration, which is essential for the overall process of aerobic respiration.",
+        "misconception": "Neglecting the role of external respiration"
+      },
+      "C": {
+        "rationale": "This option does not include the transport of gases, which is vital for aerobic respiration.",
+        "misconception": "Overlooking gas transport in respiration"
+      }
+    }
+  },
+  "207": {
+    "concept": "resp-gas-transport",
+    "explanation": "Carbamino haemoglobin is formed when carbon dioxide binds to the amino groups of hemoglobin, facilitating its transport in the blood.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Carboxy haemoglobin refers to carbon monoxide bound to hemoglobin, not carbon dioxide.",
+        "misconception": "Confusion between carbon monoxide and carbon dioxide transport."
+      },
+      "C": {
+        "rationale": "Carbamido haemoglobin is not a recognized term in the context of gas transport in blood.",
+        "misconception": "Misunderstanding of the terminology related to hemoglobin binding."
+      },
+      "D": {
+        "rationale": "Deoxyhaemoglobin is hemoglobin without oxygen, not specifically related to carbon dioxide transport.",
+        "misconception": "Misinterpretation of the role of deoxygenated hemoglobin."
+      }
+    }
+  },
+  "208": {
+    "concept": "resp-gas-exchange",
+    "explanation": "The partial pressure of a gas refers specifically to the pressure exerted by that individual gas within a mixture, reflecting its concentration and behavior in the mixture.",
+    "wrong_options": {
+      "A": {
+        "rationale": "This option is incorrect because it implies that the partial pressure is the sum of all gases, which is not the definition of partial pressure.",
+        "misconception": "Confusion between total pressure and partial pressure"
+      },
+      "C": {
+        "rationale": "This option is incorrect as it describes atmospheric pressure rather than the contribution of an individual gas in a mixture.",
+        "misconception": "Misunderstanding of atmospheric pressure vs. partial pressure"
+      },
+      "D": {
+        "rationale": "This option is incorrect because it limits the concept of partial pressure to oxygen only, ignoring other gases in the mixture.",
+        "misconception": "Narrow view of gas contributions in mixtures"
+      }
+    }
+  },
+  "209": {
+    "concept": "resp-organs",
+    "explanation": "Vocal cords, located within the larynx, are essential for sound production during speech.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Glottis is the opening between the vocal cords, not a structure inside the larynx.",
+        "misconception": ""
+      },
+      "B": {
+        "rationale": "Epiglottis is a flap that covers the trachea during swallowing, not involved in sound production.",
+        "misconception": ""
+      },
+      "D": {
+        "rationale": "This option incorrectly suggests that there are no structures present inside the larynx.",
+        "misconception": ""
+      }
+    }
+  },
+  "210": {
+    "concept": "resp-organs",
+    "explanation": "Book lungs are specialized respiratory organs found in arachnids like spiders and scorpions, allowing them to breathe air efficiently.",
+    "wrong_options": {
+      "B": {
+        "rationale": "Gills are primarily found in aquatic organisms for extracting oxygen from water, not in terrestrial arachnids.",
+        "misconception": "Gills are used by all animals for respiration."
+      },
+      "C": {
+        "rationale": "Gill books are not a recognized term in respiratory anatomy; the correct term is book lungs.",
+        "misconception": "Gill books are a type of respiratory organ."
+      },
+      "D": {
+        "rationale": "Lungs, as found in mammals, are not present in spiders and scorpions; they utilize book lungs instead.",
+        "misconception": "All terrestrial animals have lungs."
+      }
+    }
+  },
+  "211": {
+    "concept": "resp-organs",
+    "explanation": "The nasopharynx opens through the glottis of the larynx region into the trachea, which is the correct pathway for air to enter the respiratory system.",
+    "wrong_options": {
+      "A": {
+        "rationale": "The trachea leads to the lungs, not the nasopharynx.",
+        "misconception": "Confusion between trachea and glottis"
+      },
+      "B": {
+        "rationale": "The glottis is part of the larynx, not a destination for the nasopharynx.",
+        "misconception": "Misunderstanding the function of the glottis"
+      },
+      "C": {
+        "rationale": "The glottis does not open into the lungs; it is part of the larynx that leads to the trachea.",
+        "misconception": "Incorrect pathway of air flow"
+      }
+    }
+  },
+  "212": {
+    "concept": "resp-gas-transport",
+    "explanation": "When temperature decreases, the oxyhaemoglobin dissociation curve becomes more steep, indicating increased affinity of hemoglobin for oxygen.",
+    "wrong_options": {
+      "B": {
+        "rationale": "A straight curve does not accurately represent the relationship between oxygen saturation and partial pressure of oxygen under changing temperatures.",
+        "misconception": "Linear relationship"
+      },
+      "C": {
+        "rationale": "A parabolic shape does not describe the sigmoidal nature of the oxyhaemoglobin dissociation curve.",
+        "misconception": "Parabolic curve"
+      },
+      "D": {
+        "rationale": "Not all options can be correct as only one specific change occurs with temperature decrease.",
+        "misconception": "All options correct"
+      }
+    }
+  },
+  "213": {
+    "concept": "resp-organs",
+    "explanation": "In frogs, the skin serves as an accessory organ of respiration, allowing for gas exchange in addition to their lungs.",
+    "wrong_options": {
+      "A": {
+        "rationale": "Humans primarily rely on lungs for respiration and do not use skin for gas exchange.",
+        "misconception": "Skin is a respiratory organ in humans."
+      },
+      "C": {
+        "rationale": "Rabbits also primarily use lungs for respiration and do not utilize skin for gas exchange.",
+        "misconception": "Skin is a respiratory organ in rabbits."
+      },
+      "D": {
+        "rationale": "Lizards primarily breathe through lungs and do not use skin as a significant respiratory surface.",
+        "misconception": "Skin is a respiratory organ in lizards."
+      }
+    }
+  }
+}

@@ -77,21 +77,21 @@ from retrieved syllabus passages, and citations come from the retrieval result.
 **Backend modules** (each layered domain → application → infrastructure →
 interface where applicable; boundaries enforced in CI by import-linter):
 
-| Module | Responsibility |
-|---|---|
-| `auth` | Register (student/parent/admin), JWT access + rotating refresh, RBAC guards, parent–student linking, mock tier upgrade |
-| `student` | Learning profile, onboarding, per-concept mastery read model |
-| `progress` | Syllabus coverage + per-subject progress rollup |
-| `content` | Subject → Chapter → Concept → Objective browse; concept-graph mirror |
-| `learning` (tutor) | Grounded, cited, mastery-adaptive doubt resolution with conversation memory |
-| `assessment` | Adaptive practice selection, NEET-pattern mock tests, deterministic Evaluation Agent (misconception + guess detection) |
-| `revision` | SM-2 style spaced repetition (due queue, recall review) |
-| `planner` | Deterministic adaptive daily plan from exam countdown, weak areas, due revisions |
-| `analytics` | Dashboard aggregates, error breakdown, mastery heatmap, calibrated predicted-score band |
-| `notification` | In-app notifications |
-| `parent` | Read-only, privacy-scoped weekly oversight of linked children |
-| `admin` | AI-question generation → human review queue → approve/reject; platform stats |
-| `ai` | Pluggable provider port (`mock` default, `openai` optional) + RAG-lite retrieval |
+| Module             | Responsibility                                                                                                         |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| `auth`             | Register (student/parent/admin), JWT access + rotating refresh, RBAC guards, parent–student linking, mock tier upgrade |
+| `student`          | Learning profile, onboarding, per-concept mastery read model                                                           |
+| `progress`         | Syllabus coverage + per-subject progress rollup                                                                        |
+| `content`          | Subject → Chapter → Concept → Objective browse; concept-graph mirror                                                   |
+| `learning` (tutor) | Grounded, cited, mastery-adaptive doubt resolution with conversation memory                                            |
+| `assessment`       | Adaptive practice selection, NEET-pattern mock tests, deterministic Evaluation Agent (misconception + guess detection) |
+| `revision`         | SM-2 style spaced repetition (due queue, recall review)                                                                |
+| `planner`          | Deterministic adaptive daily plan from exam countdown, weak areas, due revisions                                       |
+| `analytics`        | Dashboard aggregates, error breakdown, mastery heatmap, calibrated predicted-score band                                |
+| `notification`     | In-app notifications                                                                                                   |
+| `parent`           | Read-only, privacy-scoped weekly oversight of linked children                                                          |
+| `admin`            | AI-question generation → human review queue → approve/reject; platform stats                                           |
+| `ai`               | Pluggable provider port (`mock` default, `openai` optional) + RAG-lite retrieval                                       |
 
 The **student learning model** (`app/shared/learning_model.py`) is the shared
 write spine: every attempt/review updates per-concept mastery, retention, the
@@ -183,3 +183,5 @@ frontend/
 infra/           docker-compose (Postgres/Redis/Qdrant/Neo4j/MinIO + api/worker/frontend)
 docs/            README index, PRD, architecture, schema, beta plan, status, biology-beta/
 ```
+
+neet-personal-tutor-production.up.railway.app
