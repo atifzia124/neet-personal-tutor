@@ -1,9 +1,9 @@
 [
   {
     "order_index": 0,
-    "type": "paragraph",
-    "level": null,
-    "text": "Movement is one of the significant features of living beings. Animals and plants exhibit a wide range of movements. Streaming of protoplasm in the unicellular organisms like Amoeba is a simple form of movement. Movement of cilia, flagella and tentacles are shown by many organisms. Human beings can move limbs, jaws, eyelids, tongue, etc. Some of the movements result in a change of place or location. Such voluntary movements are called locomotion. Walking, running, climbing, flying and swimming are all some forms of locomotory movements. Locomotory structures need not be different from those affecting other types of movements. For example, in Paramoecium, cilia helps in the movement of food through cytopharynx and in locomotion as well. Hydra can use its tentacles for capturing its prey and also use them for locomotion. We use limbs for changes in body postures and locomotion as well. The above observations suggest that movements and locomotion cannot be studied separately. The two may be linked by stating that all locomotions are movements but all movements are not locomotions.",
+    "type": "heading",
+    "level": 0,
+    "text": "Locomotion and Movement",
     "section_ref": null,
     "page": 0,
     "concept_slug": null
@@ -12,13 +12,22 @@
     "order_index": 1,
     "type": "paragraph",
     "level": null,
-    "text": "Methods of locomotion performed by animals vary with their habitats and the demand of the situation. However, locomotion is generally for search of food, shelter, mate, suitable breeding grounds, favourable climatic conditions or to escape from enemies/predators.",
+    "text": "Movement is one of the significant features of living beings. Animals and plants exhibit a wide range of movements. Streaming of protoplasm in the unicellular organisms like Amoeba is a simple form of movement. Movement of cilia, flagella and tentacles are shown by many organisms. Human beings can move limbs, jaws, eyelids, tongue, etc. Some of the movements result in a change of place or location. Such voluntary movements are called locomotion. Walking, running, climbing, flying and swimming are all some forms of locomotory movements. Locomotory structures need not be different from those affecting other types of movements. For example, in Paramoecium, cilia helps in the movement of food through cytopharynx and in locomotion as well. Hydra can use its tentacles for capturing its prey and also use them for locomotion. We use limbs for changes in body postures and locomotion as well. The above observations suggest that movements and locomotion cannot be studied separately. The two may be linked by stating that all locomotions are movements but all movements are not locomotions.",
     "section_ref": null,
     "page": 0,
     "concept_slug": null
   },
   {
     "order_index": 2,
+    "type": "paragraph",
+    "level": null,
+    "text": "Methods of locomotion performed by animals vary with their habitats and the demand of the situation. However, locomotion is generally for search of food, shelter, mate, suitable breeding grounds, favourable climatic conditions or to escape from enemies/predators.",
+    "section_ref": null,
+    "page": 0,
+    "concept_slug": null
+  },
+  {
+    "order_index": 3,
     "type": "heading",
     "level": 1,
     "text": "Types of Movement",
@@ -27,7 +36,7 @@
     "concept_slug": "loco-movement-types"
   },
   {
-    "order_index": 3,
+    "order_index": 4,
     "type": "paragraph",
     "level": null,
     "text": "Cells of the human body exhibit three main types of movements, namely, amoeboid, ciliary and muscular.",
@@ -36,7 +45,7 @@
     "concept_slug": "loco-movement-types"
   },
   {
-    "order_index": 4,
+    "order_index": 5,
     "type": "paragraph",
     "level": null,
     "text": "Some specialised cells in our body like macrophages and leucocytes in blood exhibit amoeboid movement. It is effected by pseudopodia formed by the streaming of protoplasm (as in Amoeba). Cytoskeletal elements like microfilaments are also involved in amoeboid movement.",
@@ -45,7 +54,7 @@
     "concept_slug": "loco-movement-types"
   },
   {
-    "order_index": 5,
+    "order_index": 6,
     "type": "paragraph",
     "level": null,
     "text": "Ciliary movement occurs in most of our internal tubular organs which are lined by ciliated epithelium. The coordinated movements of cilia in the trachea help us in removing dust particles and some of the foreign substances inhaled along with the atmospheric air. Passage of ova through the female reproductive tract is also facilitated by the ciliary movement.",
@@ -54,7 +63,7 @@
     "concept_slug": "loco-movement-types"
   },
   {
-    "order_index": 6,
+    "order_index": 7,
     "type": "paragraph",
     "level": null,
     "text": "Movement of our limbs, jaws, tongue, etc, require muscular movement. The contractile property of muscles are effectively used for locomotion and other movements by human beings and majority of multicellular organisms. Locomotion requires a perfect coordinated activity of muscular, skeletal and neural systems. In this chapter, you will learn about the types of muscles, their structure, mechanism of their contraction and important aspects of the skeletal system.",
@@ -63,7 +72,7 @@
     "concept_slug": "loco-movement-types"
   },
   {
-    "order_index": 7,
+    "order_index": 8,
     "type": "heading",
     "level": 1,
     "text": "Muscle",
@@ -72,7 +81,7 @@
     "concept_slug": "loco-muscle"
   },
   {
-    "order_index": 8,
+    "order_index": 9,
     "type": "paragraph",
     "level": null,
     "text": "You have studied in Chapter 8 that the cilia and flagella are the outgrowths of the cell membrane. Flagellar movement helps in the swimming of spermatozoa, maintenance of water current in the canal system of sponges and in locomotion of Protists like Euglena. Muscle is a specialised tissue of mesodermal origin. About 40-50 per cent of the body weight of a human adult is contributed by muscles. They have special properties like excitability, contractility, extensibility and elasticity. Muscles have been classified using different criteria, namely location, appearance and nature of regulation of their activities. Based on their location, three types of muscles are identified : (i) Skeletal (ii) Visceral and (iii) Cardiac.",
@@ -81,7 +90,7 @@
     "concept_slug": "loco-muscle"
   },
   {
-    "order_index": 9,
+    "order_index": 10,
     "type": "paragraph",
     "level": null,
     "text": "Skeletal muscles are closely associated with the skeletal components of the body. They have a striped appearance under the microscope and hence are called striated muscles. As their activities are under the voluntary control of the nervous system, they are known as voluntary muscles too. They are primarily involved in locomotory actions and changes of body postures.",
@@ -90,7 +99,7 @@
     "concept_slug": "loco-muscle"
   },
   {
-    "order_index": 10,
+    "order_index": 11,
     "type": "paragraph",
     "level": null,
     "text": "Visceral muscles are located in the inner walls of hollow visceral organs of the body like the alimentary canal, reproductive tract, etc. They do not exhibit any striation and are smooth in appearance. Hence, they are called smooth muscles (nonstriated muscle). Their activities are not under the voluntary control of the nervous system and are therefore known as involuntary muscles. They assist, for example, in the transportation of food through the digestive tract and gametes through the genital tract.",
@@ -99,7 +108,7 @@
     "concept_slug": "loco-muscle"
   },
   {
-    "order_index": 11,
+    "order_index": 12,
     "type": "paragraph",
     "level": null,
     "text": "As the name suggests, Cardiac muscles are the muscles of heart. Many cardiac muscle cells assemble in a branching pattern to form a cardiac muscle. Based on appearance, cardiac muscles are striated. They are involuntary in nature as the nervous system does not control their activities directly.",
@@ -108,7 +117,7 @@
     "concept_slug": "loco-muscle"
   },
   {
-    "order_index": 12,
+    "order_index": 13,
     "type": "paragraph",
     "level": null,
     "text": "Let us examine a skeletal muscle in detail to understand the structure and mechanism of contraction. Each organised skeletal muscle in our body is made of a number of muscle bundles or fascicles held together by a common collagenous connective tissue layer called fascia. Each muscle bundle contains a number of muscle fibres (Figure 17.1). Each",
@@ -117,52 +126,17 @@
     "concept_slug": "loco-muscle"
   },
   {
-    "order_index": 13,
-    "type": "paragraph",
-    "level": null,
-    "text": "Fascicle (muscle bundle)",
-    "section_ref": "17.2",
-    "page": 2,
-    "concept_slug": "loco-muscle"
-  },
-  {
     "order_index": 14,
-    "type": "paragraph",
-    "level": null,
-    "text": "Muscle fibre (muscle cell)",
-    "section_ref": "17.2",
-    "page": 2,
-    "concept_slug": "loco-muscle"
-  },
-  {
-    "order_index": 15,
-    "type": "paragraph",
-    "level": null,
-    "text": "Sarcolemma",
-    "section_ref": "17.2",
-    "page": 2,
-    "concept_slug": "loco-muscle"
-  },
-  {
-    "order_index": 16,
-    "type": "paragraph",
-    "level": null,
-    "text": "Blood capillary",
-    "section_ref": "17.2",
-    "page": 2,
-    "concept_slug": "loco-muscle"
-  },
-  {
-    "order_index": 17,
     "type": "figure",
     "level": null,
     "text": "Figure 17.1 Diagrammatic cross sectional view of a muscle showing muscle bundles",
     "section_ref": "17.2",
     "page": 2,
-    "concept_slug": "loco-muscle"
+    "concept_slug": "loco-muscle",
+    "image": "/book-figures/ch17/ch17_figure_17_1.png"
   },
   {
-    "order_index": 18,
+    "order_index": 15,
     "type": "paragraph",
     "level": null,
     "text": "and muscle fibres",
@@ -171,7 +145,7 @@
     "concept_slug": "loco-muscle"
   },
   {
-    "order_index": 19,
+    "order_index": 16,
     "type": "paragraph",
     "level": null,
     "text": "muscle fibre is lined by the plasma membrane called sarcolemma enclosing the sarcoplasm. Muscle fibre is a syncitium as the sarcoplasm contains many nuclei. The endoplasmic reticulum, i.e., sarcoplasmic reticulum of the muscle fibres is the store house of calcium ions. A characteristic feature of the muscle fibre is the presence of a large number of parallelly arranged filaments in the sarcoplasm called myofilaments or myofibrils. Each myofibril has alternate dark and light bands on it. A detailed study of the myofibril has established that the striated appearance is due to the distribution pattern of two important proteins – Actin and Myosin. The light bands contain actin and is called I-band or Isotropic band, whereas the dark band called 'A' or Anisotropic band contains",
@@ -180,7 +154,7 @@
     "concept_slug": "loco-muscle"
   },
   {
-    "order_index": 20,
+    "order_index": 17,
     "type": "paragraph",
     "level": null,
     "text": "myosin. Both the proteins are arranged as rod-like structures, parallel to each other and also to the longitudinal axis of the myofibrils. Actin filaments are thinner as compared to the myosin filaments, hence are commonly called thin and thick filaments respectively. In the centre of each 'I' band is an elastic fibre called 'Z' line which bisects it. The thin filaments are firmly attached to the 'Z' line. The thick filaments in the 'A' band are also held together in the middle of this band by a thin fibrous membrane called 'M' line. The 'A' and 'I' bands are arranged alternately throughout the length of the myofibrils. The portion of the myofibril between two successive 'Z' lines is considered as the functional unit of contraction and is called a sarcomere (Figure 17.2). In a resting state, the edges of thin filaments on either side of the thick filaments partially overlap the free ends of the thick filaments leaving the central part of the thick filaments. This central part of thick filament, not overlapped by thin filaments is called the 'H' zone.",
@@ -189,34 +163,17 @@
     "concept_slug": "loco-muscle"
   },
   {
-    "order_index": 21,
-    "type": "paragraph",
-    "level": null,
-    "text": "(a)",
-    "section_ref": "17.2",
-    "page": 3,
-    "concept_slug": "loco-muscle"
-  },
-  {
-    "order_index": 22,
-    "type": "paragraph",
-    "level": null,
-    "text": "(b)",
-    "section_ref": "17.2",
-    "page": 3,
-    "concept_slug": "loco-muscle"
-  },
-  {
-    "order_index": 23,
+    "order_index": 18,
     "type": "figure",
     "level": null,
     "text": "Figure 17.2 Diagrammatic representation of (a) anatomy of a muscle fibre showing",
     "section_ref": "17.2",
     "page": 3,
-    "concept_slug": "loco-muscle"
+    "concept_slug": "loco-muscle",
+    "image": "/book-figures/ch17/ch17_figure_17_2.png"
   },
   {
-    "order_index": 24,
+    "order_index": 19,
     "type": "paragraph",
     "level": null,
     "text": "a sarcomere (b) a sarcomere",
@@ -225,7 +182,7 @@
     "concept_slug": "loco-muscle"
   },
   {
-    "order_index": 25,
+    "order_index": 20,
     "type": "heading",
     "level": 2,
     "text": "Structure of Contractile Proteins",
@@ -234,7 +191,7 @@
     "concept_slug": "loco-muscle"
   },
   {
-    "order_index": 26,
+    "order_index": 21,
     "type": "paragraph",
     "level": null,
     "text": "Each actin (thin) filament is made of two 'F' (filamentous) actins helically wound to each other. Each 'F' actin is a polymer of monomeric 'G' (Globular) actins. Two filaments of another protein, tropomyosin also run close to the 'F' actins throughout its length. A complex protein Troponin is distributed at regular intervals on the tropomyosin. In the resting state a subunit of troponin masks the active binding sites for myosin on the actin filaments (Figure 17.3a).",
@@ -243,7 +200,7 @@
     "concept_slug": "loco-muscle"
   },
   {
-    "order_index": 27,
+    "order_index": 22,
     "type": "paragraph",
     "level": null,
     "text": "Each myosin (thick) filament is also a polymerised protein. Many monomeric proteins called Meromyosins (Figure 17.3b) constitute one thick filament. Each meromyosin has two important parts, a globular head with a short arm and a tail, the former being called the heavy meromyosin (HMM) and the latter, the light meromyosin (LMM). The HMM component, i.e.; the head and short arm projects outwards at regular distance and angle from each other from the surface of a polymerised myosin filament and is known as cross arm. The globular head is an active ATPase enzyme and has binding sites for ATP and active sites for actin.",
@@ -252,70 +209,17 @@
     "concept_slug": "loco-muscle"
   },
   {
-    "order_index": 28,
-    "type": "paragraph",
-    "level": null,
-    "text": "(a)",
-    "section_ref": "17.2.1",
-    "page": 4,
-    "concept_slug": "loco-muscle"
-  },
-  {
-    "order_index": 29,
-    "type": "paragraph",
-    "level": null,
-    "text": "Actin binding sites",
-    "section_ref": "17.2.1",
-    "page": 4,
-    "concept_slug": "loco-muscle"
-  },
-  {
-    "order_index": 30,
-    "type": "paragraph",
-    "level": null,
-    "text": "Head",
-    "section_ref": "17.2.1",
-    "page": 4,
-    "concept_slug": "loco-muscle"
-  },
-  {
-    "order_index": 31,
-    "type": "paragraph",
-    "level": null,
-    "text": "ATP binding sites",
-    "section_ref": "17.2.1",
-    "page": 4,
-    "concept_slug": "loco-muscle"
-  },
-  {
-    "order_index": 32,
-    "type": "paragraph",
-    "level": null,
-    "text": "Cross arm",
-    "section_ref": "17.2.1",
-    "page": 4,
-    "concept_slug": "loco-muscle"
-  },
-  {
-    "order_index": 33,
-    "type": "paragraph",
-    "level": null,
-    "text": "(b)",
-    "section_ref": "17.2.1",
-    "page": 4,
-    "concept_slug": "loco-muscle"
-  },
-  {
-    "order_index": 34,
+    "order_index": 23,
     "type": "figure",
     "level": null,
     "text": "Figure 17.3 (a) An actin (thin) filament (b) Myosin monomer (Meromyosin)",
     "section_ref": "17.2.1",
     "page": 4,
-    "concept_slug": "loco-muscle"
+    "concept_slug": "loco-muscle",
+    "image": "/book-figures/ch17/ch17_figure_17_3.png"
   },
   {
-    "order_index": 35,
+    "order_index": 24,
     "type": "heading",
     "level": 2,
     "text": "Mechanism of Muscle Contraction",
@@ -324,7 +228,7 @@
     "concept_slug": "loco-contraction"
   },
   {
-    "order_index": 36,
+    "order_index": 25,
     "type": "paragraph",
     "level": null,
     "text": "Mechanism of muscle contraction is best explained by the sliding filament theory which states that contraction of a muscle fibre takes place by the sliding of the thin filaments over the thick filaments.",
@@ -333,7 +237,7 @@
     "concept_slug": "loco-contraction"
   },
   {
-    "order_index": 37,
+    "order_index": 26,
     "type": "paragraph",
     "level": null,
     "text": "Muscle contraction is initiated by a signal sent by the central nervous system (CNS) via a motor neuron. A motor neuron along with the muscle fibres connected to it constitute a motor unit. The junction between a motor neuron and the sarcolemma of the muscle fibre is called the neuromuscular junction or motor-end plate. A neural signal reaching this junction releases a neurotransmitter (Acetyl choline) which generates an action potential in the sarcolemma. This spreads through the muscle fibre and causes the release of calcium ions into the sarcoplasm. Increase in Ca++ level leads to the binding of calcium with a subunit of troponin on actin filaments and thereby remove the masking of active sites for myosin. Utilising the energy from ATP hydrolysis, the myosin head now binds to the exposed active sites on actin to form a cross bridge (Figure 17.4).",
@@ -342,16 +246,17 @@
     "concept_slug": "loco-contraction"
   },
   {
-    "order_index": 38,
+    "order_index": 27,
     "type": "figure",
     "level": null,
-    "text": "Figure 17.4 Figure 17.4 Figure 17.4 Figure 17.4 Figure 17.4 Stages in cross bridge formation, rotation of head and breaking of",
+    "text": "Figure 17.4 Stages in cross bridge formation, rotation of head and breaking of",
     "section_ref": "17.2.2",
     "page": 5,
-    "concept_slug": "loco-contraction"
+    "concept_slug": "loco-contraction",
+    "image": "/book-figures/ch17/ch17_figure_17_4.png"
   },
   {
-    "order_index": 39,
+    "order_index": 28,
     "type": "paragraph",
     "level": null,
     "text": "cross bridge",
@@ -360,7 +265,7 @@
     "concept_slug": "loco-contraction"
   },
   {
-    "order_index": 40,
+    "order_index": 29,
     "type": "paragraph",
     "level": null,
     "text": "This pulls the attached actin filaments towards the centre of 'A' band. The 'Z' line attached to these actins are also pulled inwards thereby causing a shortening of the sarcomere, i.e., contraction. It is clear from the above steps, that during shortening of the muscle, i.e., contraction, the 'I' bands get reduced, whereas the 'A' bands retain the length (Figure 17.5). The myosin, releasing the ADP and P1 goes back to its relaxed state. A new ATP binds and the cross-bridge is broken (Figure 17.4). The ATP is again hydrolysed by the myosin head and the cycle of cross bridge formation",
@@ -369,16 +274,17 @@
     "concept_slug": "loco-contraction"
   },
   {
-    "order_index": 41,
+    "order_index": 30,
     "type": "figure",
     "level": null,
     "text": "Figure 17.5 Sliding-filament theory of muscle contraction (movement of the thin",
     "section_ref": "17.2.2",
     "page": 6,
-    "concept_slug": "loco-contraction"
+    "concept_slug": "loco-contraction",
+    "image": "/book-figures/ch17/ch17_figure_17_5.png"
   },
   {
-    "order_index": 42,
+    "order_index": 31,
     "type": "paragraph",
     "level": null,
     "text": "filaments and the relative size of the I band and H zones)",
@@ -387,7 +293,7 @@
     "concept_slug": "loco-contraction"
   },
   {
-    "order_index": 43,
+    "order_index": 32,
     "type": "paragraph",
     "level": null,
     "text": "and breakage is repeated causing further sliding. The process continues till the Ca++ ions are pumped back to the sarcoplasmic cisternae resulting in the masking of actin filaments. This causes the return of 'Z' lines back to their original position, i.e., relaxation. The reaction time of the fibres can vary in different muscles. Repeated activation of the muscles can lead to the accumulation of lactic acid due to anaerobic breakdown of glycogen in them, causing fatigue. Muscle contains a red coloured oxygen storing pigment called myoglobin. Myoglobin content is high in some of the muscles which gives a reddish appearance. Such muscles are called the Red fibres. These muscles also contain plenty of mitochondria which can utilise the large amount of oxygen stored in them for ATP production. These muscles, therefore, can also be called aerobic muscles. On the other hand, some of the muscles possess very less quantity of myoglobin and therefore, appear pale or whitish. These are the White fibres. Number of mitochondria are also few in them, but the amount of sarcoplasmic reticulum is high. They depend on anaerobic process for energy.",
@@ -396,7 +302,7 @@
     "concept_slug": "loco-contraction"
   },
   {
-    "order_index": 44,
+    "order_index": 33,
     "type": "heading",
     "level": 1,
     "text": "Skeletal System",
@@ -405,7 +311,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 45,
+    "order_index": 34,
     "type": "paragraph",
     "level": null,
     "text": "Skeletal system consists of a framework of bones and a few cartilages. This system has a significant role in movement shown by the body. Imagine chewing food without jaw bones and walking around without the limb bones. Bone and cartilage are specialised connective tissues. The former has a very hard matrix due to calcium salts in it and the latter has slightly pliable matrix due to chondroitin salts. In human beings, this system is made up of 206 bones and a few cartilages. It is grouped into two principal divisions – the axial and the appendicular skeleton.",
@@ -414,7 +320,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 46,
+    "order_index": 35,
     "type": "paragraph",
     "level": null,
     "text": "Axial skeleton comprises 80 bones distributed along the main axis of the body. The skull, vertebral column, sternum and ribs constitute axial skeleton. The skull (Figure 17.6) is composed of two",
@@ -423,7 +329,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 47,
+    "order_index": 36,
     "type": "paragraph",
     "level": null,
     "text": "Frontal bone",
@@ -432,7 +338,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 48,
+    "order_index": 37,
     "type": "paragraph",
     "level": null,
     "text": "Parietal bone",
@@ -441,25 +347,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 49,
-    "type": "paragraph",
-    "level": null,
-    "text": "Sphenoid bone",
-    "section_ref": "17.3",
-    "page": 7,
-    "concept_slug": "loco-skeleton"
-  },
-  {
-    "order_index": 50,
-    "type": "paragraph",
-    "level": null,
-    "text": "Ethmoid bone",
-    "section_ref": "17.3",
-    "page": 7,
-    "concept_slug": "loco-skeleton"
-  },
-  {
-    "order_index": 51,
+    "order_index": 38,
     "type": "paragraph",
     "level": null,
     "text": "Lacrimal bone",
@@ -468,7 +356,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 52,
+    "order_index": 39,
     "type": "paragraph",
     "level": null,
     "text": "Nasal bone",
@@ -477,7 +365,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 53,
+    "order_index": 40,
     "type": "paragraph",
     "level": null,
     "text": "Temporal bone",
@@ -486,7 +374,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 54,
+    "order_index": 41,
     "type": "paragraph",
     "level": null,
     "text": "Zygomatic bone",
@@ -495,7 +383,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 55,
+    "order_index": 42,
     "type": "paragraph",
     "level": null,
     "text": "Occipital bone",
@@ -504,7 +392,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 56,
+    "order_index": 43,
     "type": "paragraph",
     "level": null,
     "text": "Maxilla",
@@ -513,7 +401,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 57,
+    "order_index": 44,
     "type": "paragraph",
     "level": null,
     "text": "Occipital condyle",
@@ -522,7 +410,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 58,
+    "order_index": 45,
     "type": "paragraph",
     "level": null,
     "text": "Mandible",
@@ -531,25 +419,17 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 59,
-    "type": "paragraph",
-    "level": null,
-    "text": "Hyoid bone",
-    "section_ref": "17.3",
-    "page": 7,
-    "concept_slug": "loco-skeleton"
-  },
-  {
-    "order_index": 60,
+    "order_index": 46,
     "type": "figure",
     "level": null,
     "text": "Figure 17.6 Diagrammatic view of human skull",
     "section_ref": "17.3",
     "page": 7,
-    "concept_slug": "loco-skeleton"
+    "concept_slug": "loco-skeleton",
+    "image": "/book-figures/ch17/ch17_figure_17_6.png"
   },
   {
-    "order_index": 61,
+    "order_index": 47,
     "type": "paragraph",
     "level": null,
     "text": "sets of bones – cranial and facial, that totals to 22 bones. Cranial bones are 8 in number. They form the hard protective outer covering, cranium for the brain. The facial region is made up of 14 skeletal elements which form the front part of the skull. A single U-shaped bone called hyoid is present at the base of the buccal cavity. Each middle ear contains three tiny bones – Malleus, Incus and Stapes, collectively called Ear Ossicles. The skull region articulates with the superior region of the",
@@ -558,25 +438,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 62,
-    "type": "paragraph",
-    "level": null,
-    "text": "vertebral column with the help of two occipital condyles (dicondylic skull).",
-    "section_ref": "17.3",
-    "page": 8,
-    "concept_slug": "loco-skeleton"
-  },
-  {
-    "order_index": 63,
-    "type": "paragraph",
-    "level": null,
-    "text": "Cervical vertebra",
-    "section_ref": "17.3",
-    "page": 8,
-    "concept_slug": "loco-skeleton"
-  },
-  {
-    "order_index": 64,
+    "order_index": 48,
     "type": "paragraph",
     "level": null,
     "text": "Our vertebral column (Figure 17.7) is formed by 26 serially arranged units called vertebrae and is dorsally placed. It extends from the base of the skull and constitutes the main framework of the trunk. Each vertebra has a central hollow portion (neural canal) through which the spinal cord passes. First vertebra is the atlas and it articulates with the occipital condyles. The vertebral column is differentiated into cervical (7), thoracic (12), lumbar (5), sacral (1-fused) and coccygeal (1-fused) regions starting from the skull. The number of cervical vertebrae are seven in almost all mammals including human beings. The vertebral column protects the spinal cord, supports the head and serves as the point of attachment for the ribs and musculature of the back. Sternum is a flat bone on the ventral midline of thorax.",
@@ -585,70 +447,17 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 65,
-    "type": "paragraph",
-    "level": null,
-    "text": "Thoracic vertebra",
-    "section_ref": "17.3",
-    "page": 8,
-    "concept_slug": "loco-skeleton"
-  },
-  {
-    "order_index": 66,
-    "type": "paragraph",
-    "level": null,
-    "text": "Lumbar vertebra",
-    "section_ref": "17.3",
-    "page": 8,
-    "concept_slug": "loco-skeleton"
-  },
-  {
-    "order_index": 67,
-    "type": "paragraph",
-    "level": null,
-    "text": "Intervertebral",
-    "section_ref": "17.3",
-    "page": 8,
-    "concept_slug": "loco-skeleton"
-  },
-  {
-    "order_index": 68,
-    "type": "paragraph",
-    "level": null,
-    "text": "disc",
-    "section_ref": "17.3",
-    "page": 8,
-    "concept_slug": "loco-skeleton"
-  },
-  {
-    "order_index": 69,
-    "type": "paragraph",
-    "level": null,
-    "text": "Sacrum",
-    "section_ref": "17.3",
-    "page": 8,
-    "concept_slug": "loco-skeleton"
-  },
-  {
-    "order_index": 70,
-    "type": "paragraph",
-    "level": null,
-    "text": "Coccyx",
-    "section_ref": "17.3",
-    "page": 8,
-    "concept_slug": "loco-skeleton"
-  },
-  {
-    "order_index": 71,
+    "order_index": 49,
     "type": "figure",
     "level": null,
     "text": "Figure 17.7 Vertebral column (right lateral view)",
     "section_ref": "17.3",
     "page": 8,
-    "concept_slug": "loco-skeleton"
+    "concept_slug": "loco-skeleton",
+    "image": "/book-figures/ch17/ch17_figure_17_7.png"
   },
   {
-    "order_index": 72,
+    "order_index": 50,
     "type": "paragraph",
     "level": null,
     "text": "There are 12 pairs of ribs. Each rib is a thin flat bone connected dorsally to the vertebral column and ventrally to the sternum. It has two articulation surfaces on its dorsal end and is hence called bicephalic. First seven pairs of ribs are called true ribs. Dorsally, they are attached to the thoracic vertebrae and ventrally connected to the sternum with the help of hyaline cartilage. The 8th, 9th and 10th pairs of ribs do not articulate directly with the sternum but join the seventh rib with the help of hyaline cartilage. These are called vertebrochondral (false) ribs. Last 2 pairs (11th and 12th) of ribs are not connected ventrally and are therefore, called floating ribs. Thoracic vertebrae, ribs and sternum together form the rib cage (Figure 17.8).",
@@ -657,7 +466,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 73,
+    "order_index": 51,
     "type": "paragraph",
     "level": null,
     "text": "The bones of the limbs along with their girdles constitute the appendicular skeleton. Each limb is made of 30 bones. The bones of the hand (fore limb) are",
@@ -666,16 +475,17 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 74,
+    "order_index": 52,
     "type": "figure",
     "level": null,
     "text": "Figure 17.8 Ribs and rib cage",
     "section_ref": "17.3",
     "page": 8,
-    "concept_slug": "loco-skeleton"
+    "concept_slug": "loco-skeleton",
+    "image": "/book-figures/ch17/ch17_figure_17_8.png"
   },
   {
-    "order_index": 75,
+    "order_index": 53,
     "type": "paragraph",
     "level": null,
     "text": "humerus, radius and ulna, carpals (wrist bones – 8 in number), metacarpals (palm bones – 5 in number) and phalanges (digits – 14 in number) (Figure 17.9). Femur (thigh bone – the longest bone), tibia and fibula, tarsals (ankle bones – 7 in number), metatarsals (5 in number) and phalanges (digits – 14 in number) are the bones of the legs (hind limb) (Figure 17.10). A cup shaped bone called patella cover the knee ventrally (knee cap).",
@@ -684,7 +494,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 76,
+    "order_index": 54,
     "type": "paragraph",
     "level": null,
     "text": "Pectoral and Pelvic girdle bones help in the articulation of the upper and the lower limbs respectively with the axial skeleton. Each girdle is formed of two halves. Each half of pectoral girdle consists of a clavicle and a scapula (Figure 17.9). Scapula is a large triangular flat bone situated in the dorsal part of the thorax between the second and the seventh ribs. The dorsal, flat, triangular body of scapula has a slightly elevated ridge called the spine which projects as a flat, expanded process called the acromion. The clavicle articulates with this. Below the acromion is a depression called the glenoid cavity which articulates with the head of the humerus to form the shoulder joint. Each clavicle is a long slender bone with two curvatures. This bone is commonly called the collar bone.",
@@ -693,16 +503,17 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 77,
+    "order_index": 55,
     "type": "figure",
     "level": null,
     "text": "Figure 17.9 Right pectoral girdle and upper",
     "section_ref": "17.3",
     "page": 9,
-    "concept_slug": "loco-skeleton"
+    "concept_slug": "loco-skeleton",
+    "image": "/book-figures/ch17/ch17_figure_17_9.png"
   },
   {
-    "order_index": 78,
+    "order_index": 56,
     "type": "paragraph",
     "level": null,
     "text": "arm. (frontal view)",
@@ -711,7 +522,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 79,
+    "order_index": 57,
     "type": "paragraph",
     "level": null,
     "text": "Pelvic girdle consists of two coxal bones (Figure 17.10). Each coxal bone is formed by the fusion of three bones – ilium, ischium and pubis. At the point of fusion of the above bones is a cavity called acetabulum to which the thigh bone articulates. The two halves of the pelvic girdle meet ventrally to form the pubic symphysis containing fibrous cartilage.",
@@ -720,7 +531,7 @@
     "concept_slug": "loco-skeleton"
   },
   {
-    "order_index": 80,
+    "order_index": 58,
     "type": "heading",
     "level": 1,
     "text": "Joints",
@@ -729,7 +540,7 @@
     "concept_slug": "loco-joints"
   },
   {
-    "order_index": 81,
+    "order_index": 59,
     "type": "paragraph",
     "level": null,
     "text": "Joints are essential for all types of movements involving the bony parts of the body. Locomotory movements are no exception to Figure 17.10 Right pelvic girdle and lower limb",
@@ -738,7 +549,7 @@
     "concept_slug": "loco-joints"
   },
   {
-    "order_index": 82,
+    "order_index": 60,
     "type": "paragraph",
     "level": null,
     "text": "bones (frontal view)",
@@ -747,7 +558,7 @@
     "concept_slug": "loco-joints"
   },
   {
-    "order_index": 83,
+    "order_index": 61,
     "type": "paragraph",
     "level": null,
     "text": "this. Joints are points of contact between bones, or between bones and cartilages. Force generated by the muscles is used to carry out movement through joints, where the joint acts as a fulcrum. The movability at these joints vary depending on different factors. Joints have been classified into three major structural forms, namely, fibrous, cartilaginous and synovial.",
@@ -756,7 +567,7 @@
     "concept_slug": "loco-joints"
   },
   {
-    "order_index": 84,
+    "order_index": 62,
     "type": "paragraph",
     "level": null,
     "text": "Fibrous joints do not allow any movement. This type of joint is shown by the flat skull bones which fuse end-to-end with the help of dense fibrous connective tissues in the form of sutures, to form the cranium.",
@@ -765,7 +576,7 @@
     "concept_slug": "loco-joints"
   },
   {
-    "order_index": 85,
+    "order_index": 63,
     "type": "paragraph",
     "level": null,
     "text": "In cartilaginous joints, the bones involved are joined together with the help of cartilages. The joint between the adjacent vertebrae in the vertebral column is of this pattern and it permits limited movements.",
@@ -774,7 +585,7 @@
     "concept_slug": "loco-joints"
   },
   {
-    "order_index": 86,
+    "order_index": 64,
     "type": "paragraph",
     "level": null,
     "text": "Synovial joints are characterised by the presence of a fluid filled synovial cavity between the articulating surfaces of the two bones. Such an arragement allows considerable movement. These joints help in locomotion and many other movements. Ball and socket joint (between humerus and pectoral girdle), hinge joint (knee joint), pivot joint (between atlas and axis), gliding joint (between the carpals) and saddle joint (between carpal and metacarpal of thumb) are some examples.",
@@ -783,7 +594,7 @@
     "concept_slug": "loco-joints"
   },
   {
-    "order_index": 87,
+    "order_index": 65,
     "type": "heading",
     "level": 1,
     "text": "Disorders of Muscular and Skeletal System",
@@ -792,7 +603,7 @@
     "concept_slug": "loco-disorders"
   },
   {
-    "order_index": 88,
+    "order_index": 66,
     "type": "paragraph",
     "level": null,
     "text": "Myasthenia gravis: Auto immune disorder affecting neuromuscular junction leading to fatigue, weakening and paralysis of skeletal muscle.",
@@ -801,7 +612,7 @@
     "concept_slug": "loco-disorders"
   },
   {
-    "order_index": 89,
+    "order_index": 67,
     "type": "paragraph",
     "level": null,
     "text": "Muscular dystrophy: Progressive degeneration of skeletal muscle mostly due to genetic disorder.",
@@ -810,7 +621,7 @@
     "concept_slug": "loco-disorders"
   },
   {
-    "order_index": 90,
+    "order_index": 68,
     "type": "paragraph",
     "level": null,
     "text": "Tetany: Rapid spasms (wild contractions) in muscle due to low Ca++ in body fluid.",
@@ -819,7 +630,7 @@
     "concept_slug": "loco-disorders"
   },
   {
-    "order_index": 91,
+    "order_index": 69,
     "type": "paragraph",
     "level": null,
     "text": "Arthritis: Inflammation of joints.",
@@ -828,7 +639,7 @@
     "concept_slug": "loco-disorders"
   },
   {
-    "order_index": 92,
+    "order_index": 70,
     "type": "paragraph",
     "level": null,
     "text": "Osteoporosis: Age-related disorder characterised by decreased bone mass and increased chances of fractures. Decreased levels of estrogen is a common cause.",
@@ -837,7 +648,7 @@
     "concept_slug": "loco-disorders"
   },
   {
-    "order_index": 93,
+    "order_index": 71,
     "type": "paragraph",
     "level": null,
     "text": "Gout: Inflammation of joints due to accumulation of uric acid crystals.",
@@ -846,7 +657,7 @@
     "concept_slug": "loco-disorders"
   },
   {
-    "order_index": 94,
+    "order_index": 72,
     "type": "heading",
     "level": 1,
     "text": "Summary",
@@ -855,7 +666,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 95,
+    "order_index": 73,
     "type": "paragraph",
     "level": null,
     "text": "Movement is an essential feature of all living beings. Protoplasmic streaming, ciliary movements, movements of fins, limbs, wings, etc., are some forms exhibited by animals. A voluntary movement which causes the animal to change its place, is",
@@ -864,7 +675,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 96,
+    "order_index": 74,
     "type": "paragraph",
     "level": null,
     "text": "called locomotion. Animals move generally in search of food, shelter, mate, breeding ground, better climate or to protect themselves.",
@@ -873,7 +684,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 97,
+    "order_index": 75,
     "type": "paragraph",
     "level": null,
     "text": "The cells of the human body exhibit amoeboid, ciliary and muscular movements. Locomotion and many other movements require coordinated muscular activities. Three types of muscles are present in our body. Skeletal muscles are attached to skeletal elements. They appear striated and are voluntary in nature. Visceral muscles, present in the inner walls of visceral organs are nonstriated and involuntary. Cardiac muscles are the muscles of the heart. They are striated, branched and involuntary. Muscles possess excitability, contractility, extensibility and elasticity.",
@@ -882,7 +693,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 98,
+    "order_index": 76,
     "type": "paragraph",
     "level": null,
     "text": "Muscle fibre is the anatomical unit of muscle. Each muscle fibre has many parallelly arranged myofibrils. Each myofibril contains many serially arranged units called sarcomere which are the functional units. Each sarcomere has a central 'A' band made of thick myosin filaments, and two half 'I' bands made of thin actin filaments on either side of it marked by 'Z' lines. Actin and myosin are polymerised proteins with contractility. The active sites for myosin on resting actin filament are masked by a protein-troponin. Myosin head contains ATPase and has ATP binding sites and active sites for actin. A motor neuron carries signal to the muscle fibre which generates an action potential in it. This causes the release of Ca++ from sarcoplasmic reticulum. Ca++ activates actin which binds to the myosin head to form a cross bridge. These cross bridges pull the actin filaments causing them to slide over the myosin filaments and thereby causing contraction. Ca++ are then returned to sarcoplasmic reticulum which inactivate the actin. Cross bridges are broken and the muscles relax.",
@@ -891,7 +702,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 99,
+    "order_index": 77,
     "type": "paragraph",
     "level": null,
     "text": "Repeated stimulation of muscles leads to fatigue. Muscles are classified as Red and White fibres based primarily on the amount of red coloured myoglobin pigment in them.",
@@ -900,7 +711,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 100,
+    "order_index": 78,
     "type": "paragraph",
     "level": null,
     "text": "Bones and cartilages constitute our skeletal system. The skeletal system is divisible into axial and appendicular. Skull, vertebral column, ribs and sternum constitute the axial skeleton. Limb bones and girdles form the appendicular skeleton. Three types of joints are formed between bones or between bone and cartilage – fibrous, cartilaginous and synovial. Synovial joints allow considerable movements and therefore, play a significant role in locomotion.",
@@ -909,7 +720,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 101,
+    "order_index": 79,
     "type": "heading",
     "level": 1,
     "text": "Exercises",
@@ -918,7 +729,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 102,
+    "order_index": 80,
     "type": "paragraph",
     "level": null,
     "text": "1. Draw the diagram of a sarcomere of skeletal muscle showing different regions.",
@@ -927,7 +738,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 103,
+    "order_index": 81,
     "type": "paragraph",
     "level": null,
     "text": "2. Define sliding filament theory of muscle contraction.",
@@ -936,7 +747,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 104,
+    "order_index": 82,
     "type": "paragraph",
     "level": null,
     "text": "3. Describe the important steps in muscle contraction.",
@@ -945,7 +756,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 105,
+    "order_index": 83,
     "type": "paragraph",
     "level": null,
     "text": "4. Write true or false. If false change the statement so that it is true. (a) Actin is present in thin filament (b) H-zone of striated muscle fibre represents both thick and thin filaments. (c) Human skeleton has 206 bones. (d) There are 11 pairs of ribs in man. (e) Sternum is present on the ventral side of the body.",
@@ -954,7 +765,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 106,
+    "order_index": 84,
     "type": "paragraph",
     "level": null,
     "text": "5. Write the difference between : (a) Actin and Myosin (b) Red and White muscles (c) Pectoral and Pelvic girdle",
@@ -963,7 +774,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 107,
+    "order_index": 85,
     "type": "paragraph",
     "level": null,
     "text": "6. Match Column I with Column II :",
@@ -972,7 +783,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 108,
+    "order_index": 86,
     "type": "paragraph",
     "level": null,
     "text": "Column I Column II",
@@ -981,7 +792,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 109,
+    "order_index": 87,
     "type": "paragraph",
     "level": null,
     "text": "(a) Smooth muscle (i) Myoglobin (b) Tropomyosin (ii) Thin filament (c) Red muscle (iii) Sutures (d) Skull (iv) Involuntary",
@@ -990,7 +801,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 110,
+    "order_index": 88,
     "type": "paragraph",
     "level": null,
     "text": "7. What are the different types of movements exhibited by the cells of human body?",
@@ -999,7 +810,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 111,
+    "order_index": 89,
     "type": "paragraph",
     "level": null,
     "text": "8. How do you distinguish between a skeletal muscle and a cardiac muscle?",
@@ -1008,7 +819,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 112,
+    "order_index": 90,
     "type": "paragraph",
     "level": null,
     "text": "9. Name the type of joint between the following:-",
@@ -1017,7 +828,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 113,
+    "order_index": 91,
     "type": "paragraph",
     "level": null,
     "text": "(a) atlas/axis",
@@ -1026,7 +837,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 114,
+    "order_index": 92,
     "type": "paragraph",
     "level": null,
     "text": "(b) carpal/metacarpal of thumb",
@@ -1035,7 +846,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 115,
+    "order_index": 93,
     "type": "paragraph",
     "level": null,
     "text": "(c) between phalanges",
@@ -1044,7 +855,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 116,
+    "order_index": 94,
     "type": "paragraph",
     "level": null,
     "text": "(d) femur/acetabulum",
@@ -1053,7 +864,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 117,
+    "order_index": 95,
     "type": "paragraph",
     "level": null,
     "text": "(e) between cranial bones",
@@ -1062,7 +873,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 118,
+    "order_index": 96,
     "type": "paragraph",
     "level": null,
     "text": "(f) between pubic bones in the pelvic girdle",
@@ -1071,7 +882,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 119,
+    "order_index": 97,
     "type": "paragraph",
     "level": null,
     "text": "10. Fill in the blank spaces:",
@@ -1080,7 +891,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 120,
+    "order_index": 98,
     "type": "paragraph",
     "level": null,
     "text": "(a) All mammals (except a few) have __________ cervical vertebra.",
@@ -1089,7 +900,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 121,
+    "order_index": 99,
     "type": "paragraph",
     "level": null,
     "text": "(b) The number of phalanges in each limb of human is __________",
@@ -1098,7 +909,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 122,
+    "order_index": 100,
     "type": "paragraph",
     "level": null,
     "text": "(c) Thin filament of myofibril contains 2 'F' actins and two other proteins namely",
@@ -1107,7 +918,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 123,
+    "order_index": 101,
     "type": "paragraph",
     "level": null,
     "text": "__________ and __________.",
@@ -1116,7 +927,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 124,
+    "order_index": 102,
     "type": "paragraph",
     "level": null,
     "text": "(d) In a muscle fibre Ca++ is stored in __________",
@@ -1125,7 +936,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 125,
+    "order_index": 103,
     "type": "paragraph",
     "level": null,
     "text": "(e) __________ and __________ pairs of ribs are called floating ribs.",
@@ -1134,7 +945,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 126,
+    "order_index": 104,
     "type": "paragraph",
     "level": null,
     "text": "(f) The human cranium is made of __________ bones.",

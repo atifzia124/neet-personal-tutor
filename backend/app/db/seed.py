@@ -334,26 +334,36 @@ async def seed() -> None:
             ("neural-control-and-coordination", "ch18_blocks.json"),
             ("chemical-coordination-and-integration", "ch19_blocks.json"),
         ]
+        from sqlalchemy import delete as _delete
+
         for chap_slug, fname in reading_manifest:
             chapter = (
                 await session.execute(select(Chapter).where(Chapter.slug == chap_slug))
             ).scalar_one_or_none()
             if chapter is None or not (reading_dir / fname).exists():
                 continue
-            already = (
+            blocks_json = _json.loads((reading_dir / fname).read_text(encoding="utf-8"))
+            existing = (
                 await session.execute(
-                    select(ReadingBlock.id).where(ReadingBlock.chapter_id == chapter.id).limit(1)
+                    select(ReadingBlock.id).where(ReadingBlock.chapter_id == chapter.id)
                 )
-            ).scalar_one_or_none()
-            if already is not None:
+            ).scalars().all()
+            # Reader content is derived (not user data): reload only when it has
+            # changed (block count differs), so redeploys pick up new figures/text
+            # without churning unchanged chapters.
+            if len(existing) == len(blocks_json):
                 continue
+            if existing:
+                await session.execute(
+                    _delete(ReadingBlock).where(ReadingBlock.chapter_id == chapter.id)
+                )
             concepts_map = {
                 c.slug: c.id
                 for c in (
                     await session.execute(select(Concept).where(Concept.chapter_id == chapter.id))
                 ).scalars().all()
             }
-            for blk in _json.loads((reading_dir / fname).read_text(encoding="utf-8")):
+            for blk in blocks_json:
                 session.add(
                     ReadingBlock(
                         chapter_id=chapter.id,
@@ -364,6 +374,7 @@ async def seed() -> None:
                         page=blk.get("page"),
                         section_ref=blk.get("section_ref"),
                         concept_id=concepts_map.get(blk.get("concept_slug")),
+                        meta={"image": blk["image"]} if blk.get("image") else None,
                     )
                 )
 

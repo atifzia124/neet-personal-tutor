@@ -1,11 +1,11 @@
 [
   {
     "order_index": 0,
-    "type": "paragraph",
-    "level": null,
-    "text": "Alfonso Corti",
+    "type": "heading",
+    "level": 0,
+    "text": "Breathing and Exchange of Gases",
     "section_ref": null,
-    "page": 1,
+    "page": 0,
     "concept_slug": null
   },
   {
@@ -55,114 +55,16 @@
   },
   {
     "order_index": 6,
-    "type": "paragraph",
-    "level": null,
-    "text": "Epiglottis",
-    "section_ref": "14.1.1",
-    "page": 3,
-    "concept_slug": "resp-organs"
-  },
-  {
-    "order_index": 7,
-    "type": "paragraph",
-    "level": null,
-    "text": "Larynx",
-    "section_ref": "14.1.1",
-    "page": 3,
-    "concept_slug": "resp-organs"
-  },
-  {
-    "order_index": 8,
-    "type": "paragraph",
-    "level": null,
-    "text": "Trachea",
-    "section_ref": "14.1.1",
-    "page": 3,
-    "concept_slug": "resp-organs"
-  },
-  {
-    "order_index": 9,
-    "type": "paragraph",
-    "level": null,
-    "text": "Bronchus",
-    "section_ref": "14.1.1",
-    "page": 3,
-    "concept_slug": "resp-organs"
-  },
-  {
-    "order_index": 10,
-    "type": "paragraph",
-    "level": null,
-    "text": "Cut end of rib Pleural membranes",
-    "section_ref": "14.1.1",
-    "page": 3,
-    "concept_slug": "resp-organs"
-  },
-  {
-    "order_index": 11,
-    "type": "paragraph",
-    "level": null,
-    "text": "heart",
-    "section_ref": "14.1.1",
-    "page": 3,
-    "concept_slug": "resp-organs"
-  },
-  {
-    "order_index": 12,
-    "type": "paragraph",
-    "level": null,
-    "text": "Alveoli",
-    "section_ref": "14.1.1",
-    "page": 3,
-    "concept_slug": "resp-organs"
-  },
-  {
-    "order_index": 13,
-    "type": "paragraph",
-    "level": null,
-    "text": "Pleural fluid",
-    "section_ref": "14.1.1",
-    "page": 3,
-    "concept_slug": "resp-organs"
-  },
-  {
-    "order_index": 14,
-    "type": "paragraph",
-    "level": null,
-    "text": "Lung",
-    "section_ref": "14.1.1",
-    "page": 3,
-    "concept_slug": "resp-organs"
-  },
-  {
-    "order_index": 15,
-    "type": "paragraph",
-    "level": null,
-    "text": "Bronchiole",
-    "section_ref": "14.1.1",
-    "page": 3,
-    "concept_slug": "resp-organs"
-  },
-  {
-    "order_index": 16,
-    "type": "paragraph",
-    "level": null,
-    "text": "Diaphragm",
-    "section_ref": "14.1.1",
-    "page": 3,
-    "concept_slug": "resp-organs"
-  },
-  {
-    "order_index": 17,
     "type": "figure",
     "level": null,
     "text": "Figure 14.1 Diagrammatic view of human respiratory system (sectional view of the left lung is also shown)",
     "section_ref": "14.1.1",
     "page": 3,
-    "concept_slug": "resp-organs"
+    "concept_slug": "resp-organs",
+    "image": "/book-figures/ch14/ch14_figure_14_1.png"
   },
   {
-    "order_index": 18,
+    "order_index": 7,
     "type": "paragraph",
     "level": null,
     "text": "lining whereas the inner pleural membrane is in contact with the lung surface. The part starting with the external nostrils up to the terminal bronchioles constitute the conducting part whereas the alveoli and their ducts form the respiratory or exchange part of the respiratory system. The conducting part transports the atmospheric air to the alveoli, clears it from foreign particles, humidifies and also brings the air to body temperature. Exchange part is the site of actual diffusion of O2 and CO2 between blood and atmospheric air.",
@@ -171,7 +73,7 @@
     "concept_slug": "resp-organs"
   },
   {
-    "order_index": 19,
+    "order_index": 8,
     "type": "paragraph",
     "level": null,
     "text": "The lungs are situated in the thoracic chamber which is anatomically an air-tight chamber. The thoracic chamber is formed dorsally by the vertebral column, ventrally by the sternum, laterally by the ribs and on the lower side by the dome-shaped diaphragm. The anatomical setup of lungs in thorax is such that any change in the volume of the thoracic cavity will be reflected in the lung (pulmonary) cavity. Such an arrangement is essential for breathing, as we cannot directly alter the pulmonary volume.",
@@ -180,7 +82,7 @@
     "concept_slug": "resp-organs"
   },
   {
-    "order_index": 20,
+    "order_index": 9,
     "type": "paragraph",
     "level": null,
     "text": "Respiration involves the following steps:",
@@ -189,7 +91,7 @@
     "concept_slug": "resp-organs"
   },
   {
-    "order_index": 21,
+    "order_index": 10,
     "type": "paragraph",
     "level": null,
     "text": "(i) Breathing or pulmonary ventilation by which atmospheric air is drawn in and CO2 rich alveolar air is released out.",
@@ -198,7 +100,7 @@
     "concept_slug": "resp-organs"
   },
   {
-    "order_index": 22,
+    "order_index": 11,
     "type": "paragraph",
     "level": null,
     "text": "(ii) Diffusion of gases (O2 and CO2) across alveolar membrane.",
@@ -207,7 +109,7 @@
     "concept_slug": "resp-organs"
   },
   {
-    "order_index": 23,
+    "order_index": 12,
     "type": "paragraph",
     "level": null,
     "text": "(iii) Transport of gases by the blood.",
@@ -216,7 +118,7 @@
     "concept_slug": "resp-organs"
   },
   {
-    "order_index": 24,
+    "order_index": 13,
     "type": "paragraph",
     "level": null,
     "text": "(iv) Diffusion of O2 and CO2 between blood and tissues.",
@@ -225,7 +127,7 @@
     "concept_slug": "resp-organs"
   },
   {
-    "order_index": 25,
+    "order_index": 14,
     "type": "paragraph",
     "level": null,
     "text": "(v) Utilisation of O2 by the cells for catabolic reactions and resultant release of CO2 (cellular respiration as dealt in the Chapter 12).",
@@ -234,7 +136,7 @@
     "concept_slug": "resp-organs"
   },
   {
-    "order_index": 26,
+    "order_index": 15,
     "type": "heading",
     "level": 1,
     "text": "Mechanism of Breathing",
@@ -243,7 +145,7 @@
     "concept_slug": "resp-breathing"
   },
   {
-    "order_index": 27,
+    "order_index": 16,
     "type": "paragraph",
     "level": null,
     "text": "Breathing involves two stages : inspiration during which atmospheric air is drawn in and expiration by which the alveolar air is released out. The movement of air into and out of the lungs is carried out by creating a pressure gradient between the lungs and the atmosphere. Inspiration can occur if the pressure within the lungs (intra-pulmonary pressure) is less than the atmospheric pressure, i.e., there is a negative pressure in the lungs with respect to atmospheric pressure. Similarly, expiration takes place when the intra-pulmonary pressure is higher than the atmospheric pressure. The diaphragm and a specialised set of muscles – external and internal intercostals between the ribs, help in generation of such gradients. Inspiration is initiated by the contraction of diaphragm which increases the volume of thoracic chamber in the antero-posterior axis. The contraction of external inter-costal muscles lifts up the ribs and the",
@@ -252,7 +154,7 @@
     "concept_slug": "resp-breathing"
   },
   {
-    "order_index": 28,
+    "order_index": 17,
     "type": "paragraph",
     "level": null,
     "text": "sternum causing an increase in the volume of the thoracic chamber in the dorso-ventral axis. The overall increase in the thoracic volume causes a similar increase in pulmonary volume. A n increase in pulmonary volume decreases the intrapulmonary pressure to less than the atmospheric pressure which forces the air from outside to move into the lungs, i.e., inspiration (Figure 14.2a). Relaxation of the diaphragm and the inter-costal muscles returns the diaphragm and sternum to their normal positions and reduce the thoracic volume and thereby the pulmonary volume. This leads to an increase in intra-pulmonary pressure to slightly above the atmospheric pressure causing the expulsion of air from the lungs, i.e., expiration (Figure 14.2b). We have the ability to increase the strength of inspiration and expiration with the help of additional muscles in the abdomen. On an average, a healthy human breathes 12-16 times/minute. The volume of air involved in breathing movements can be estimated by using a spirometer which helps in clinical assessment of pulmonary functions.",
@@ -261,7 +163,7 @@
     "concept_slug": "resp-breathing"
   },
   {
-    "order_index": 29,
+    "order_index": 18,
     "type": "paragraph",
     "level": null,
     "text": "14.2.1 14.2.1 14.2.1 14.2.1 14.2.1 Respiratory V Respiratory V Respiratory V Respiratory V Respiratory Volumes and olumes and olumes and olumes and olumes and Capacities Capacities Capacities Capacities Capacities",
@@ -270,7 +172,7 @@
     "concept_slug": "resp-breathing"
   },
   {
-    "order_index": 30,
+    "order_index": 19,
     "type": "paragraph",
     "level": null,
     "text": "Tidal V Tidal V Tidal V Tidal V Tidal Volume (TV): olume (TV): olume (TV): olume (TV): olume (TV): Volume of air inspired or expired during a normal respiration. It is approx. 500 mL., i.e., a healthy man can inspire or expire approximately 6000 to 8000 mL of air per minute.",
@@ -279,16 +181,17 @@
     "concept_slug": "resp-breathing"
   },
   {
-    "order_index": 31,
+    "order_index": 20,
     "type": "figure",
     "level": null,
-    "text": "Figure 14.2 Figure 14.2 Figure 14.2 Figure 14.2 Figure 14.2 Mechanism of breathing showing :",
+    "text": "Figure 14.2 Mechanism of breathing showing :",
     "section_ref": "14.2",
     "page": 5,
-    "concept_slug": "resp-breathing"
+    "concept_slug": "resp-breathing",
+    "image": "/book-figures/ch14/ch14_figure_14_2.png"
   },
   {
-    "order_index": 32,
+    "order_index": 21,
     "type": "paragraph",
     "level": null,
     "text": "(a) inspiration (b) expiration",
@@ -297,7 +200,7 @@
     "concept_slug": "resp-breathing"
   },
   {
-    "order_index": 33,
+    "order_index": 22,
     "type": "paragraph",
     "level": null,
     "text": "Inspiratory Reserve V nspiratory Reserve V nspiratory Reserve V nspiratory Reserve V nspiratory Reserve Volume (I olume (I olume (I olume (I olume (IRV): RV): RV): RV): RV): A person can inspire by a forcible inspiration. This averages 2500 mL to 3000 mL.",
@@ -306,7 +209,7 @@
     "concept_slug": "resp-breathing"
   },
   {
-    "order_index": 34,
+    "order_index": 23,
     "type": "paragraph",
     "level": null,
     "text": "Expiratory Reserve V Expiratory Reserve V Expiratory Reserve V Expiratory Reserve V Expiratory Reserve Volume (E olume (E olume (E olume (E olume (ERV): RV): RV): RV): RV): A person can expire by a forcible expiration. This averages 1000 mL to 1100 mL.",
@@ -315,7 +218,7 @@
     "concept_slug": "resp-breathing"
   },
   {
-    "order_index": 35,
+    "order_index": 24,
     "type": "paragraph",
     "level": null,
     "text": "Residual Volume (RV): Volume of air remaining in the lungs even after a forcible expiration. This averages 1100 mL to 1200 mL.",
@@ -324,7 +227,7 @@
     "concept_slug": "resp-breathing"
   },
   {
-    "order_index": 36,
+    "order_index": 25,
     "type": "paragraph",
     "level": null,
     "text": "By adding up a few respiratory volumes described above, one can derive various pulmonary capacities, which can be used in clinical diagnosis.",
@@ -333,7 +236,7 @@
     "concept_slug": "resp-breathing"
   },
   {
-    "order_index": 37,
+    "order_index": 26,
     "type": "paragraph",
     "level": null,
     "text": "Inspiratory Capacity (IC): Total volume of air a person can inspire after a normal expiration. This includes tidal volume and inspiratory reserve volume ( TV+IRV).",
@@ -342,7 +245,7 @@
     "concept_slug": "resp-breathing"
   },
   {
-    "order_index": 38,
+    "order_index": 27,
     "type": "paragraph",
     "level": null,
     "text": "Expiratory Capacity (EC): Total volume of air a person can expire after a normal inspiration. This includes tidal volume and expiratory reserve volume (TV+ERV).",
@@ -351,7 +254,7 @@
     "concept_slug": "resp-breathing"
   },
   {
-    "order_index": 39,
+    "order_index": 28,
     "type": "paragraph",
     "level": null,
     "text": "Functional Residual Capacity (FRC): Volume of air that will remain in the lungs after a normal expiration. This includes ERV+RV.",
@@ -360,7 +263,7 @@
     "concept_slug": "resp-breathing"
   },
   {
-    "order_index": 40,
+    "order_index": 29,
     "type": "paragraph",
     "level": null,
     "text": "Vital Capacity (VC): The maximum volume of air a person can breathe in after a forced expiration. This includes ERV, TV and IRV or the maximum volume of air a person can breathe out after a forced inspiration.",
@@ -369,7 +272,7 @@
     "concept_slug": "resp-breathing"
   },
   {
-    "order_index": 41,
+    "order_index": 30,
     "type": "paragraph",
     "level": null,
     "text": "Total Lung Capacity (TLC): Total volume of air accommodated in the lungs at the end of a forced inspiration. This includes RV, ERV, TV and IRV or vital capacity + residual volume.",
@@ -378,7 +281,7 @@
     "concept_slug": "resp-breathing"
   },
   {
-    "order_index": 42,
+    "order_index": 31,
     "type": "heading",
     "level": 1,
     "text": "Exchange of Gases",
@@ -387,7 +290,7 @@
     "concept_slug": "resp-gas-exchange"
   },
   {
-    "order_index": 43,
+    "order_index": 32,
     "type": "paragraph",
     "level": null,
     "text": "Alveoli are the primary sites of exchange of gases. Exchange of gases also occur between blood and tissues. O2 and CO2 are exchanged in these sites by simple diffusion mainly based on pressure/concentration gradient. Solubility of the gases as well as the thickness of the membranes involved in diffusion are also some important factors that can affect the rate of diffusion.",
@@ -396,7 +299,7 @@
     "concept_slug": "resp-gas-exchange"
   },
   {
-    "order_index": 44,
+    "order_index": 33,
     "type": "paragraph",
     "level": null,
     "text": "Pressure contributed by an individual gas in a mixture of gases is called partial pressure and is represented as pO2 for oxygen and pCO2 for carbon dioxide. Partial pressures of these two gases in the atmospheric air and the two sites of diffusion are given in Table 14.1 and in Figure 14.3. The data given in the table clearly indicates a concentration gradient for oxygen from alveoli to blood and blood to tissues. Similarly,",
@@ -405,61 +308,27 @@
     "concept_slug": "resp-gas-exchange"
   },
   {
-    "order_index": 45,
-    "type": "paragraph",
+    "order_index": 34,
+    "type": "table",
     "level": null,
     "text": "TABLE 14.1 Partial Pressures (in mm Hg) of Oxygen and Carbon dioxide at Different",
     "section_ref": "14.3",
     "page": 6,
-    "concept_slug": "resp-gas-exchange"
+    "concept_slug": "resp-gas-exchange",
+    "image": "/book-figures/ch14/ch14_table_14_1.png"
   },
   {
-    "order_index": 46,
-    "type": "paragraph",
-    "level": null,
-    "text": "Parts Involved in Diffusion in Comparison to those in Atmosphere",
-    "section_ref": "14.3",
-    "page": 6,
-    "concept_slug": "resp-gas-exchange"
-  },
-  {
-    "order_index": 47,
-    "type": "paragraph",
-    "level": null,
-    "text": "Respiratory Atmospheric Alveoli Blood Blood Tissues Gas Air (Deoxygenated) (Oxygenated)",
-    "section_ref": "14.3",
-    "page": 6,
-    "concept_slug": "resp-gas-exchange"
-  },
-  {
-    "order_index": 48,
-    "type": "paragraph",
-    "level": null,
-    "text": "O2 159 104 40 95 40",
-    "section_ref": "14.3",
-    "page": 6,
-    "concept_slug": "resp-gas-exchange"
-  },
-  {
-    "order_index": 49,
-    "type": "paragraph",
-    "level": null,
-    "text": "CO2 0.3 40 45 40 45",
-    "section_ref": "14.3",
-    "page": 6,
-    "concept_slug": "resp-gas-exchange"
-  },
-  {
-    "order_index": 50,
+    "order_index": 35,
     "type": "figure",
     "level": null,
     "text": "Figure 14.3 Diagrammatic representation of exchange of gases at the alveolus and the body tissues with blood and transport of oxygen and carbon dioxide",
     "section_ref": "14.3",
     "page": 7,
-    "concept_slug": "resp-gas-exchange"
+    "concept_slug": "resp-gas-exchange",
+    "image": "/book-figures/ch14/ch14_figure_14_3.png"
   },
   {
-    "order_index": 51,
+    "order_index": 36,
     "type": "paragraph",
     "level": null,
     "text": "a gradient is present for CO2 in the opposite direction, i.e., from tissues to blood and blood to alveoli. As the solubility of CO2 is 20-25 times higher than that of O2, the amount of CO2 that can diffuse through the diffusion membrane per unit difference in partial pressure is much higher compared",
@@ -468,7 +337,7 @@
     "concept_slug": "resp-gas-exchange"
   },
   {
-    "order_index": 52,
+    "order_index": 37,
     "type": "paragraph",
     "level": null,
     "text": "to that of O2. The diffusion membrane is made up of three major layers (Figure 14.4) namely, the thin squamous epithelium of alveoli, the endothelium of alveolar capillaries and the basement substance (composed of a thin basement membrane supporting the squamous epithelium and the basement membrane surrounding the single layer endothelial cells of capillaries) in between them. However, its total thickness is much less than a millimetre. Therefore, all the factors in our body are favourable for diffusion of O2 from alveoli to tissues and that of CO2 from tissues to alveoli.",
@@ -477,16 +346,17 @@
     "concept_slug": "resp-gas-exchange"
   },
   {
-    "order_index": 53,
+    "order_index": 38,
     "type": "figure",
     "level": null,
     "text": "Figure 14.4 A Diagram of a section of an alveolus with a pulmonary capillary.",
     "section_ref": "14.3",
     "page": 7,
-    "concept_slug": "resp-gas-exchange"
+    "concept_slug": "resp-gas-exchange",
+    "image": "/book-figures/ch14/ch14_figure_14_4.png"
   },
   {
-    "order_index": 54,
+    "order_index": 39,
     "type": "heading",
     "level": 1,
     "text": "Transport of Gases",
@@ -495,7 +365,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 55,
+    "order_index": 40,
     "type": "paragraph",
     "level": null,
     "text": "Blood is the medium of transport for O2 and CO2. About 97 per cent of O2 is transported by RBCs in the blood. The remaining 3 per cent of O2 is carried in a dissolved state through the plasma. Nearly 20-25 per cent of CO2 is transported by RBCs whereas 70 per cent of it is carried as bicarbonate. About 7 per cent of CO2 is carried in a dissolved state through plasma.",
@@ -504,7 +374,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 56,
+    "order_index": 41,
     "type": "heading",
     "level": 2,
     "text": "Transport of Oxygen",
@@ -513,7 +383,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 57,
+    "order_index": 42,
     "type": "paragraph",
     "level": null,
     "text": "Haemoglobin is a red coloured iron containing pigment present in the RBCs. O2 can bind with haemoglobin in a reversible manner to form oxyhaemoglobin. Each haemoglobin molecule can carry a maximum of four molecules of O2. Binding of oxygen with haemoglobin is primarily related to partial pressure of O2. Partial pressure of CO2, hydrogen ion concentration and temperature are the other factors which can interfere with this binding. A sigmoid curve is obtained when percentage saturation of haemoglobin with O2 is plotted against the pO 2. This curve is called the Oxygen dissociation curve (Figure 14.5) and is highly useful in studying the effect of factors like pCO2, H+ concentration, etc., on binding of O2 with haemoglobin. In the alveoli, where there is high pO2, low pCO2, lesser H+ concentration and lower temperature, the factors are all favourable for the formation of oxyhaemoglobin, whereas in the tissues, where low pO2, high pCO2, high H +",
@@ -522,7 +392,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 58,
+    "order_index": 43,
     "type": "paragraph",
     "level": null,
     "text": "Percentage saturation of haemoglobin with oxygen",
@@ -531,7 +401,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 59,
+    "order_index": 44,
     "type": "paragraph",
     "level": null,
     "text": "concentration and higher temperature exist, the conditions are favourable for dissociation of oxygen from the oxyhaemoglobin. This clearly indicates that O2 gets bound to haemoglobin in the lung surface and gets dissociated at the tissues. Every 100 ml of oxygenated blood can deliver around 5 ml of O2 to the tissues under normal physiological conditions.",
@@ -540,34 +410,17 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 60,
-    "type": "paragraph",
-    "level": null,
-    "text": "0 20",
-    "section_ref": "14.4.1",
-    "page": 8,
-    "concept_slug": "resp-gas-transport"
-  },
-  {
-    "order_index": 61,
-    "type": "paragraph",
-    "level": null,
-    "text": "Partial pressure of oxygen (mm Hg)",
-    "section_ref": "14.4.1",
-    "page": 8,
-    "concept_slug": "resp-gas-transport"
-  },
-  {
-    "order_index": 62,
+    "order_index": 45,
     "type": "figure",
     "level": null,
     "text": "Figure 14.5 Oxygen dissociation curve",
     "section_ref": "14.4.1",
     "page": 8,
-    "concept_slug": "resp-gas-transport"
+    "concept_slug": "resp-gas-transport",
+    "image": "/book-figures/ch14/ch14_figure_14_5.png"
   },
   {
-    "order_index": 63,
+    "order_index": 46,
     "type": "heading",
     "level": 2,
     "text": "Transport of Carbon dioxide",
@@ -576,7 +429,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 64,
+    "order_index": 47,
     "type": "paragraph",
     "level": null,
     "text": "CO2 is carried by haemoglobin as carbamino-haemoglobin (about 20-25 per cent). This binding is related to the partial pressure of CO2. pO2 is a major factor which could affect this binding. When pCO2 is high and pO2 is low as in the tissues, more binding of carbon dioxide occurs whereas, when the pCO2 is low and pO2 is high as in the alveoli, dissociation",
@@ -585,7 +438,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 65,
+    "order_index": 48,
     "type": "paragraph",
     "level": null,
     "text": "of CO2 from carbamino-haemoglobin takes place, i.e., CO2 which is bound to haemoglobin from the tissues is delivered at the alveoli. RBCs contain a very high concentration of the enzyme, carbonic anhydrase and minute quantities of the same is present in the plasma too. This enzyme facilitates the following reaction in both directions.",
@@ -594,7 +447,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 66,
+    "order_index": 49,
     "type": "paragraph",
     "level": null,
     "text": "Carbonic anhydrase",
@@ -603,7 +456,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 67,
+    "order_index": 50,
     "type": "paragraph",
     "level": null,
     "text": "Carbonic anhydra",
@@ -612,7 +465,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 68,
+    "order_index": 51,
     "type": "paragraph",
     "level": null,
     "text": "se HCO H  →  ←   + − + 3",
@@ -621,7 +474,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 69,
+    "order_index": 52,
     "type": "paragraph",
     "level": null,
     "text": "2 2 2 3 +  →  ←  ",
@@ -630,7 +483,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 70,
+    "order_index": 53,
     "type": "paragraph",
     "level": null,
     "text": "CO H O H CO",
@@ -639,7 +492,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 71,
+    "order_index": 54,
     "type": "paragraph",
     "level": null,
     "text": "At the tissue site where partial pressure of CO2 is high due to catabolism, CO2 diffuses into blood (RBCs and plasma) and forms HCO3",
@@ -648,7 +501,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 72,
+    "order_index": 55,
     "type": "paragraph",
     "level": null,
     "text": "–",
@@ -657,7 +510,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 73,
+    "order_index": 56,
     "type": "paragraph",
     "level": null,
     "text": "and H+,. At the alveolar site where pCO2 is low, the reaction proceeds in the opposite direction leading to the formation of CO2 and H2O. Thus, CO2 trapped as bicarbonate at the tissue level and transported to the alveoli is released out as CO2 (Figure 14.4). Every 100 ml of deoxygenated blood delivers approximately 4 ml of CO2 to the alveoli.",
@@ -666,7 +519,7 @@
     "concept_slug": "resp-gas-transport"
   },
   {
-    "order_index": 74,
+    "order_index": 57,
     "type": "heading",
     "level": 1,
     "text": "Regulation of Respiration",
@@ -675,7 +528,7 @@
     "concept_slug": "resp-regulation"
   },
   {
-    "order_index": 75,
+    "order_index": 58,
     "type": "paragraph",
     "level": null,
     "text": "Human beings have a significant ability to maintain and moderate the respiratory rhythm to suit the demands of the body tissues. This is done by the neural system. A specialised centre present in the medulla region of the brain called respiratory rhythm centre is primarily responsible for this regulation. Another centre present in the pons region of the brain called pneumotaxic centre can moderate the functions of the respiratory rhythm centre. Neural signal from this centre can reduce the duration of inspiration and thereby alter the respiratory rate. A chemosensitive area is situated adjacent to the rhythm centre which is highly sensitive to CO2 and hydrogen ions. Increase in these substances can activate this centre, which in turn can signal the rhythm centre to make necessary adjustments in the respiratory process by which these substances can be eliminated. Receptors associated with aortic arch and carotid artery also can recognise changes in CO2 and H+ concentration and send necessary signals to the rhythm centre for remedial actions. The role of oxygen in the regulation of respiratory rhythm is quite insignificant.",
@@ -684,7 +537,7 @@
     "concept_slug": "resp-regulation"
   },
   {
-    "order_index": 76,
+    "order_index": 59,
     "type": "heading",
     "level": 1,
     "text": "Disorders of Respiratory System",
@@ -693,7 +546,7 @@
     "concept_slug": "resp-disorders"
   },
   {
-    "order_index": 77,
+    "order_index": 60,
     "type": "paragraph",
     "level": null,
     "text": "Asthma is a difficulty in breathing causing wheezing due to inflammation of bronchi and bronchioles.",
@@ -702,7 +555,7 @@
     "concept_slug": "resp-disorders"
   },
   {
-    "order_index": 78,
+    "order_index": 61,
     "type": "paragraph",
     "level": null,
     "text": "Emphysema is a chronic disorder in which alveolar walls are damaged due to which respiratory surface is decreased. One of the major causes of this is cigarette smoking.",
@@ -711,7 +564,7 @@
     "concept_slug": "resp-disorders"
   },
   {
-    "order_index": 79,
+    "order_index": 62,
     "type": "paragraph",
     "level": null,
     "text": "Occupational Respiratory Disorders: In certain industries, especially those involving grinding or stone-breaking, so much dust is produced that the defense mechanism of the body cannot fully cope with the situation. Long exposure can give rise to inflammation leading to fibrosis (proliferation of fibrous tissues) and thus causing serious lung damage. Workers in such industries should wear protective masks.",
@@ -720,7 +573,7 @@
     "concept_slug": "resp-disorders"
   },
   {
-    "order_index": 80,
+    "order_index": 63,
     "type": "heading",
     "level": 1,
     "text": "Summary",
@@ -729,7 +582,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 81,
+    "order_index": 64,
     "type": "paragraph",
     "level": null,
     "text": "Cells utilise oxygen for metabolism and produce energy along with substances like carbon dioxide which is harmful. Animals have evolved different mechanisms for the transport of oxygen to the cells and for the removal of carbon dioxide from there. We have a well developed respiratory system comprising two lungs and associated air passages to perform this function.",
@@ -738,7 +591,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 82,
+    "order_index": 65,
     "type": "paragraph",
     "level": null,
     "text": "The first step in respiration is breathing by which atmospheric air is taken in (inspiration) and the alveolar air is released out (expiration). Exchange of O2 and CO2 between deoxygenated blood and alveoli, transport of these gases throughout the body by blood, exchange of O2 and CO2 between the oxygenated blood and tissues and utilisation of O2 by the cells (cellular respiration) are the other steps involved.",
@@ -747,7 +600,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 83,
+    "order_index": 66,
     "type": "paragraph",
     "level": null,
     "text": "Inspiration and expiration are carried out by creating pressure gradients between the atmosphere and the alveoli with the help of specialised muscles – intercostals and diaphragm. Volumes of air involved in these activities can be estimated with the help of spirometer and are of clinical significance.",
@@ -756,7 +609,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 84,
+    "order_index": 67,
     "type": "paragraph",
     "level": null,
     "text": "Exchange of O2 and CO2 at the alveoli and tissues occur by diffusion. Rate of diffusion is dependent on the partial pressure gradients of O2 (pO2) and CO2 (pCO2), their solubility as well as the thickness of the diffusion surface. These factors in our body facilitate diffusion of O2 from the alveoli to the deoxygenated blood as well as from the oxygenated blood to the tissues. The factors are favourable for the diffusion of CO2 in the opposite direction, i.e., from tissues to alveoli.",
@@ -765,7 +618,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 85,
+    "order_index": 68,
     "type": "paragraph",
     "level": null,
     "text": "Oxygen is transported mainly as oxyhaemoglobin. In the alveoli where pO2 is higher, O2 gets bound to haemoglobin which is easily dissociated at the tissues where pO2 is low and pCO2 and H+ concentration are high. Nearly 70 per cent of carbon dioxide is transported as bicarbonate (HCO3",
@@ -774,7 +627,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 86,
+    "order_index": 69,
     "type": "paragraph",
     "level": null,
     "text": "–) with the help of the enzyme carbonic anhydrase. 20-25 per cent of carbon dioxide is carried by haemoglobin as carbamino-haemoglobin. In the tissues where pCO2 is high, it gets bound to blood whereas in the alveoli where pCO2 is low and pO2 is high, it gets removed from the blood.",
@@ -783,7 +636,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 87,
+    "order_index": 70,
     "type": "paragraph",
     "level": null,
     "text": "Respiratory rhythm is maintained by the respiratory centre in the medulla region of brain. A pneumotaxic centre in the pons region of the brain and a chemosensitive area in the medulla can alter respiratory mechanism.",
@@ -792,7 +645,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 88,
+    "order_index": 71,
     "type": "heading",
     "level": 1,
     "text": "Exercises",
@@ -801,7 +654,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 89,
+    "order_index": 72,
     "type": "paragraph",
     "level": null,
     "text": "1. Define vital capacity. What is its significance? 2. State the volume of air remaining in the lungs after a normal breathing.",
@@ -810,7 +663,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 90,
+    "order_index": 73,
     "type": "paragraph",
     "level": null,
     "text": "3. Diffusion of gases occurs in the alveolar region only and not in the other parts of respiratory system. Why? 4. What are the major transport mechanisms for CO2? Explain.",
@@ -819,7 +672,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 91,
+    "order_index": 74,
     "type": "paragraph",
     "level": null,
     "text": "5. What will be the pO2 and pCO2 in the atmospheric air compared to those in the alveolar air ?",
@@ -828,7 +681,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 92,
+    "order_index": 75,
     "type": "paragraph",
     "level": null,
     "text": "(i) pO2 lesser, pCO2 higher",
@@ -837,7 +690,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 93,
+    "order_index": 76,
     "type": "paragraph",
     "level": null,
     "text": "(ii) pO2 higher, pCO2 lesser",
@@ -846,7 +699,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 94,
+    "order_index": 77,
     "type": "paragraph",
     "level": null,
     "text": "(iii) pO2 higher, pCO2 higher",
@@ -855,7 +708,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 95,
+    "order_index": 78,
     "type": "paragraph",
     "level": null,
     "text": "(iv) pO2 lesser, pCO2 lesser 6. Explain the process of inspiration under normal conditions.",
@@ -864,7 +717,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 96,
+    "order_index": 79,
     "type": "paragraph",
     "level": null,
     "text": "7. How is respiration regulated? 8. What is the effect of pCO2 on oxygen transport?",
@@ -873,7 +726,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 97,
+    "order_index": 80,
     "type": "paragraph",
     "level": null,
     "text": "9. What happens to the respiratory process in a man going up a hill? 10. What is the site of gaseous exchange in an insect?",
@@ -882,7 +735,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 98,
+    "order_index": 81,
     "type": "paragraph",
     "level": null,
     "text": "11. Define oxygen dissociation curve. Can you suggest any reason for its sigmoidal pattern?",
@@ -891,7 +744,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 99,
+    "order_index": 82,
     "type": "paragraph",
     "level": null,
     "text": "12. Have you heard about hypoxia? Try to gather information about it, and discuss with your friends. 13. Distinguish between (a) IRV and ERV (b) Inspiratory capacity and Expiratory capacity. (c) Vital capacity and Total lung capacity.",
@@ -900,7 +753,7 @@
     "concept_slug": null
   },
   {
-    "order_index": 100,
+    "order_index": 83,
     "type": "paragraph",
     "level": null,
     "text": "14. What is Tidal volume? Find out the Tidal volume (approximate value) for a healthy human in an hour.",

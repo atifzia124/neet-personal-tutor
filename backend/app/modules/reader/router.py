@@ -25,6 +25,19 @@ from app.shared.deps import CurrentUser, get_current_student, get_session
 
 router = APIRouter(prefix="/books", tags=["reader"])
 
+# Chapter slug -> served NCERT PDF (frontend/public/book-pdfs). The reader shows
+# the real page; the extracted blocks stay behind the scenes for tutor/search.
+PDF_BY_SLUG = {
+    "biotechnology-principles-and-processes": "/book-pdfs/ch09.pdf",
+    "biotechnology-and-its-applications": "/book-pdfs/ch10.pdf",
+    "breathing-and-exchange-of-gases": "/book-pdfs/ch14.pdf",
+    "body-fluids-and-circulation": "/book-pdfs/ch15.pdf",
+    "excretory-products-and-their-elimination": "/book-pdfs/ch16.pdf",
+    "locomotion-and-movement": "/book-pdfs/ch17.pdf",
+    "neural-control-and-coordination": "/book-pdfs/ch18.pdf",
+    "chemical-coordination-and-integration": "/book-pdfs/ch19.pdf",
+}
+
 
 # ------------------------------------------------------------------ schemas
 class ChapterCard(BaseModel):
@@ -52,6 +65,7 @@ class BlockOut(BaseModel):
     page: int | None
     section_ref: str | None
     concept_id: UUID | None
+    image: str | None = None
 
 
 class ContentOut(BaseModel):
@@ -189,11 +203,13 @@ async def chapter_content(
         chapter={
             "id": str(chapter.id), "title": chapter.title,
             "ncert_class": chapter.ncert_class.value, "chapter_number": chapter.chapter_number,
+            "pdf_url": PDF_BY_SLUG.get(chapter.slug),
         },
         blocks=[
             BlockOut(
                 id=b.id, order_index=b.order_index, type=b.block_type, level=b.level,
                 text=b.text, page=b.page, section_ref=b.section_ref, concept_id=b.concept_id,
+                image=(b.meta or {}).get("image"),
             )
             for b in blocks
         ],
