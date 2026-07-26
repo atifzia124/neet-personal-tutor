@@ -36,6 +36,21 @@ _DIFFICULTY_LADDER = [
     (1.01, Difficulty.neet_level),
 ]
 
+# Bloom's taxonomy ordered low->high. NEET increasingly tests the upper tiers
+# (apply/analyse), so as mastery rises we escalate COGNITIVELY, not just in raw
+# difficulty - a student can grind 1,000 recall MCQs and still miss the analysis
+# questions that decide rank. (panel A4)
+_BLOOM_ORDER = ["remember", "understand", "apply", "analyze", "evaluate", "create"]
+
+# Mastery band -> the highest Bloom tier we prefer to serve. Below the band we
+# consolidate lower-order understanding first; above it we push higher-order.
+_BLOOM_LADDER = [
+    (0.35, "understand"),   # still building: recall + comprehension
+    (0.60, "apply"),        # working grasp: apply it
+    (0.80, "analyze"),      # strong: analyse/discriminate
+    (1.01, "evaluate"),     # mastered: evaluate/synthesise
+]
+
 GUESS_TIME_FRACTION = 0.30  # answered in <30% of expected time -> guess suspect
 
 
@@ -48,6 +63,21 @@ def target_difficulty(mastery: float) -> Difficulty:
         if mastery < threshold:
             return diff
     return Difficulty.neet_level
+
+
+def target_bloom_ceiling(mastery: float) -> str:
+    """Highest Bloom tier to prefer at this mastery level (panel A4)."""
+    for threshold, tier in _BLOOM_LADDER:
+        if mastery < threshold:
+            return tier
+    return "evaluate"
+
+
+def _bloom_allowed(mastery: float) -> set[str]:
+    """Bloom levels appropriate at this mastery (everything up to the ceiling)."""
+    ceiling = target_bloom_ceiling(mastery)
+    idx = _BLOOM_ORDER.index(ceiling)
+    return set(_BLOOM_ORDER[: idx + 1])
 
 
 class AssessmentService:
@@ -79,10 +109,19 @@ class AssessmentService:
                     )
                 )
             ).scalar_one_or_none()
-            difficulty = target_difficulty(float(mastery) if mastery is not None else 0.0)
+            mastery_val = float(mastery) if mastery is not None else 0.0
+            difficulty = target_difficulty(mastery_val)
+            bloom_allowed = _bloom_allowed(mastery_val)
 
-            # Try target difficulty first, then relax.
-            for diff_filter in ([difficulty], None):
+            # Progressive relaxation: first the ideal (target difficulty AND
+            # cognitively-appropriate Bloom tier), then difficulty-only, then any
+            # unseen question. Escalating Bloom with mastery is the point (A4).
+            filters: list[tuple[list[Difficulty] | None, set[str] | None]] = [
+                ([difficulty], bloom_allowed),
+                ([difficulty], None),
+                (None, None),
+            ]
+            for diff_filter, bloom_filter in filters:
                 stmt = (
                     select(Question)
                     .where(
@@ -97,11 +136,21 @@ class AssessmentService:
                 )
                 if diff_filter is not None:
                     stmt = stmt.where(Question.difficulty.in_(diff_filter))
+                if bloom_filter is not None:
+                    # Bloom tags are free-text; match case-insensitively and only
+                    # constrain when questions actually carry a tag.
+                    stmt = stmt.where(
+                        func.lower(Question.bloom_level).in_(bloom_filter)
+                    )
                 question = (await self._session.execute(stmt)).scalar_one_or_none()
                 if question is not None:
                     question.times_served += 1
                     return question
         return None
+
+    # How many of the weakest concepts to rotate between within a session. Wide
+    # enough to interleave, narrow enough to stay on the student's weak areas.
+    _INTERLEAVE_WINDOW = 4
 
     async def _candidate_concepts(
         self, practice: PracticeSession, student_id: uuid.UUID
@@ -130,7 +179,19 @@ class AssessmentService:
         ).all()
         mastery_map = {cid: float(score) for cid, score in mastery_rows}
         ids.sort(key=lambda cid: mastery_map.get(cid, 0.0))
-        return ids
+
+        # Interleaving (panel A3): blocked practice (all of one concept, then all
+        # of the next) feels easier but retains worse than mixing concepts within
+        # a session (Rohrer & Bjork). We rotate the weakest window by how many
+        # questions the student has already attempted here, so consecutive
+        # questions hop between weak concepts instead of draining one at a time.
+        window = ids[: self._INTERLEAVE_WINDOW]
+        rest = ids[self._INTERLEAVE_WINDOW :]
+        if len(window) > 1:
+            answered = practice.question_count
+            offset = answered % len(window)
+            window = window[offset:] + window[:offset]
+        return window + rest
 
     # --------------------------------------------------------------- evaluate
     async def evaluate_attempt(
@@ -284,3 +345,66 @@ class AssessmentService:
         practice.completed_at = _now()
         await self._session.flush()
         return practice
+
+    # ------------------------------------------------------------- diagnostic
+    async def diagnostic_questions(
+        self, *, subject_id: uuid.UUID | None, limit: int
+    ) -> list[Question]:
+        """Pick a breadth-first placement set: one question from each of up to
+        `limit` DISTINCT concepts, spread across chapters (panel B5).
+
+        This seeds the student model on day one so the very first plan and score
+        estimate aren't cold-started - the difference between a 'personalized'
+        tutor that is, and one that only claims to be.
+        """
+        concept_stmt = select(Concept.id, Concept.chapter_id).where(
+            Concept.deleted_at.is_(None)
+        )
+        if subject_id is not None:
+            concept_stmt = concept_stmt.join(
+                Chapter, Chapter.id == Concept.chapter_id
+            ).where(Chapter.subject_id == subject_id)
+        concept_stmt = concept_stmt.order_by(Chapter.display_order, Concept.display_order)
+        rows = (await self._session.execute(concept_stmt)).all()
+        if not rows:
+            return []
+
+        # Round-robin across chapters so the diagnostic samples breadth, not one
+        # chapter in depth.
+        by_chapter: dict[uuid.UUID, list[uuid.UUID]] = {}
+        for concept_id, chapter_id in rows:
+            by_chapter.setdefault(chapter_id, []).append(concept_id)
+        ordered_concepts: list[uuid.UUID] = []
+        idx = 0
+        while len(ordered_concepts) < len(rows):
+            for chapter_concepts in by_chapter.values():
+                if idx < len(chapter_concepts):
+                    ordered_concepts.append(chapter_concepts[idx])
+            idx += 1
+
+        questions: list[Question] = []
+        seen_concepts: set[uuid.UUID] = set()
+        for concept_id in ordered_concepts:
+            if len(questions) >= limit or concept_id in seen_concepts:
+                continue
+            # Prefer medium difficulty for a fair placement signal.
+            for diff_filter in ([Difficulty.medium], None):
+                stmt = (
+                    select(Question)
+                    .where(
+                        Question.concept_id == concept_id,
+                        Question.status == QuestionStatus.approved,
+                        Question.deleted_at.is_(None),
+                    )
+                    .options(selectinload(Question.options))
+                    .order_by(func.random())
+                    .limit(1)
+                )
+                if diff_filter is not None:
+                    stmt = stmt.where(Question.difficulty.in_(diff_filter))
+                q = (await self._session.execute(stmt)).scalar_one_or_none()
+                if q is not None:
+                    questions.append(q)
+                    seen_concepts.add(concept_id)
+                    break
+        return questions

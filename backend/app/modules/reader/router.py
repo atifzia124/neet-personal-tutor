@@ -14,6 +14,7 @@ from sqlalchemy import delete, func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.errors import NotFoundError
+from app.db.biology_catalogue import ALL_CHAPTERS
 from app.db.models import (
     Annotation,
     Chapter,
@@ -26,17 +27,12 @@ from app.shared.deps import CurrentUser, get_current_student, get_session
 router = APIRouter(prefix="/books", tags=["reader"])
 
 # Chapter slug -> served NCERT PDF (frontend/public/book-pdfs). The reader shows
-# the real page; the extracted blocks stay behind the scenes for tutor/search.
-PDF_BY_SLUG = {
-    "biotechnology-principles-and-processes": "/book-pdfs/ch09.pdf",
-    "biotechnology-and-its-applications": "/book-pdfs/ch10.pdf",
-    "breathing-and-exchange-of-gases": "/book-pdfs/ch14.pdf",
-    "body-fluids-and-circulation": "/book-pdfs/ch15.pdf",
-    "excretory-products-and-their-elimination": "/book-pdfs/ch16.pdf",
-    "locomotion-and-movement": "/book-pdfs/ch17.pdf",
-    "neural-control-and-coordination": "/book-pdfs/ch18.pdf",
-    "chemical-coordination-and-integration": "/book-pdfs/ch19.pdf",
-}
+# the real page; the extracted blocks stay behind the scenes, driving in-book
+# search, the page→concept mapping and the tutor's grounding.
+#
+# Derived from the catalogue rather than hand-listed, so adding a chapter is a
+# catalogue entry plus dropping its PDF in the folder.
+PDF_BY_SLUG = {c.slug: f"/book-pdfs/{c.file_key}.pdf" for c in ALL_CHAPTERS}
 
 
 # ------------------------------------------------------------------ schemas
@@ -65,7 +61,6 @@ class BlockOut(BaseModel):
     page: int | None
     section_ref: str | None
     concept_id: UUID | None
-    image: str | None = None
 
 
 class ContentOut(BaseModel):
@@ -209,7 +204,6 @@ async def chapter_content(
             BlockOut(
                 id=b.id, order_index=b.order_index, type=b.block_type, level=b.level,
                 text=b.text, page=b.page, section_ref=b.section_ref, concept_id=b.concept_id,
-                image=(b.meta or {}).get("image"),
             )
             for b in blocks
         ],

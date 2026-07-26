@@ -41,12 +41,13 @@ function Revision() {
   return (
     <div className="space-y-6 animate-fade-up">
       <PageHeader
+        eyebrow="Practise"
         title="Revision"
         subtitle={`Spaced repetition schedules each concept for the right moment. ${dueNow.length} due now.`}
       />
       {items.length === 0 && (
         <EmptyState
-          icon="🔁"
+          icon="refresh"
           title="Nothing scheduled yet"
           message="Practice some concepts and they'll enter your revision cycle automatically."
           action={

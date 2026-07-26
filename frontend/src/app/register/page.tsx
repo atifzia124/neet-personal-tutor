@@ -33,7 +33,7 @@ export default function RegisterPage() {
         };
         if (form.grade) body.grade = Number(form.grade);
         const user = await registerStudent(body);
-        router.push(user.onboarding_completed === false ? "/onboarding" : "/dashboard");
+        router.push(user.onboarding_completed === false ? "/onboarding" : "/today");
       } else {
         const body: any = {
           email: form.email, password: form.password, full_name: form.full_name,

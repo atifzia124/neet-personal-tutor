@@ -10,6 +10,7 @@ venv/
 
 # Local SQLite dev databases (created by run_dev.sh / seed)
 *.db
+*.db-journal
 
 # Eval run reports (keep the harness + datasets, not the outputs)
 eval/reports/
@@ -17,3 +18,6 @@ eval/reports/
 # Environment
 .env
 .env*
+# macOS / build junk
+.DS_Store
+build/

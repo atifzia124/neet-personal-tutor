@@ -30,13 +30,30 @@ class StudentContext:
     overall_accuracy: float | None = None
     conversation_summary: str | None = None
     # The student's most frequent misconception on this concept, so the tutor can
-    # pre-empt it ("you've mixed this up before — here's the distinction").
+    # pre-empt it ("you've mixed this up before - here's the distinction").
     top_misconception: str | None = None
+    # Teaching stance: "socratic" (default, guide-first) or "direct" (student asked
+    # to just be told). Resolved by the caller from the student's message. (panel A1)
+    mode: str = "socratic"
 
 
 @dataclass(slots=True)
 class TutorReply:
     content: str
+    citations: list[Citation] = field(default_factory=list)
+    token_usage: dict | None = None
+
+
+@dataclass(slots=True)
+class FreeRecallGrade:
+    """Result of grading a student's written free-recall answer (panel A2)."""
+
+    coverage: float                 # 0..1 fraction of key points correctly recalled
+    quality: int                    # 0..5 SM-2 style recall quality
+    recalled: list[str] = field(default_factory=list)
+    missed: list[str] = field(default_factory=list)
+    misconceptions: list[str] = field(default_factory=list)
+    feedback: str = ""
     citations: list[Citation] = field(default_factory=list)
     token_usage: dict | None = None
 
@@ -75,3 +92,11 @@ class AIProvider(Protocol):
         concept_id: str,
         difficulty: str,
     ) -> GeneratedQuestion: ...
+
+    async def grade_free_recall(
+        self,
+        session: AsyncSession,
+        *,
+        concept_id: str,
+        student_answer: str,
+    ) -> FreeRecallGrade: ...

@@ -150,8 +150,7 @@
     "text": "Figure 18.1 Structure of a neuron",
     "section_ref": "18.3",
     "page": 2,
-    "concept_slug": "neuro-neuron",
-    "image": "/book-figures/ch18/ch18_figure_18_1.png"
+    "concept_slug": "neuro-neuron"
   },
   {
     "order_index": 17,
@@ -295,8 +294,7 @@
     "text": "Figure 18.2 Diagrammatic representation of impulse conduction through an axon",
     "section_ref": "18.3",
     "page": 3,
-    "concept_slug": "neuro-neuron",
-    "image": "/book-figures/ch18/ch18_figure_18_2.png"
+    "concept_slug": "neuro-neuron"
   },
   {
     "order_index": 33,
@@ -359,8 +357,7 @@
     "text": "Figure 18.3 Diagram showing axon terminal and synapse",
     "section_ref": "18.3.2",
     "page": 4,
-    "concept_slug": "neuro-synapse",
-    "image": "/book-figures/ch18/ch18_figure_18_3.png"
+    "concept_slug": "neuro-synapse"
   },
   {
     "order_index": 40,
@@ -396,8 +393,7 @@
     "text": "Figure 18.4 Diagram showing sagital section of the human brain",
     "section_ref": "18.3.2",
     "page": 5,
-    "concept_slug": "neuro-synapse",
-    "image": "/book-figures/ch18/ch18_figure_18_4.png"
+    "concept_slug": "neuro-synapse"
   },
   {
     "order_index": 44,

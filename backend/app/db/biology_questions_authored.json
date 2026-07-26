@@ -1,0 +1,446 @@
+{
+  "the-living-world": {
+    "c11ch01-diversity-in-the-living-world": [
+      {
+        "difficulty": "easy",
+        "stem": "The system of providing a name with two components — Generic name and specific epithet — was given by",
+        "options": [
+          ["Carolus Linnaeus", true, null, null],
+          ["Robert Hooke", false, "Hooke coined the term 'cell'; he had no role in nomenclature.", null],
+          ["Ernst Mayr", false, "Mayr is known for the biological species concept, not binomial nomenclature.", null],
+          ["Charles Darwin", false, "Darwin proposed natural selection, not the naming system.", null]
+        ],
+        "explanation": "Binomial nomenclature, in which every scientific name has two components (Generic name and specific epithet), was given by Carolus Linnaeus and is now accepted universally.",
+        "common_mistakes": null
+      },
+      {
+        "difficulty": "medium",
+        "stem": "In the scientific name Mangifera indica, the word 'indica' represents the",
+        "options": [
+          ["Specific epithet", true, null, null],
+          ["Generic name", false, "Mangifera is the generic name; it is written first and begins with a capital letter.", null],
+          ["Family", false, "Family is a higher taxonomic category and is not part of a binomial name.", null],
+          ["Order", false, "Order is a higher category and never appears in a binomial name.", null]
+        ],
+        "explanation": "In a binomial name the first word is the genus and the second is the specific epithet. In Mangifera indica, Mangifera is the genus and indica the specific epithet.",
+        "common_mistakes": null
+      },
+      {
+        "difficulty": "medium",
+        "stem": "Which of the following is the correct way to write a scientific name in printed text?",
+        "options": [
+          ["Mangifera indica, printed in italics", true, null, null],
+          ["mangifera Indica, printed in italics", false, "The genus takes the capital letter and the specific epithet stays in lower case — this reverses both.", null],
+          ["Mangifera indica, printed in bold upright type", false, "Biological names are printed in italics, not bold upright.", null],
+          ["MANGIFERA INDICA, printed in capitals", false, "Names are not written entirely in capitals.", null]
+        ],
+        "explanation": "Biological names are in Latin and printed in italics. The first word (genus) starts with a capital letter, the specific epithet with a small letter. When handwritten, both words are separately underlined.",
+        "common_mistakes": "Forgetting that the two words are underlined separately when handwritten."
+      }
+    ],
+    "c11ch01-taxonomic-categories": [
+      {
+        "difficulty": "medium",
+        "stem": "Arrange the following taxonomic categories in ascending order (lowest to highest): Class, Species, Kingdom, Family, Genus, Order, Phylum",
+        "options": [
+          ["Species → Genus → Family → Order → Class → Phylum → Kingdom", true, null, null],
+          ["Species → Family → Genus → Order → Class → Phylum → Kingdom", false, "Genus sits immediately above species; family is above genus.", null],
+          ["Kingdom → Phylum → Class → Order → Family → Genus → Species", false, "This is descending order, not ascending.", null],
+          ["Species → Genus → Order → Family → Class → Phylum → Kingdom", false, "Family comes before order, not after it.", null]
+        ],
+        "explanation": "The taxonomic hierarchy in ascending order is Species, Genus, Family, Order, Class, Phylum (or Division in plants) and Kingdom. Each category represents a rank, and as we go higher the number of common characters decreases.",
+        "common_mistakes": "Swapping Family and Order — Family is the lower of the two."
+      }
+    ],
+    "c11ch01-species": [
+      {
+        "difficulty": "medium",
+        "stem": "Panthera leo, Panthera tigris and Panthera pardus are best described as",
+        "options": [
+          ["Three different species of the same genus", true, null, null],
+          ["Three different genera of the same family", false, "They share the generic name Panthera, so they belong to one genus.", null],
+          ["Three varieties of a single species", false, "Distinct morphological differences make them separate species, not varieties.", null],
+          ["Three different families of the same order", false, "All three belong to the single family Felidae.", null]
+        ],
+        "explanation": "Each genus may have one or more specific epithets representing different organisms with morphological similarities. Panthera leo (lion), P. tigris (tiger) and P. pardus (leopard) are distinct species grouped in the genus Panthera.",
+        "common_mistakes": null
+      }
+    ],
+    "c11ch01-genus": [
+      {
+        "difficulty": "easy",
+        "stem": "Potato and brinjal are two different species that belong to the same",
+        "options": [
+          ["Genus Solanum", true, null, null],
+          ["Genus Petunia", false, "Petunia is a different genus, though it belongs to the same family.", null],
+          ["Species tuberosum", false, "tuberosum is the specific epithet of potato only; brinjal is melongena.", null],
+          ["Genus Datura", false, "Datura is a separate genus within the family Solanaceae.", null]
+        ],
+        "explanation": "A genus is an aggregate of closely related species. Potato (Solanum tuberosum) and brinjal (Solanum melongena) are different species of the genus Solanum.",
+        "common_mistakes": null
+      }
+    ],
+    "c11ch01-family": [
+      {
+        "difficulty": "medium",
+        "stem": "The genera Solanum, Petunia and Datura are placed together in the family",
+        "options": [
+          ["Solanaceae", true, null, null],
+          ["Felidae", false, "Felidae is an animal family containing Panthera and Felis.", null],
+          ["Canidae", false, "Canidae is the dog family, an animal family.", null],
+          ["Poaceae", false, "Poaceae is the grass family and contains none of these genera.", null]
+        ],
+        "explanation": "Family has a group of related genera with fewer similarities than genus and species. Among plants, the three genera Solanum, Petunia and Datura are placed in the family Solanaceae, characterised on both vegetative and reproductive features.",
+        "common_mistakes": null
+      },
+      {
+        "difficulty": "medium",
+        "stem": "Cats and dogs are placed in two different families. These are, respectively,",
+        "options": [
+          ["Felidae and Canidae", true, null, null],
+          ["Canidae and Felidae", false, "The order is reversed — Felidae is the cat family.", null],
+          ["Felidae and Carnivora", false, "Carnivora is an order, not a family.", null],
+          ["Mammalia and Canidae", false, "Mammalia is a class, not a family.", null]
+        ],
+        "explanation": "Observing a cat and a dog reveals both similarities and differences; they are separated into the families Felidae and Canidae respectively, though both lie within the order Carnivora.",
+        "common_mistakes": null
+      }
+    ],
+    "c11ch01-order": [
+      {
+        "difficulty": "medium",
+        "stem": "The families Felidae and Canidae are included in the order",
+        "options": [
+          ["Carnivora", true, null, null],
+          ["Primata", false, "Primata includes monkey, gorilla and gibbon.", null],
+          ["Mammalia", false, "Mammalia is a class, one rank above order.", null],
+          ["Chordata", false, "Chordata is a phylum, well above the order rank.", null]
+        ],
+        "explanation": "Order, being a higher category, is the assemblage of families which exhibit a few similar characters. The families Felidae and Canidae are included in the order Carnivora.",
+        "common_mistakes": "Confusing the order Carnivora with the class Mammalia."
+      }
+    ],
+    "c11ch01-class": [
+      {
+        "difficulty": "medium",
+        "stem": "The orders Primata and Carnivora are both placed in the class",
+        "options": [
+          ["Mammalia", true, null, null],
+          ["Chordata", false, "Chordata is the phylum that contains the class Mammalia.", null],
+          ["Animalia", false, "Animalia is the kingdom, the highest category here.", null],
+          ["Felidae", false, "Felidae is a family, far below the class rank.", null]
+        ],
+        "explanation": "Class includes related orders. The order Primata, comprising monkey, gorilla and gibbon, and the order Carnivora, comprising tiger, cat and dog, are placed in the class Mammalia.",
+        "common_mistakes": null
+      }
+    ],
+    "c11ch01-phylum": [
+      {
+        "difficulty": "medium",
+        "stem": "Fishes, amphibians, reptiles, birds and mammals are grouped into the phylum Chordata on the basis of shared features such as",
+        "options": [
+          ["Presence of a notochord and dorsal hollow neural system", true, null, null],
+          ["Presence of a cell wall and chloroplasts", false, "These are plant features and are absent in all chordates.", null],
+          ["Presence of hair and mammary glands", false, "These characterise the class Mammalia only, not the whole phylum.", null],
+          ["Presence of feathers and a beak", false, "These characterise birds only, a single class within Chordata.", null]
+        ],
+        "explanation": "Classes comprising animals like fishes, amphibians, reptiles, birds and mammals are assigned to the phylum Chordata, which is characterised by the presence of a notochord and a dorsal hollow neural system. In plants the equivalent category is called Division.",
+        "common_mistakes": "Forgetting that plants use 'Division' where animals use 'Phylum'."
+      }
+    ],
+    "c11ch01-kingdom": [
+      {
+        "difficulty": "easy",
+        "stem": "All animals belonging to the various phyla are assigned to the highest category called",
+        "options": [
+          ["Kingdom Animalia", true, null, null],
+          ["Phylum Chordata", false, "Chordata is only one of several phyla within Animalia.", null],
+          ["Kingdom Plantae", false, "Plantae is the kingdom of all plants.", null],
+          ["Class Mammalia", false, "Mammalia is a class, several ranks below kingdom.", null]
+        ],
+        "explanation": "All animals belonging to various phyla are assigned to the highest category Kingdom Animalia. The Kingdom Plantae is distinct and comprises all plants from various divisions.",
+        "common_mistakes": null
+      }
+    ]
+  },
+  "cell-unit-of-life": {
+    "c11ch08-cell-theory": [
+      {
+        "difficulty": "medium",
+        "stem": "The cell theory as formulated by Schleiden and Schwann could not explain",
+        "options": [
+          ["How new cells are formed", true, null, null],
+          ["That plants are made of cells", false, "Schleiden established this for plants in 1838.", null],
+          ["That animals are made of cells", false, "Schwann established this for animals in 1839.", null],
+          ["That cells have a plasma membrane", false, "Schwann reported the thin outer layer now called the plasma membrane.", null]
+        ],
+        "explanation": "Schleiden and Schwann together formulated the cell theory, but it did not explain how new cells were formed. Rudolf Virchow (1855) first explained that cells divide and new cells are formed from pre-existing cells (Omnis cellula-e-cellula).",
+        "common_mistakes": null
+      },
+      {
+        "difficulty": "easy",
+        "stem": "The statement 'Omnis cellula-e-cellula' — that new cells arise from pre-existing cells — was given by",
+        "options": [
+          ["Rudolf Virchow", true, null, null],
+          ["Matthias Schleiden", false, "Schleiden studied plants and concluded they are composed of cells.", null],
+          ["Theodore Schwann", false, "Schwann worked on animal cells and the plasma membrane.", null],
+          ["Robert Brown", false, "Brown discovered the nucleus.", null]
+        ],
+        "explanation": "Rudolf Virchow (1855) first explained that cells divide and new cells are formed from pre-existing cells, modifying the hypothesis of Schleiden and Schwann to give cell theory its final shape.",
+        "common_mistakes": null
+      }
+    ],
+    "c11ch08-prokaryotic-cells": [
+      {
+        "difficulty": "medium",
+        "stem": "Which of the following is NOT represented by a prokaryotic cell?",
+        "options": [
+          ["Yeast", true, null, null],
+          ["Bacteria", false, "Bacteria are the classic example of prokaryotic cells.", null],
+          ["Blue-green algae", false, "Blue-green algae (cyanobacteria) are prokaryotes.", null],
+          ["Mycoplasma", false, "Mycoplasma and PPLO are prokaryotes, notable for lacking a cell wall.", null]
+        ],
+        "explanation": "Prokaryotic cells are represented by bacteria, blue-green algae, mycoplasma and PPLO. Yeast is a fungus and therefore a eukaryote, with a true membrane-bound nucleus.",
+        "common_mistakes": "Assuming all microscopic organisms are prokaryotic."
+      },
+      {
+        "difficulty": "medium",
+        "stem": "All prokaryotes possess a cell wall surrounding the cell membrane, EXCEPT",
+        "options": [
+          ["Mycoplasma", true, null, null],
+          ["Bacillus", false, "Bacillus is a rod-shaped bacterium with a normal cell wall.", null],
+          ["Vibrio", false, "Vibrio is a comma-shaped bacterium and has a cell wall.", null],
+          ["Spirillum", false, "Spirillum is a spiral bacterium and has a cell wall.", null]
+        ],
+        "explanation": "All prokaryotes have a cell wall surrounding the cell membrane except in mycoplasma. The four basic shapes of bacteria are bacillus (rod-like), coccus (spherical), vibrio (comma-shaped) and spirillum (spiral).",
+        "common_mistakes": null
+      },
+      {
+        "difficulty": "medium",
+        "stem": "In a prokaryotic cell, the genetic material is naked and not enveloped by a nuclear membrane. This region is called the",
+        "options": [
+          ["Nucleoid", true, null, null],
+          ["Nucleolus", false, "The nucleolus is a structure inside the eukaryotic nucleus.", null],
+          ["Mesosome", false, "The mesosome is formed by infoldings of the plasma membrane.", null],
+          ["Plasmid", false, "Plasmids are small circular DNA molecules additional to the genomic DNA.", null]
+        ],
+        "explanation": "In prokaryotes there is no well-defined nucleus; the genetic material is basically naked and lies in a region called the nucleoid. Many bacteria additionally carry small circular DNA molecules called plasmids.",
+        "common_mistakes": "Confusing the nucleoid (region) with the plasmid (extra circular DNA)."
+      }
+    ],
+    "c11ch08-eukaryotic-cells": [
+      {
+        "difficulty": "medium",
+        "stem": "The ribosomes of the prokaryotic cell and those of the eukaryotic cytoplasm are, respectively,",
+        "options": [
+          ["70S and 80S", true, null, null],
+          ["80S and 70S", false, "This reverses the two — prokaryotic ribosomes are the smaller 70S.", null],
+          ["70S and 70S", false, "Eukaryotic cytoplasmic ribosomes are 80S, though their organelles carry 70S.", null],
+          ["60S and 40S", false, "60S and 40S are the two subunits of the 80S eukaryotic ribosome, not whole ribosomes.", null]
+        ],
+        "explanation": "The ribosomes of prokaryotes are 70S, unlike the 80S ribosomes of the eukaryotic cytoplasm. Eukaryotic cells are further distinguished by a true membrane-bound nucleus and membrane-bound organelles.",
+        "common_mistakes": null
+      }
+    ],
+    "c11ch08-what-is-a-cell": [
+      {
+        "difficulty": "easy",
+        "stem": "Anything less than a complete structure of a cell does not ensure independent living. This establishes the cell as the",
+        "options": [
+          ["Fundamental structural and functional unit of all living organisms", true, null, null],
+          ["Smallest chemical unit of matter", false, "The smallest chemical units are atoms and molecules, not cells.", null],
+          ["Unit of heredity", false, "The gene, not the cell, is described as the unit of heredity.", null],
+          ["Only unit capable of photosynthesis", false, "Photosynthesis occurs only in cells with chloroplasts, so this is not a defining property of all cells.", null]
+        ],
+        "explanation": "Anything less than a complete structure of a cell does not ensure independent living, so the cell is the fundamental structural and functional unit of all living organisms.",
+        "common_mistakes": null
+      }
+    ]
+  },
+  "molecular-basis-of-inheritance": {
+    "c12ch05-the-search-for-genetic-material": [
+      {
+        "difficulty": "medium",
+        "stem": "In Griffith's experiment, the transformation of R strain bacteria into S strain was best explained by",
+        "options": [
+          ["Transfer of a 'transforming principle' from heat-killed S bacteria", true, null, null],
+          ["Mutation of R bacteria caused by heat", false, "The S bacteria were heat-killed; the R bacteria were not exposed to a mutagenic heat treatment.", null],
+          ["Direct multiplication of the heat-killed S bacteria", false, "The heat-killed S bacteria were dead and could not multiply.", null],
+          ["Transfer of the polysaccharide capsule alone", false, "The capsule itself is not heritable; the change was passed to progeny.", null]
+        ],
+        "explanation": "Griffith (1928) found that live R strain bacteria injected with heat-killed S strain bacteria killed the mice, and living S bacteria were recovered. He concluded that some 'transforming principle' from the heat-killed S bacteria had transformed the R strain.",
+        "common_mistakes": null
+      },
+      {
+        "difficulty": "hard",
+        "stem": "Avery, MacLeod and McCarty concluded that DNA is the hereditary material because transformation was blocked by",
+        "options": [
+          ["DNase, but not by protease or RNase", true, null, null],
+          ["Protease, but not by DNase", false, "Protease digests protein; if protein were the transforming principle, protease would block it — it did not.", null],
+          ["RNase, but not by DNase", false, "RNase digests RNA, and RNase treatment did not prevent transformation.", null],
+          ["Both protease and RNase, but not by DNase", false, "This is the exact opposite of the observed result.", null]
+        ],
+        "explanation": "Avery, MacLeod and McCarty found that protein-digesting enzymes (proteases) and RNA-digesting enzymes (RNases) did not affect transformation, so the transforming substance was not a protein or RNA. Digestion with DNase did inhibit transformation, suggesting the DNA caused it.",
+        "common_mistakes": null
+      },
+      {
+        "difficulty": "medium",
+        "stem": "In the Hershey–Chase experiment, bacteriophages grown on radioactive sulphur (³⁵S) were used to label",
+        "options": [
+          ["Protein, because DNA does not contain sulphur", true, null, null],
+          ["DNA, because DNA contains sulphur in its bases", false, "DNA contains no sulphur; it is labelled with radioactive phosphorus.", null],
+          ["Both DNA and protein equally", false, "The two labels were used precisely because each marks only one of the two.", null],
+          ["The bacterial cell wall", false, "The label was incorporated into the viruses, not the host cell wall.", null]
+        ],
+        "explanation": "Hershey and Chase grew some viruses on radioactive sulphur and some on radioactive phosphorus. DNA contains phosphorus but not sulphur, while protein contains sulphur but not phosphorus. Only radioactive DNA entered the bacteria, showing DNA is the genetic material.",
+        "common_mistakes": "Mixing up which element labels which macromolecule."
+      }
+    ],
+    "c12ch05-replication": [
+      {
+        "difficulty": "medium",
+        "stem": "The semiconservative nature of DNA replication was experimentally demonstrated in Escherichia coli by",
+        "options": [
+          ["Meselson and Stahl", true, null, null],
+          ["Hershey and Chase", false, "They showed DNA is the genetic material, using bacteriophages.", null],
+          ["Watson and Crick", false, "They proposed the double-helix model and predicted, but did not test, semiconservative replication.", null],
+          ["Griffith", false, "Griffith demonstrated bacterial transformation.", null]
+        ],
+        "explanation": "Matthew Meselson and Franklin Stahl (1958) grew E. coli in a medium containing ¹⁵NH₄Cl and then transferred the cells to a normal ¹⁴N medium, showing that DNA replicates semiconservatively. Taylor and colleagues demonstrated the same in Vicia faba.",
+        "common_mistakes": null
+      },
+      {
+        "difficulty": "hard",
+        "stem": "During DNA replication the lagging strand is synthesised discontinuously because DNA polymerase",
+        "options": [
+          ["Can polymerise only in the 5'→3' direction", true, null, null],
+          ["Can polymerise only in the 3'→5' direction", false, "No known DNA polymerase catalyses 3'→5' polymerisation.", null],
+          ["Cannot use a template strand", false, "DNA polymerase strictly requires a template.", null],
+          ["Works only on circular DNA", false, "Replication is not restricted to circular DNA.", null]
+        ],
+        "explanation": "DNA-dependent DNA polymerases catalyse polymerisation only in the 5'→3' direction. Since the two template strands are antiparallel, replication is continuous on one strand (leading) and discontinuous on the other (lagging), producing fragments later joined by DNA ligase.",
+        "common_mistakes": null
+      }
+    ],
+    "c12ch05-genetic-code": [
+      {
+        "difficulty": "medium",
+        "stem": "Of the 64 codons in the genetic code, the number that code for amino acids is",
+        "options": [
+          ["61", true, null, null],
+          ["64", false, "Three codons act as stop signals and do not code for any amino acid.", null],
+          ["60", false, "There are three, not four, stop codons.", null],
+          ["20", false, "20 is the number of amino acids, not codons.", null]
+        ],
+        "explanation": "The codon is a triplet and 61 codons code for amino acids; 3 codons (UAA, UAG, UGA) do not code for any amino acid and function as stop codons. AUG has dual function — it codes for methionine and also acts as the initiator codon.",
+        "common_mistakes": "Answering 64 by forgetting the three stop codons."
+      },
+      {
+        "difficulty": "medium",
+        "stem": "That some amino acids are coded by more than one codon means the genetic code is",
+        "options": [
+          ["Degenerate", true, null, null],
+          ["Ambiguous", false, "The code is unambiguous — one codon specifies only one amino acid.", null],
+          ["Overlapping", false, "The code is non-overlapping; codons are read in a continuous, comma-less sequence.", null],
+          ["Non-universal", false, "The code is nearly universal, with only a few exceptions such as mitochondrial codons.", null]
+        ],
+        "explanation": "The code is degenerate — some amino acids are coded by more than one codon. It is also unambiguous and specific (one codon codes for only one amino acid), non-overlapping, comma-less and almost universal.",
+        "common_mistakes": "Confusing 'degenerate' (many codons, one amino acid) with 'ambiguous' (one codon, many amino acids)."
+      }
+    ],
+    "c12ch05-translation": [
+      {
+        "difficulty": "medium",
+        "stem": "The adaptor molecule that reads the genetic code on mRNA and carries the corresponding amino acid is",
+        "options": [
+          ["tRNA", true, null, null],
+          ["mRNA", false, "mRNA carries the coded message; it does not act as the adaptor.", null],
+          ["rRNA", false, "rRNA is structural and catalytic within the ribosome.", null],
+          ["DNA polymerase", false, "This is a replication enzyme and has no role in translation.", null]
+        ],
+        "explanation": "Francis Crick postulated the presence of an adaptor molecule that would read the code on one hand and bind to specific amino acids on the other. tRNA, then called sRNA, fills this role: it has an anticodon loop complementary to the codon and an amino acid acceptor end.",
+        "common_mistakes": null
+      }
+    ],
+    "c12ch05-regulation-of-gene-expression": [
+      {
+        "difficulty": "hard",
+        "stem": "In the lac operon, the gene that codes for β-galactosidase is",
+        "options": [
+          ["z", true, null, null],
+          ["y", false, "The y gene codes for permease, which increases membrane permeability to β-galactosides.", null],
+          ["a", false, "The a gene codes for transacetylase.", null],
+          ["i", false, "The i gene codes for the repressor of the operon.", null]
+        ],
+        "explanation": "In the lac operon the z gene codes for β-galactosidase, which hydrolyses lactose into galactose and glucose; y codes for permease and a codes for transacetylase. The i gene codes for the repressor protein.",
+        "common_mistakes": null
+      },
+      {
+        "difficulty": "medium",
+        "stem": "In the lac operon, lactose acts as",
+        "options": [
+          ["An inducer, which switches the operon on", true, null, null],
+          ["A repressor, which switches the operon off", false, "The repressor is a protein product of the i gene, not lactose.", null],
+          ["A corepressor that blocks transcription", false, "Lactose promotes rather than blocks transcription of the operon.", null],
+          ["The promoter of the operon", false, "The promoter is a DNA sequence, not a sugar.", null]
+        ],
+        "explanation": "The lac operon is regulated by its substrate. Lactose acts as the inducer: it binds the repressor, inactivating it, so that RNA polymerase can transcribe the operon. This is negative regulation, described by Jacob and Monod.",
+        "common_mistakes": null
+      }
+    ],
+    "c12ch05-human-genome-project": [
+      {
+        "difficulty": "medium",
+        "stem": "According to the Human Genome Project, the human genome contains approximately",
+        "options": [
+          ["3164.7 million base pairs", true, null, null],
+          ["3164.7 million genes", false, "This is the number of base pairs; the gene count is around 30,000.", null],
+          ["30,000 base pairs", false, "30,000 is the approximate gene count, not the base-pair count.", null],
+          ["1.4 million base pairs", false, "1.4 million is the number of SNP locations identified.", null]
+        ],
+        "explanation": "The human genome contains about 3164.7 million (3164.7 × 10⁶) nucleotide bases and an estimated 30,000 genes. Chromosome 1 has the most genes (2968) and the Y chromosome the fewest (231).",
+        "common_mistakes": "Confusing the base-pair count with the gene count."
+      }
+    ],
+    "c12ch05-dna-fingerprinting": [
+      {
+        "difficulty": "medium",
+        "stem": "The technique of DNA fingerprinting was initially developed by",
+        "options": [
+          ["Alec Jeffreys", true, null, null],
+          ["Frederick Sanger", false, "Sanger is known for sequencing methods, not DNA fingerprinting.", null],
+          ["Meselson and Stahl", false, "They demonstrated semiconservative replication.", null],
+          ["Har Gobind Khorana", false, "Khorana contributed to deciphering the genetic code.", null]
+        ],
+        "explanation": "DNA fingerprinting was initially developed by Alec Jeffreys. It uses satellite DNA as a probe because these repetitive sequences show a very high degree of polymorphism, and every tissue from an individual gives the same pattern.",
+        "common_mistakes": null
+      },
+      {
+        "difficulty": "hard",
+        "stem": "DNA fingerprinting is based on the fact that 99.9% of human DNA is identical between individuals. The technique therefore targets",
+        "options": [
+          ["Polymorphic repetitive sequences such as VNTRs", true, null, null],
+          ["The coding sequences of essential genes", false, "Essential coding sequences are highly conserved and show little variation between individuals.", null],
+          ["Mitochondrial ribosomal RNA only", false, "Fingerprinting does not rely on rRNA sequences.", null],
+          ["The identical 99.9% of the genome", false, "Identical regions cannot distinguish one individual from another.", null]
+        ],
+        "explanation": "DNA fingerprinting involves identifying differences in specific regions called repetitive DNA. A small stretch of DNA repeated many times, such as a VNTR (variable number of tandem repeats), shows high polymorphism between individuals and so allows identification.",
+        "common_mistakes": null
+      }
+    ],
+    "c12ch05-rna-world": [
+      {
+        "difficulty": "medium",
+        "stem": "The proposal that RNA was the first genetic material is supported by the observation that RNA",
+        "options": [
+          ["Can act both as a genetic material and as a catalyst", true, null, null],
+          ["Is chemically more stable than DNA", false, "RNA is less stable and more reactive than DNA, which is why DNA became the preferred store.", null],
+          ["Contains thymine in place of uracil", false, "It is DNA that contains thymine; RNA contains uracil.", null],
+          ["Is always double-stranded", false, "RNA is usually single-stranded, which contributes to its reactivity.", null]
+        ],
+        "explanation": "RNA was the first genetic material. Essential life processes such as metabolism, translation and splicing evolved around RNA, which can act as a genetic material and as a catalyst. Being reactive, RNA is unstable, so DNA — with its double helix and complementary strands — evolved as a more stable store of information.",
+        "common_mistakes": null
+      }
+    ]
+  }
+}

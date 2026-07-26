@@ -69,7 +69,7 @@ echo "  Enriching Chapter 10 (full)…"
 # ---- 4. rebuild dataset + reseed ----
 echo
 echo "Step 4/4  Rebuilding dataset and re-seeding the database…"
-"$PY" content_pipeline/build_dataset.py "$QB" "$QB/biotech_dataset.json" "$QB/biotech_seed.json"
+"$PY" content_pipeline/build_biotechnology.py "$QB" "$QB/biotech_dataset.json" "$QB/biotech_seed.json"
 cp "$QB/biotech_seed.json" app/db/biotech.json
 "$PY" -m app.db.seed
 

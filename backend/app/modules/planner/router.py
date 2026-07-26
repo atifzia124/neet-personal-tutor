@@ -66,6 +66,30 @@ async def today_plan(
     return _plan_out(plan, await service.load_items(plan))
 
 
+class NextActionOut(BaseModel):
+    has_action: bool
+    headline: str
+    detail: str
+    item_type: str | None = None
+    item_id: str | None = None
+    concept_id: str | None = None
+    minutes: int
+    progress: dict
+
+
+@router.get("/next-action", response_model=NextActionOut)
+async def next_action(
+    principal: CurrentUser = Depends(get_current_student),
+    session: AsyncSession = Depends(get_session),
+) -> NextActionOut:
+    """The single proactive 'do this now' (panel B6) - the dashboard leads with
+    this instead of asking the student to decide what to study."""
+    assert principal.student_profile is not None
+    service = PlannerService(session)
+    action = await service.next_best_action(principal.student_profile)
+    return NextActionOut(**action)
+
+
 @router.post("/today/regenerate", response_model=PlanOut)
 async def regenerate(
     principal: CurrentUser = Depends(get_current_student),

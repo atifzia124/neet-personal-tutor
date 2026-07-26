@@ -287,6 +287,25 @@ class MockTestAttempt(UUIDPrimaryKeyMixin, Base):
     )
     submitted_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
 
+    # ---- CBT engine (NEET-UG goes computer-based from 2027) ----
+    # The blueprint this attempt was delivered under. Null for legacy attempts
+    # taken before the exam pattern became a versioned config row.
+    exam_pattern_id: Mapped[uuid.UUID | None] = mapped_column(
+        GUID(), ForeignKey("exam_pattern.id"), nullable=True
+    )
+    # Server-authoritative deadline. The client's countdown is decoration; this
+    # is what decides whether an answer arrived in time. Set once at start and
+    # never extended, so a paused tab, a changed system clock or a slow network
+    # can neither gift nor steal exam time.
+    deadline_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    # Last successful sync — powers crash detection and resume.
+    last_seen_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    # Monotonic event counter for this attempt (see AttemptEvent.seq).
+    event_seq: Mapped[int] = mapped_column(Integer, default=0, nullable=False)
+    # Device/viewport the attempt ran on. "CBT realism" is only a claim we can
+    # make if we know the student actually practised at exam-centre screen size.
+    client_meta: Mapped[dict | None] = mapped_column(PortableJSON, nullable=True)
+
 
 class QuestionBookmark(UUIDPrimaryKeyMixin, Base):
     """A student-saved question (error-notebook companion: 'come back to this')."""

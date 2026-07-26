@@ -1,0 +1,1091 @@
+[
+  {
+    "order_index": 0,
+    "type": "heading",
+    "level": 0,
+    "text": "Biomolecules",
+    "section_ref": null,
+    "page": 0,
+    "concept_slug": null
+  },
+  {
+    "order_index": 1,
+    "type": "paragraph",
+    "level": null,
+    "text": "There is a wide diversity in living organisms in our biosphere. Now a question that arises in our minds is: Are all living organisms made of the same chemicals, i.e., elements and compounds? You have learnt in chemistry how elemental analysis is performed. If we perform such an analysis on a plant tissue, animal tissue or a microbial paste, we obtain a list of elements like carbon, hydrogen, oxygen and several others and their respective content per unit mass of a living tissue. If the same analysis is performed on a piece of earth's crust as an example of non-living matter, we obtain a similar list. What are the differences between the two lists? In absolute terms, no such differences could be made out. All the elements present in a sample of earth's crust are also present in a sample of living tissue. However, a closer examination reveals that the relative abundance of carbon and hydrogen with respect to other elements is higher in any living organism than in earth's crust (Table 9.1).",
+    "section_ref": null,
+    "page": 0,
+    "concept_slug": null
+  },
+  {
+    "order_index": 2,
+    "type": "heading",
+    "level": 1,
+    "text": "How to Analyse Chemical Composition?",
+    "section_ref": "9.1",
+    "page": 0,
+    "concept_slug": "c11ch09-how-to-analyse-chemical-composition"
+  },
+  {
+    "order_index": 3,
+    "type": "paragraph",
+    "level": null,
+    "text": "We can continue asking in the same way, what type of organic compounds are found in living organisms? How does one go about finding the answer? To get an answer, one has to perform a chemical analysis. We can take any living tissue (a vegetable or a piece of liver, etc.) and grind it in trichloroacetic acid (Cl3CCOOH) using a mortar and a pestle. We obtain a thick slurry. If we were to strain this through a cheesecloth or cotton we would obtain two fractions. One is called the filtrate or more technically, the acid-soluble pool, and the second, the retentate or the acid-insoluble fraction. Scientists have found thousands of organic compounds in the acid-soluble pool.",
+    "section_ref": "9.1",
+    "page": 0,
+    "concept_slug": "c11ch09-how-to-analyse-chemical-composition"
+  },
+  {
+    "order_index": 4,
+    "type": "table",
+    "level": null,
+    "text": "TABLE 9.1 A Comparison of Elements Present",
+    "section_ref": "9.1",
+    "page": 1,
+    "concept_slug": "c11ch09-how-to-analyse-chemical-composition"
+  },
+  {
+    "order_index": 5,
+    "type": "table",
+    "level": null,
+    "text": "TABLE 9.2 A List of Representative Inorganic",
+    "section_ref": "9.1",
+    "page": 1,
+    "concept_slug": "c11ch09-how-to-analyse-chemical-composition"
+  },
+  {
+    "order_index": 6,
+    "type": "paragraph",
+    "level": null,
+    "text": "types. The R group in these proteinaceous amino acids could be a hydrogen (the amino acid is called glycine), a methyl group (alanine), hydroxy methyl (serine), etc. Three of the twenty are shown in Figure 9.1.",
+    "section_ref": "9.1",
+    "page": 2,
+    "concept_slug": "c11ch09-how-to-analyse-chemical-composition"
+  },
+  {
+    "order_index": 7,
+    "type": "paragraph",
+    "level": null,
+    "text": "The chemical and physical properties of amino acids are essentially of the amino, carboxyl and the R functional groups. Based on number of amino and carboxyl groups, there are acidic (e.g., glutamic acid), basic (lysine) and neutral (valine) amino acids. Similarly, there are aromatic amino acids (tyrosine, phenylalanine, tryptophan). A particular property of amino acids is the ionizable nature of –NH2 and –COOH groups. Hence in solutions of different pH, the structure of amino acids changes.",
+    "section_ref": "9.1",
+    "page": 2,
+    "concept_slug": "c11ch09-how-to-analyse-chemical-composition"
+  },
+  {
+    "order_index": 8,
+    "type": "paragraph",
+    "level": null,
+    "text": "B is called zwitterionic form.",
+    "section_ref": "9.1",
+    "page": 2,
+    "concept_slug": "c11ch09-how-to-analyse-chemical-composition"
+  },
+  {
+    "order_index": 9,
+    "type": "paragraph",
+    "level": null,
+    "text": "Lipids are generally water insoluble. They could be simple fatty acids. A fatty acid has a carboxyl group attached to an R group. The R group could be a methyl (–CH3), or ethyl (–C2H5) or higher number of –CH2 groups (1 carbon to 19 carbons). For example, palmitic acid has 16 carbons including carboxyl carbon. Arachidonic acid has 20 carbon atoms including the carboxyl carbon. Fatty acids could be saturated (without double bond) or unsaturated (with one or more C=C double bonds). Another simple lipid is glycerol which is trihydroxy propane. Many lipids have both glycerol and fatty acids. Here the fatty acids are found esterified with glycerol. They can be then monoglycerides, diglycerides and triglycerides. These are also called fats and oils based on melting point. Oils have lower melting point (e.g., gingelly oil) and hence remain as oil in winters. Can you identify a fat from the market? Some lipids have phosphorous and a phosphorylated organic compound in them. These are phospholipids. They are found in cell membrane. Lecithin is one example. Some tissues especially the neural tissues have lipids with more complex structures.",
+    "section_ref": "9.1",
+    "page": 2,
+    "concept_slug": "c11ch09-how-to-analyse-chemical-composition"
+  },
+  {
+    "order_index": 10,
+    "type": "paragraph",
+    "level": null,
+    "text": "Living organisms have a number of carbon compounds in which heterocyclic rings can be found. Some of these are nitrogen bases – adenine, guanine, cytosine, uracil, and thymine. When found attached to a sugar, they are called nucleosides. If a phosphate group is also found esterified to the sugar they are called nucleotides. Adenosine, guanosine, thymidine, uridine and cytidine are nucleosides. Adenylic acid, thymidylic acid, guanylic acid, uridylic acid and cytidylic acid are nucleotides. Nucleic acids like DNA and RNA consist of nucleotides only. DNA and RNA function as genetic material.",
+    "section_ref": "9.1",
+    "page": 2,
+    "concept_slug": "c11ch09-how-to-analyse-chemical-composition"
+  },
+  {
+    "order_index": 11,
+    "type": "figure",
+    "level": null,
+    "text": "Figure 9.1 Diagrammatic representation of small molecular weight organic compounds in living tissues",
+    "section_ref": "9.1",
+    "page": 3,
+    "concept_slug": "c11ch09-how-to-analyse-chemical-composition"
+  },
+  {
+    "order_index": 12,
+    "type": "heading",
+    "level": 1,
+    "text": "Primary and Secondary Metabolites",
+    "section_ref": "9.2",
+    "page": 4,
+    "concept_slug": "c11ch09-primary-and-secondary-metabolites"
+  },
+  {
+    "order_index": 13,
+    "type": "paragraph",
+    "level": null,
+    "text": "The most exciting aspect of chemistry deals with isolating thousands of compounds, small and big, from living organisms, determining their structure and if possible synthesising them.",
+    "section_ref": "9.2",
+    "page": 4,
+    "concept_slug": "c11ch09-primary-and-secondary-metabolites"
+  },
+  {
+    "order_index": 14,
+    "type": "paragraph",
+    "level": null,
+    "text": "If one were to make a list of biomolecules, such a list would have thousands of organic compounds including amino acids, sugars, etc. For reasons that are given in section 9.10, we can call these biomolecules as 'metabolites'. In animal tissues, one notices the presence of all such categories of compounds shown in Figure 9.1. These are primary metabolites. However, when one analyses plant, fungal and microbial cells, one would see thousands of compounds other than these primary metabolites, e.g. alkaloids, flavonoids, rubber, essential oils, antibiotics,",
+    "section_ref": "9.2",
+    "page": 4,
+    "concept_slug": "c11ch09-primary-and-secondary-metabolites"
+  },
+  {
+    "order_index": 15,
+    "type": "paragraph",
+    "level": null,
+    "text": "coloured pigments, scents, gums, spices. These are called secondary metabolites (Table 9.3). While primary metabolites have identifiable functions and play known roles in normal physiologial processes, we do not at the moment, understand the role or functions of all the 'secondary metabolites' in host organisms. However, many of them are useful to 'human welfare' (e.g., rubber, drugs, spices, scents and pigments). Some secondary metabolites have ecological importance. In the later chapters and years you will learn more about this.",
+    "section_ref": "9.2",
+    "page": 4,
+    "concept_slug": "c11ch09-primary-and-secondary-metabolites"
+  },
+  {
+    "order_index": 16,
+    "type": "table",
+    "level": null,
+    "text": "TABLE 9.3 Some Secondary Metabolites",
+    "section_ref": "9.2",
+    "page": 4,
+    "concept_slug": "c11ch09-primary-and-secondary-metabolites"
+  },
+  {
+    "order_index": 17,
+    "type": "heading",
+    "level": 1,
+    "text": "Biomacromolecules",
+    "section_ref": "9.3",
+    "page": 4,
+    "concept_slug": "c11ch09-biomacromolecules"
+  },
+  {
+    "order_index": 18,
+    "type": "paragraph",
+    "level": null,
+    "text": "There is one feature common to all those compounds found in the acid soluble pool. They have molecular weights ranging from 18 to around 800 daltons (Da) approximately. The acid insoluble fraction, has only four types of organic compounds i.e., proteins, nucleic acids, polysaccharides and lipids. These classes of compounds with the exception of lipids, have molecular weights in the range of ten thousand daltons and above. For this very reason, biomolecules, i.e., chemical compounds found in living organisms are of two types. One, those which have molecular weights less than one thousand dalton and are usually referred to as micromolecules or simply biomolecules while those which are found in the acid insoluble fraction are called macromolecules or biomacromolecules.",
+    "section_ref": "9.3",
+    "page": 4,
+    "concept_slug": "c11ch09-biomacromolecules"
+  },
+  {
+    "order_index": 19,
+    "type": "paragraph",
+    "level": null,
+    "text": "The molecules in the insoluble fraction with the exception of lipids are polymeric substances. Then why do lipids, whose molecular weights do not exceed 800 Da, come under acid insoluble fraction, i.e., macromolecular fraction? Lipids are indeed small molecular weight",
+    "section_ref": "9.3",
+    "page": 4,
+    "concept_slug": "c11ch09-biomacromolecules"
+  },
+  {
+    "order_index": 20,
+    "type": "paragraph",
+    "level": null,
+    "text": "compounds and are present not only as such but also arranged into structures like cell membrane and other membranes. When we grind a tissue, we are disrupting the cell structure. Cell membrane and other membranes are broken into pieces, and form vesicles which are not water soluble. Therefore, these membrane fragments in the form of vesicles get separated along with the acid insoluble pool and hence in the macromolecular fraction. Lipids are not strictly macromolecules.",
+    "section_ref": "9.3",
+    "page": 5,
+    "concept_slug": "c11ch09-biomacromolecules"
+  },
+  {
+    "order_index": 21,
+    "type": "paragraph",
+    "level": null,
+    "text": "The acid soluble pool represents roughly the cytoplasmic composition. The macromolecules from cytoplasm and organelles become the acid insoluble fraction. Together they represent the entire chemical composition of living tissues or organisms.",
+    "section_ref": "9.3",
+    "page": 5,
+    "concept_slug": "c11ch09-biomacromolecules"
+  },
+  {
+    "order_index": 22,
+    "type": "table",
+    "level": null,
+    "text": "TABLE 9.4 Average Composition of Cells",
+    "section_ref": "9.3",
+    "page": 5,
+    "concept_slug": "c11ch09-biomacromolecules"
+  },
+  {
+    "order_index": 23,
+    "type": "paragraph",
+    "level": null,
+    "text": "In summary if we represent the chemical composition of living tissue from abundance point of view and arrange them class-wise, we observe that water is the most abundant chemical in living organisms (Table 9.4).",
+    "section_ref": "9.3",
+    "page": 5,
+    "concept_slug": "c11ch09-biomacromolecules"
+  },
+  {
+    "order_index": 24,
+    "type": "heading",
+    "level": 1,
+    "text": "Proteins",
+    "section_ref": "9.4",
+    "page": 5,
+    "concept_slug": "c11ch09-proteins"
+  },
+  {
+    "order_index": 25,
+    "type": "paragraph",
+    "level": null,
+    "text": "Proteins are polypeptides. They are linear chains of amino acids linked by peptide bonds as shown in Figure 9.3.",
+    "section_ref": "9.4",
+    "page": 5,
+    "concept_slug": "c11ch09-proteins"
+  },
+  {
+    "order_index": 26,
+    "type": "paragraph",
+    "level": null,
+    "text": "Each protein is a polymer of amino acids. As there are 20 types of amino acids (e.g., alanine, cysteine, proline, tryptophan, lysine, etc.), a protein is a heteropolymer and not a homopolymer. A homopolymer has only one type of monomer repeating 'n' number of times. This information about the amino acid content is important as later in your nutrition lessons, you will learn that certain amino acids are essential for our health and they have to be supplied through our diet. Hence, dietary proteins are the source of essential amino acids. Therefore, amino acids can be essential or non-essential. The latter are those which our body can make, while we get essential amino acids through our diet/food. Proteins carry out many functions in living organisms, some transport nutrients across cell membrane, some fight infectious organisms, some are hormones, some are enzymes,",
+    "section_ref": "9.4",
+    "page": 5,
+    "concept_slug": "c11ch09-proteins"
+  },
+  {
+    "order_index": 27,
+    "type": "table",
+    "level": null,
+    "text": "TABLE 9.5 Some Proteins and their Functions",
+    "section_ref": "9.4",
+    "page": 5,
+    "concept_slug": "c11ch09-proteins"
+  },
+  {
+    "order_index": 28,
+    "type": "paragraph",
+    "level": null,
+    "text": "etc. (Table 9.5). Collagen is the most abundant protein in animal world and Ribulose bisphosphate Carboxylase-Oxygenase (RuBisCO) is the most abundant protein in the whole of the biosphere.",
+    "section_ref": "9.4",
+    "page": 6,
+    "concept_slug": "c11ch09-proteins"
+  },
+  {
+    "order_index": 29,
+    "type": "heading",
+    "level": 1,
+    "text": "Polysaccharides",
+    "section_ref": "9.5",
+    "page": 6,
+    "concept_slug": "c11ch09-polysaccharides"
+  },
+  {
+    "order_index": 30,
+    "type": "paragraph",
+    "level": null,
+    "text": "The acid insoluble pellet also has polysaccharides (carbohydrates) as another class of macromolecules. Polysaccharides are long chains of sugars. They are threads (literally a cotton thread) containing different monosaccharides as building blocks. For example, cellulose is a polymeric polysaccharide consisting of only one type of monosaccharide i.e., glucose. Cellulose is a homopolymer. Starch is a variant of this but present as a store house of energy in plant tissues. Animals have another variant called glycogen. Inulin is a polymer of fructose. In a polysaccharide chain (say glycogen), the right end is called the reducing end and the left end is called the non-reducing end. It has branches as shown in the form of a cartoon (Figure 9.2). Starch forms helical secondary structures. In fact, starch can hold I2 molecules in the helical portion. The starch-I2 is blue in colour. Cellulose does not contain complex helices and hence cannot hold I2.",
+    "section_ref": "9.5",
+    "page": 6,
+    "concept_slug": "c11ch09-polysaccharides"
+  },
+  {
+    "order_index": 31,
+    "type": "figure",
+    "level": null,
+    "text": "Figure 9.2 Diagrammatic representation of a portion of glycogen",
+    "section_ref": "9.5",
+    "page": 6,
+    "concept_slug": "c11ch09-polysaccharides"
+  },
+  {
+    "order_index": 32,
+    "type": "paragraph",
+    "level": null,
+    "text": "Plant cell walls are made of cellulose. Paper made from plant pulp and cotton fibre is cellulosic. There are more complex polysaccharides in nature. They have as building blocks, amino-sugars and chemically modified sugars (e.g., glucosamine, N-acetyl galactosamine, etc.). Exoskeletons of arthropods, for example, have a complex polysaccharide called chitin. These complex polysaccharides are mostly homopolymers.",
+    "section_ref": "9.5",
+    "page": 7,
+    "concept_slug": "c11ch09-polysaccharides"
+  },
+  {
+    "order_index": 33,
+    "type": "heading",
+    "level": 1,
+    "text": "Nucleic Acids",
+    "section_ref": "9.6",
+    "page": 7,
+    "concept_slug": "c11ch09-nucleic-acids"
+  },
+  {
+    "order_index": 34,
+    "type": "paragraph",
+    "level": null,
+    "text": "The other type of macromolecule that one would find in the acid insoluble fraction of any living tissue is the nucleic acid. These are polynucleotides. Together with polysaccharides and polypeptides these comprise the true macromolecular fraction of any living tissue or cell. For nucleic acids, the building block is a nucleotide. A nucleotide has three chemically distinct components. One is a heterocyclic compound, the second is a monosaccharide and the third a phosphoric acid or phosphate.",
+    "section_ref": "9.6",
+    "page": 7,
+    "concept_slug": "c11ch09-nucleic-acids"
+  },
+  {
+    "order_index": 35,
+    "type": "paragraph",
+    "level": null,
+    "text": "As you notice in Figure 9.1, the heterocyclic compounds in nucleic acids are the nitrogenous bases named adenine, guanine, uracil, cytosine, and thymine. Adenine and Guanine are substituted purines while the rest are substituted pyrimidines. The skeletal heterocyclic ring is called as purine and pyrimidine respectively. The sugar found in polynucleotides is either ribose (a monosaccharide pentose) or 2' deoxyribose. A nucleic acid containing deoxyribose is called deoxyribonucleic acid (DNA) while that which contains ribose is called ribonucleic acid (RNA).",
+    "section_ref": "9.6",
+    "page": 7,
+    "concept_slug": "c11ch09-nucleic-acids"
+  },
+  {
+    "order_index": 36,
+    "type": "heading",
+    "level": 1,
+    "text": "Structure of Proteins",
+    "section_ref": "9.7",
+    "page": 7,
+    "concept_slug": "c11ch09-structure-of-proteins"
+  },
+  {
+    "order_index": 37,
+    "type": "paragraph",
+    "level": null,
+    "text": "Proteins, as mentioned earlier, are heteropolymers containing strings of amino acids. Structure of molecules means different things in different contexts. In inorganic chemistry, the structure invariably refers to the molecular formulae (e.g., NaCl, MgCl2, etc.). Organic chemists always write a two dimensional view of the molecules while representing the structure of the molecules (e.g., benzene, naphthalene, etc.). Physicists conjure up the three dimensional views of molecular structures while biologists describe the protein structure at four levels. The sequence of amino acids i.e., the positional information in a protein – which is the first amino acid, which is second, and so on – is called the primary structure (Figure 9.3 a) of a protein. A protein is imagined as a line, the left end represented by the first amino acid and the right end represented by the last amino",
+    "section_ref": "9.7",
+    "page": 7,
+    "concept_slug": "c11ch09-structure-of-proteins"
+  },
+  {
+    "order_index": 38,
+    "type": "paragraph",
+    "level": null,
+    "text": "acid. The first amino acid is also called as N-terminal amino acid. The last amino acid is called the Cterminal amino acid. A protein thread does not exist throughout as an extended rigid rod. The thread is folded in the form of a helix (similar to a revolving staircase). Of course, only some portions of the protein thread are arranged in the form of a helix. In proteins, only right handed helices are observed. Other regions of the protein thread are folded into other forms in what is called the secondary structure (Fig. 9.3 b). In addition, the long protein chain is also folded upon itself like a hollow woolen ball, giving rise to the tertiary structure (Fig. 9.3 c). This gives us a 3-dimensional view of a protein. Tertiary structure is absolutely necessary for the many biological activities of proteins.",
+    "section_ref": "9.7",
+    "page": 8,
+    "concept_slug": "c11ch09-structure-of-proteins"
+  },
+  {
+    "order_index": 39,
+    "type": "figure",
+    "level": null,
+    "text": "Figure 9.3 Various levels of Protein Structure",
+    "section_ref": "9.7",
+    "page": 8,
+    "concept_slug": "c11ch09-structure-of-proteins"
+  },
+  {
+    "order_index": 40,
+    "type": "paragraph",
+    "level": null,
+    "text": "Some proteins are an assembly of more than one polypeptide or subunits. The manner in which these individual folded polypeptides or subunits are arranged with respect to each other (e.g. linear string of spheres, spheres arranged one upon each other in the form of a cube or plate etc.) is the architecture of a protein otherwise called the quaternary structure of a protein (Fig. 9.3 d). Adult human haemoglobin consists of 4 subunits. Two of these are identical to each other. Hence, two subunits of α type and two subunits of β type together constitute the human haemoglobin (Hb).",
+    "section_ref": "9.7",
+    "page": 8,
+    "concept_slug": "c11ch09-structure-of-proteins"
+  },
+  {
+    "order_index": 41,
+    "type": "heading",
+    "level": 1,
+    "text": "Enzymes",
+    "section_ref": "9.8",
+    "page": 8,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 42,
+    "type": "paragraph",
+    "level": null,
+    "text": "Almost all enzymes are proteins. There are some nucleic acids that behave like enzymes. These are called ribozymes. One can depict an enzyme by a line diagram. An enzyme like any protein has a primary structure, i.e., amino acid sequence of the protein. An enzyme like any protein has the secondary and the tertiary structure. When you look at a tertiary structure",
+    "section_ref": "9.8",
+    "page": 8,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 43,
+    "type": "paragraph",
+    "level": null,
+    "text": "upon itself, the chain criss-crosses itself and hence, many crevices or pockets are made. One such pocket is the 'active site'. An active site of an enzyme is a crevice or pocket into which the substrate fits. Thus enzymes, through their active site, catalyse reactions at a high rate. Enzyme catalysts differ from inorganic catalysts in many ways, but one major difference needs mention. Inorganic catalysts work efficiently at high temperatures and high pressures, while enzymes get damaged at high temperatures (say above 40°C). However, enzymes isolated from organisms who normally live under extremely high temperatures (e.g., hot vents and sulphur springs), are stable and retain their catalytic power even at high temperatures (upto 80°-90°C). Thermal stability is thus an important quality of such enzymes isolated from thermophilic organisms.",
+    "section_ref": "9.8",
+    "page": 9,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 44,
+    "type": "heading",
+    "level": 2,
+    "text": "Chemical Reactions",
+    "section_ref": "9.8.1",
+    "page": 9,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 45,
+    "type": "paragraph",
+    "level": null,
+    "text": "How do we understand these enzymes? Let us first understand a chemical reaction. Chemical compounds undergo two types of changes. A physical change simply refers to a change in shape without breaking of bonds. This is a physical process. Another physical process is a change in state of matter: when ice melts into water, or when water becomes a vapour. These are also physical processes. However, when bonds are broken and new bonds are formed during transformation, this will be called a chemical reaction. For example:",
+    "section_ref": "9.8.1",
+    "page": 9,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 46,
+    "type": "paragraph",
+    "level": null,
+    "text": "Ba(OH)2 + H2SO4 → BaSO4 + 2H2O",
+    "section_ref": "9.8.1",
+    "page": 9,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 47,
+    "type": "paragraph",
+    "level": null,
+    "text": "is an inorganic chemical reaction. Similarly, hydrolysis of starch into glucose is an organic chemical reaction. Rate of a physical or chemical process refers to the amount of product formed per unit time. It can be expressed as:",
+    "section_ref": "9.8.1",
+    "page": 9,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 48,
+    "type": "paragraph",
+    "level": null,
+    "text": "P",
+    "section_ref": "9.8.1",
+    "page": 9,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 49,
+    "type": "paragraph",
+    "level": null,
+    "text": "rate = δ",
+    "section_ref": "9.8.1",
+    "page": 9,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 50,
+    "type": "paragraph",
+    "level": null,
+    "text": "t",
+    "section_ref": "9.8.1",
+    "page": 9,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 51,
+    "type": "paragraph",
+    "level": null,
+    "text": "δ",
+    "section_ref": "9.8.1",
+    "page": 9,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 52,
+    "type": "paragraph",
+    "level": null,
+    "text": "Rate can also be called velocity if the direction is specified. Rates of physical and chemical processes are influenced by temperature among other factors. A general rule of thumb is that rate doubles or decreases by half for every 10°C change in either direction. Catalysed reactions proceed at rates vastly higher than that of uncatalysed ones. When enzyme catalysed reactions are observed, the rate would be vastly higher than the same but uncatalysed reaction. For example",
+    "section_ref": "9.8.1",
+    "page": 9,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 53,
+    "type": "paragraph",
+    "level": null,
+    "text": "CO2 + H2O → Carbonic anhydrase H2CO3 carbon dioxide water carbonic acid",
+    "section_ref": "9.8.1",
+    "page": 9,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 54,
+    "type": "paragraph",
+    "level": null,
+    "text": "←",
+    "section_ref": "9.8.1",
+    "page": 9,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 55,
+    "type": "paragraph",
+    "level": null,
+    "text": "In the absence of any enzyme this reaction is very slow, with about 200 molecules of H2CO3 being formed in an hour. However, by using the enzyme present within the cytoplasm called carbonic anhydrase, the reaction speeds dramatically with about 600,000 molecules being formed every second. The enzyme has accelerated the reaction rate by about 10 million times. The power of enzymes is incredible indeed!",
+    "section_ref": "9.8.1",
+    "page": 10,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 56,
+    "type": "paragraph",
+    "level": null,
+    "text": "There are thousands of types of enzymes each catalysing a unique chemical or metabolic reaction. A multistep chemical reaction, when each of the steps is catalysed by the same enzyme complex or different enzymes, is called a metabolic pathway. For example,",
+    "section_ref": "9.8.1",
+    "page": 10,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 57,
+    "type": "paragraph",
+    "level": null,
+    "text": "Glucose →2 Pyruvic acid",
+    "section_ref": "9.8.1",
+    "page": 10,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 58,
+    "type": "paragraph",
+    "level": null,
+    "text": "C6H12O6 + O2 → 2C3H4 O3 + 2H2O",
+    "section_ref": "9.8.1",
+    "page": 10,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 59,
+    "type": "paragraph",
+    "level": null,
+    "text": "is actually a metabolic pathway in which glucose becomes pyruvic acid through ten different enzyme catalysed metabolic reactions. When you study respiration in Chapter 12, you will study these reactions. At this stage you should know that this very metabolic pathway with one or two additional reactions gives rise to a variety of metabolic end products. In our skeletal muscle, under anaerobic conditions, lactic acid is formed. Under normal aerobic conditions, pyruvic acid is formed. In yeast, during fermentation, the same pathway leads to the production of ethanol (alcohol). Hence, in different conditions different products are possible.",
+    "section_ref": "9.8.1",
+    "page": 10,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 60,
+    "type": "heading",
+    "level": 2,
+    "text": "How do Enzymes bring about such High Rates of Chemical Conversions?",
+    "section_ref": "9.8.2",
+    "page": 10,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 61,
+    "type": "paragraph",
+    "level": null,
+    "text": "To understand this we should study enzymes a little more. We have already understood the idea of an 'active site'. The chemical or metabolic conversion refers to a reaction. The chemical which is converted into a product is called a 'substrate'. Hence enzymes, i.e. proteins with three dimensional structures including an 'active site', convert a substrate (S) into a product (P). Symbolically, this can be depicted as:",
+    "section_ref": "9.8.2",
+    "page": 10,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 62,
+    "type": "paragraph",
+    "level": null,
+    "text": "S →P",
+    "section_ref": "9.8.2",
+    "page": 10,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 63,
+    "type": "paragraph",
+    "level": null,
+    "text": "It is now understood that the substrate 'S' has to bind the enzyme at its 'active site' within a given cleft or pocket. The substrate has to diffuse towards the 'active site'. There is thus, an obligatory formation of an 'ES' complex. E stands for enzyme. This complex formation is a transient phenomenon. During the state where substrate is bound to the enzyme active site, a new structure of the substrate called transition state structure is formed. Very soon, after the expected bond breaking/making is completed, the product is released from the active site. In other words, the structure of substrate gets transformed into the structure of product(s). The pathway of this transformation must go through the so-called",
+    "section_ref": "9.8.2",
+    "page": 10,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 64,
+    "type": "paragraph",
+    "level": null,
+    "text": "transition state structure. There could be many more 'altered structural states' between the stable substrate and the product. Implicit in this statement is the fact that all other intermediate structural states are unstable. Stability is something related to energy status of the molecule or the structure. Hence, when we look at this pictorially through a graph it looks like something as in Figure 9.4.",
+    "section_ref": "9.8.2",
+    "page": 11,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 65,
+    "type": "paragraph",
+    "level": null,
+    "text": "The y-axis represents the potential energy content. The x-axis represents the progression of the structural transformation or states through the 'transition state'. You would notice two things. The energy level difference between S and P. If 'P' is at a lower level than 'S', the reaction is an exothermic reaction. One need not supply energy (by heating) in order to form the product. However, whether it is an exothermic or spontaneous reaction or an endothermic or energy requiring reaction, the 'S' has to go through a much higher energy state or transition state. The difference in average energy content of 'S' from that of this transition state is called 'activation energy'.",
+    "section_ref": "9.8.2",
+    "page": 11,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 66,
+    "type": "paragraph",
+    "level": null,
+    "text": "Product (P)",
+    "section_ref": "9.8.2",
+    "page": 11,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 67,
+    "type": "figure",
+    "level": null,
+    "text": "Figure 9.4 Concept of activation energy",
+    "section_ref": "9.8.2",
+    "page": 11,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 68,
+    "type": "paragraph",
+    "level": null,
+    "text": "Enzymes eventually bring down this energy barrier making the transition of 'S' to 'P' more easy.",
+    "section_ref": "9.8.2",
+    "page": 11,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 69,
+    "type": "heading",
+    "level": 2,
+    "text": "Nature of Enzyme Action",
+    "section_ref": "9.8.3",
+    "page": 11,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 70,
+    "type": "paragraph",
+    "level": null,
+    "text": "Each enzyme (E) has a substrate (S) binding site in its molecule so that a highly reactive enzyme-substrate complex (ES) is produced. This complex is short-lived and dissociates into its product(s) P and the unchanged enzyme with an intermediate formation of the enzyme-product complex (EP).",
+    "section_ref": "9.8.3",
+    "page": 11,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 71,
+    "type": "paragraph",
+    "level": null,
+    "text": "The formation of the ES complex is essential for catalysis.",
+    "section_ref": "9.8.3",
+    "page": 11,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 72,
+    "type": "paragraph",
+    "level": null,
+    "text": "E + S ES  →  EP  →  E + P",
+    "section_ref": "9.8.3",
+    "page": 11,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 73,
+    "type": "paragraph",
+    "level": null,
+    "text": "The catalytic cycle of an enzyme action can be described in the following steps:",
+    "section_ref": "9.8.3",
+    "page": 11,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 74,
+    "type": "paragraph",
+    "level": null,
+    "text": "1. First, the substrate binds to the active site of the enzyme, fitting into the active site.",
+    "section_ref": "9.8.3",
+    "page": 11,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 75,
+    "type": "paragraph",
+    "level": null,
+    "text": "2. The binding of the substrate induces the enzyme to alter its shape, fitting more tightly around the substrate.",
+    "section_ref": "9.8.3",
+    "page": 11,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 76,
+    "type": "paragraph",
+    "level": null,
+    "text": "3. The active site of the enzyme, now in close proximity of the substrate breaks the chemical bonds of the substrate and the new enzyme- product complex is formed.",
+    "section_ref": "9.8.3",
+    "page": 11,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 77,
+    "type": "paragraph",
+    "level": null,
+    "text": "4. The enzyme releases the products of the reaction and the free enzyme is ready to bind to another molecule of the substrate and run through the catalytic cycle once again.",
+    "section_ref": "9.8.3",
+    "page": 12,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 78,
+    "type": "heading",
+    "level": 2,
+    "text": "Factors Affecting Enzyme Activity",
+    "section_ref": "9.8.4",
+    "page": 12,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 79,
+    "type": "paragraph",
+    "level": null,
+    "text": "The activity of an enzyme can be affected by a change in the conditions which can alter the tertiary structure of the protein. These include temperature, pH, change in substrate concentration or binding of specific chemicals that regulate its activity.",
+    "section_ref": "9.8.4",
+    "page": 12,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 80,
+    "type": "paragraph",
+    "level": null,
+    "text": "Enzymes generally function in a narrow range of temperature and pH (Figure 9.5). Each enzyme shows its highest activity at a particular temperature and pH called the optimum temperature and optimum pH. Activity declines both below and above the optimum value. Low temperature preserves the enzyme in a temporarily inactive state whereas high temperature destroys enzymatic activity because proteins are denatured by heat.",
+    "section_ref": "9.8.4",
+    "page": 12,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 81,
+    "type": "paragraph",
+    "level": null,
+    "text": "With the increase in substrate concentration, the velocity of the enzymatic reaction rises at first. The reaction ultimately reaches a maximum velocity (Vmax) which is not exceeded by any further rise in concentration of the substrate. This is because the enzyme molecules are fewer than the substrate molecules and after saturation of these molecules, there are no free enzyme molecules to bind with the additional substrate molecules (Figure 9.5).",
+    "section_ref": "9.8.4",
+    "page": 12,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 82,
+    "type": "paragraph",
+    "level": null,
+    "text": "The activity of an enzyme is also sensitive to the presence of specific chemicals that bind to the enzyme. When the binding of the chemical",
+    "section_ref": "9.8.4",
+    "page": 12,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 83,
+    "type": "figure",
+    "level": null,
+    "text": "Figure 9.5 Effect of change in : (a) pH (b) Temperature and (c) Concentration of",
+    "section_ref": "9.8.4",
+    "page": 12,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 84,
+    "type": "paragraph",
+    "level": null,
+    "text": "substrate on enzyme activity",
+    "section_ref": "9.8.4",
+    "page": 12,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 85,
+    "type": "paragraph",
+    "level": null,
+    "text": "shuts off enzyme activity, the process is called inhibition and the chemical is called an inhibitor.",
+    "section_ref": "9.8.4",
+    "page": 13,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 86,
+    "type": "paragraph",
+    "level": null,
+    "text": "When the inhibitor closely resembles the substrate in its molecular structure and inhibits the activity of the enzyme, it is known as competitive inhibitor. Due to its close structural similarity with the substrate, the inhibitor competes with the substrate for the substratebinding site of the enzyme. Consequently, the substrate cannot bind and as a result, the enzyme action declines, e.g., inhibition of succinic dehydrogenase by malonate which closely resembles the substrate succinate in structure. Such competitive inhibitors are often used in the control of bacterial pathogens.",
+    "section_ref": "9.8.4",
+    "page": 13,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 87,
+    "type": "heading",
+    "level": 2,
+    "text": "Classification and Nomenclature of Enzymes",
+    "section_ref": "9.8.5",
+    "page": 13,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 88,
+    "type": "paragraph",
+    "level": null,
+    "text": "Thousands of enzymes have been discovered, isolated and studied. Most of these enzymes have been classified into different groups based on the type of reactions they catalyse. Enzymes are divided into 6 classes each with 4-13 subclasses and named accordingly by a four-digit number.",
+    "section_ref": "9.8.5",
+    "page": 13,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 89,
+    "type": "paragraph",
+    "level": null,
+    "text": "Oxidoreductases/dehydrogenases: Enzymes which catalyse oxidoreduction between two substrates S and S' e.g.,",
+    "section_ref": "9.8.5",
+    "page": 13,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 90,
+    "type": "paragraph",
+    "level": null,
+    "text": "S reduced + S' oxidised  →  S oxidised + S' reduced.",
+    "section_ref": "9.8.5",
+    "page": 13,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 91,
+    "type": "paragraph",
+    "level": null,
+    "text": "Transferases: Enzymes catalysing a transfer of a group, G (other than hydrogen) between a pair of substrate S and S' e.g.,",
+    "section_ref": "9.8.5",
+    "page": 13,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 92,
+    "type": "paragraph",
+    "level": null,
+    "text": "S - G + S'  →  S + S' - G",
+    "section_ref": "9.8.5",
+    "page": 13,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 93,
+    "type": "paragraph",
+    "level": null,
+    "text": "Hydrolases: Enzymes catalysing hydrolysis of ester, ether, peptide, glycosidic, C-C, C-halide or P-N bonds.",
+    "section_ref": "9.8.5",
+    "page": 13,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 94,
+    "type": "paragraph",
+    "level": null,
+    "text": "Lyases: Enzymes that catalyse removal of groups from substrates by mechanisms other than hydrolysis leaving double bonds.",
+    "section_ref": "9.8.5",
+    "page": 13,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 95,
+    "type": "paragraph",
+    "level": null,
+    "text": "Isomerases: Includes all enzymes catalysing inter-conversion of optical, geometric or positional isomers.",
+    "section_ref": "9.8.5",
+    "page": 13,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 96,
+    "type": "paragraph",
+    "level": null,
+    "text": "Ligases: Enzymes catalysing the linking together of 2 compounds, e.g., enzymes which catalyse joining of C-O, C-S, C-N, P-O etc. bonds.",
+    "section_ref": "9.8.5",
+    "page": 13,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 97,
+    "type": "heading",
+    "level": 2,
+    "text": "Co-factors",
+    "section_ref": "9.8.6",
+    "page": 13,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 98,
+    "type": "paragraph",
+    "level": null,
+    "text": "Enzymes are composed of one or several polypeptide chains. However, there are a number of cases in which non-protein constituents called cofactors are bound to the the enzyme to make the enzyme catalytically",
+    "section_ref": "9.8.6",
+    "page": 13,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 99,
+    "type": "paragraph",
+    "level": null,
+    "text": "active. In these instances, the protein portion of the enzymes is called the apoenzyme. Three kinds of cofactors may be identified: prosthetic groups, co-enzymes and metal ions.",
+    "section_ref": "9.8.6",
+    "page": 14,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 100,
+    "type": "paragraph",
+    "level": null,
+    "text": "Prosthetic groups are organic compounds and are distinguished from other cofactors in that they are tightly bound to the apoenzyme. For example, in peroxidase and catalase, which catalyze the breakdown of hydrogen peroxide to water and oxygen, haem is the prosthetic group and it is a part of the active site of the enzyme.",
+    "section_ref": "9.8.6",
+    "page": 14,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 101,
+    "type": "paragraph",
+    "level": null,
+    "text": "Co-enzymes are also organic compounds but their association with the apoenzyme is only transient, usually occurring during the course of catalysis. Furthermore, co-enzymes serve as co-factors in a number of different enzyme catalyzed reactions. The essential chemical components of many coenzymes are vitamins, e.g., coenzyme nicotinamide adenine dinucleotide (NAD) and NADP contain the vitamin niacin.",
+    "section_ref": "9.8.6",
+    "page": 14,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 102,
+    "type": "paragraph",
+    "level": null,
+    "text": "A number of enzymes require metal ions for their activity which form coordination bonds with side chains at the active site and at the same time form one or more cordination bonds with the substrate, e.g., zinc is a cofactor for the proteolytic enzyme carboxypeptidase.",
+    "section_ref": "9.8.6",
+    "page": 14,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 103,
+    "type": "paragraph",
+    "level": null,
+    "text": "Catalytic activity is lost when the co-factor is removed from the enzyme which testifies that they play a crucial role in the catalytic activity of the enzyme.",
+    "section_ref": "9.8.6",
+    "page": 14,
+    "concept_slug": "c11ch09-enzymes"
+  },
+  {
+    "order_index": 104,
+    "type": "heading",
+    "level": 1,
+    "text": "Summary",
+    "section_ref": null,
+    "page": 14,
+    "concept_slug": null
+  },
+  {
+    "order_index": 105,
+    "type": "paragraph",
+    "level": null,
+    "text": "Although there is a bewildering diversity of living organisms, their chemical composition and metabolic reactions appear to be remarkably similar. The elemental composition of living tissues and non-living matter appear also to be similar when analysed qualitatively. However, a closer examination reveals that the relative abundance of carbon, hydrogen and oxygen is higher in living systems when compared to inanimate matter. The most abundant chemical in living organisms is water. There are thousands of small molecular weight (<1000 Da) biomolecules. Amino acids, monosaccharide and disaccharide sugars, fatty acids, glycerol, nucleotides, nucleosides and nitrogen bases are some of the organic compounds seen in living organisms. There are 20 types of amino acids and 5 types of nucleotides. Fats and oils are glycerides in which fatty acids are esterified to glycerol. Phospholipids contain, in addition, a phosphorylated nitrogenous compound.",
+    "section_ref": null,
+    "page": 14,
+    "concept_slug": null
+  },
+  {
+    "order_index": 106,
+    "type": "paragraph",
+    "level": null,
+    "text": "Only three types of macromolecules, i.e., proteins, nucleic acids and polysaccharides are found in living systems. Lipids, because of their association with membranes separate in the macromolecular fraction. Biomacromolecules are polymers. They are made of building blocks which are different. Proteins are heteropolymers made of amino acids. Nucleic acids (RNA and DNA) are composed of nucleotides. Biomacromolecules have a hierarchy of structures –",
+    "section_ref": null,
+    "page": 14,
+    "concept_slug": null
+  },
+  {
+    "order_index": 107,
+    "type": "paragraph",
+    "level": null,
+    "text": "primary, secondary, tertiary and quaternary. Nucleic acids serve as genetic material. Polysaccharides are components of cell wall in plants, fungi and also of the exoskeleton of arthropods. They also are storage forms of energy (e.g., starch and glycogen). Proteins serve a variety of cellular functions. Many of them are enzymes, some are antibodies, some are receptors, some are hormones and some others are structural proteins. Collagen is the most abundant protein in animal world and Ribulose bisphosphate Carboxylase-Oxygenase (RuBisCO) is the most abundant protein in the whole of the biosphere.",
+    "section_ref": null,
+    "page": 15,
+    "concept_slug": null
+  },
+  {
+    "order_index": 108,
+    "type": "paragraph",
+    "level": null,
+    "text": "Enzymes are proteins which catalyse biochemical reactions in the cells. Ribozymes are nucleic acids with catalytic power. Proteinaceous enzymes exhibit substrate specificity, require optimum temperature and pH for maximal activity. They are denatured at high temperatures. Enzymes lower activation energy of reactions and enhance greatly the rate of the reactions. Nucleic acids carry hereditary information and are passed on from parental generation to progeny.",
+    "section_ref": null,
+    "page": 15,
+    "concept_slug": null
+  },
+  {
+    "order_index": 109,
+    "type": "heading",
+    "level": 1,
+    "text": "Exercises",
+    "section_ref": null,
+    "page": 15,
+    "concept_slug": null
+  },
+  {
+    "order_index": 110,
+    "type": "paragraph",
+    "level": null,
+    "text": "1. What are macromolecules? Give examples.",
+    "section_ref": null,
+    "page": 15,
+    "concept_slug": null
+  },
+  {
+    "order_index": 111,
+    "type": "paragraph",
+    "level": null,
+    "text": "2. What is meant by tertiary structure of proteins?",
+    "section_ref": null,
+    "page": 15,
+    "concept_slug": null
+  },
+  {
+    "order_index": 112,
+    "type": "paragraph",
+    "level": null,
+    "text": "3. Find and write down structures of 10 interesting small molecular weight biomolecules. Find if there is any industry which manufactures the compounds by isolation. Find out who are the buyers.",
+    "section_ref": null,
+    "page": 15,
+    "concept_slug": null
+  },
+  {
+    "order_index": 113,
+    "type": "paragraph",
+    "level": null,
+    "text": "4. Find out and make a list of proteins used as therapeutic agents. Find other applications of proteins (e.g., Cosmetics etc.)",
+    "section_ref": null,
+    "page": 15,
+    "concept_slug": null
+  },
+  {
+    "order_index": 114,
+    "type": "paragraph",
+    "level": null,
+    "text": "5. Explain the composition of triglyceride.",
+    "section_ref": null,
+    "page": 15,
+    "concept_slug": null
+  },
+  {
+    "order_index": 115,
+    "type": "paragraph",
+    "level": null,
+    "text": "6. Can you attempt building models of biomolecules using commercially available atomic models (Ball and Stick models).",
+    "section_ref": null,
+    "page": 15,
+    "concept_slug": null
+  },
+  {
+    "order_index": 116,
+    "type": "paragraph",
+    "level": null,
+    "text": "7. Draw the structure of the amino acid, alanine.",
+    "section_ref": null,
+    "page": 15,
+    "concept_slug": null
+  },
+  {
+    "order_index": 117,
+    "type": "paragraph",
+    "level": null,
+    "text": "8. What are gums made of? Is Fevicol different?",
+    "section_ref": null,
+    "page": 15,
+    "concept_slug": null
+  },
+  {
+    "order_index": 118,
+    "type": "paragraph",
+    "level": null,
+    "text": "9. Find out a qualitative test for proteins, fats and oils, amino acids and test any fruit juice, saliva, sweat and urine for them.",
+    "section_ref": null,
+    "page": 15,
+    "concept_slug": null
+  },
+  {
+    "order_index": 119,
+    "type": "paragraph",
+    "level": null,
+    "text": "10. Find out how much cellulose is made by all the plants in the biosphere and compare it with how much of paper is manufactured by man and hence what is the consumption of plant material by man annually. What a loss of vegetation!",
+    "section_ref": null,
+    "page": 15,
+    "concept_slug": null
+  },
+  {
+    "order_index": 120,
+    "type": "paragraph",
+    "level": null,
+    "text": "11. Describe the important properties of enzymes.",
+    "section_ref": null,
+    "page": 15,
+    "concept_slug": null
+  }
+]

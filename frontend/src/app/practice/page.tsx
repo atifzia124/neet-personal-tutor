@@ -126,7 +126,7 @@ function Practice() {
     return (
       <div className="mx-auto max-w-lg animate-fade-up">
         <div className="card text-center">
-          <div className="mb-1 text-4xl">{pct >= 80 ? "🏆" : pct >= 50 ? "💪" : "🌱"}</div>
+          <div className="mb-1 text-4xl">{pct >= 80 ? "" : pct >= 50 ? "" : ""}</div>
           <h1 className="text-xl font-bold text-slate-900">Session complete</h1>
           <div className="my-6 grid grid-cols-3 gap-4">
             <div>
@@ -155,7 +155,7 @@ function Practice() {
             <button className="btn-primary" onClick={() => setSummary(null)}>
               Practice more
             </button>
-            <Link href="/dashboard" className="btn-ghost">
+            <Link href="/today" className="btn-ghost">
               Dashboard
             </Link>
           </div>
@@ -169,12 +169,13 @@ function Practice() {
     return (
       <div className="space-y-6 animate-fade-up">
         <PageHeader
-          title="Adaptive Practice"
+          eyebrow="Practise"
+          title="Practice"
           subtitle="Questions tuned to your mastery — they get harder as you get better."
         />
         {error && <p className="text-sm text-rose-600">{error}</p>}
         <div className="card card-hover bg-gradient-to-br from-white to-brand-50/60">
-          <h2 className="mb-1 font-semibold text-slate-900">🎯 Let AI decide</h2>
+          <h2 className="mb-1 font-semibold text-slate-900">Let AI decide</h2>
           <p className="mb-4 text-sm text-slate-500">
             Targets your weakest concepts first and tunes difficulty to your current mastery.
           </p>

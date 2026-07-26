@@ -57,21 +57,6 @@ NCERT_TEXT: dict[str, str] = {
         "ribosomes of the eukaryotic cytoplasm. No membrane-bound organelles such as "
         "mitochondria or endoplasmic reticulum are present."
     ),
-    "human-digestive-enzymes": (
-        "Digestion by Enzymes\n\n"
-        "The saliva secreted into the buccal cavity contains the enzyme salivary "
-        "amylase which hydrolyses starch into maltose. About 30 per cent of starch is "
-        "hydrolysed here by this enzyme at a pH of 6.8. In the stomach, the "
-        "proenzyme pepsinogen, on exposure to hydrochloric acid, gets converted into "
-        "the active enzyme pepsin, which converts proteins into proteoses and "
-        "peptones. Pepsin functions optimally in the highly acidic medium of the "
-        "stomach.\n\n"
-        "The enzymes in the pancreatic juice and intestine act in the alkaline medium "
-        "of the small intestine. Trypsinogen is activated by enterokinase to trypsin, "
-        "which then activates other pancreatic enzymes. Pancreatic lipase breaks down "
-        "fats into diglycerides and monoglycerides. Thus different enzymes act at "
-        "their own optimum pH along the alimentary canal."
-    ),
 }
 
 
@@ -324,48 +309,17 @@ SYLLABUS: dict = {
             ],
         },
     ],
-    ("biology", "zoology"): [
-        {
-            "class": "class_11",
-            "title": "Digestion and Absorption",
-            "slug": "digestion-and-absorption",
-            "number": 16,
-            "concepts": [
-                {
-                    "slug": "human-digestive-enzymes",
-                    "title": "Human Digestive Enzymes",
-                    "summary": "Digestion is catalysed by enzymes: salivary amylase (starch), pepsin (proteins in stomach), trypsin and lipase (from pancreas), acting at specific pH along the alimentary canal.",
-                    "difficulty": 2,
-                    "minutes": 30,
-                    "objectives": [
-                        ("Match enzymes to their substrates and sites", "apply"),
-                        ("Relate enzyme activity to pH", "analyze"),
-                    ],
-                    "prereqs": [],
-                    "questions": [
-                        {
-                            "difficulty": "medium",
-                            "stem": "Pepsin, a protein-digesting enzyme in the stomach, works best in a medium that is:",
-                            "options": [
-                                ("Acidic", True, None, None),
-                                ("Alkaline", False, "Alkaline pH suits pancreatic/intestinal enzymes, not pepsin.", "pepsin_alkaline"),
-                                ("Neutral", False, "Pepsin needs the acidic gastric pH (~1.8).", "pepsin_neutral"),
-                                ("Strongly basic", False, "Basic conditions inactivate pepsin.", None),
-                            ],
-                            "explanation": "Pepsin is activated by and functions optimally in the acidic environment of the stomach (HCl lowers pH to ~1.8).",
-                            "common_mistakes": "Confusing pepsin's acidic optimum with the alkaline optimum of intestinal enzymes.",
-                        },
-                    ],
-                },
-            ],
-        },
-    ],
+    # NCERT's 2023 rationalisation removed "Digestion and Absorption" from the
+    # Class 11 book, and it is not in the current NEET syllabus — so there is no
+    # chapter PDF to read and it was showing as a ghost chapter with one
+    # question. Zoology chapters now come entirely from the catalogue below.
+    ("biology", "zoology"): [],
 }
 
 
 # ---- Biotechnology unit (Class 12, Ch 9 & 10) — real question bank, pipeline-built.
 # Merged in from the content pipeline so the vertical slice is fully seeded.
-from app.db.biotech_seed_data import BIOTECH_CHAPTERS, BIOTECH_NCERT_TEXT  # noqa: E402
+from app.db.biotechnology_seed_data import BIOTECH_CHAPTERS, BIOTECH_NCERT_TEXT  # noqa: E402
 
 SYLLABUS[("biology", "botany")].extend(BIOTECH_CHAPTERS)
 NCERT_TEXT.update(BIOTECH_NCERT_TEXT)
@@ -376,6 +330,20 @@ from app.db.human_physiology_seed_data import HP_CHAPTERS, HP_NCERT_TEXT  # noqa
 
 SYLLABUS[("biology", "zoology")].extend(HP_CHAPTERS)
 NCERT_TEXT.update(HP_NCERT_TEXT)
+
+
+# ---- The remaining 24 NCERT Biology chapters — reader text, concepts and
+# grounding derived straight from the textbooks. Completes the Biology syllabus
+# so Read, Syllabus, Progress, the planner and the tutor cover all of it; these
+# chapters carry no questions yet (see biology_chapters_seed_data).
+from app.db.biology_chapters_seed_data import (  # noqa: E402
+    GENERATED_NCERT_TEXT,
+    chapters_for,
+)
+
+SYLLABUS[("biology", "botany")].extend(chapters_for("botany"))
+SYLLABUS[("biology", "zoology")].extend(chapters_for("zoology"))
+NCERT_TEXT.update(GENERATED_NCERT_TEXT)
 
 
 # Mock tests reference questions by (concept_slug, index-in-concept) resolved at seed time.

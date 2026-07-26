@@ -60,8 +60,7 @@
     "text": "Figure 16.1 Human Urinary system",
     "section_ref": "16.1",
     "page": 1,
-    "concept_slug": "exc-system",
-    "image": "/book-figures/ch16/ch16_figure_16_1.png"
+    "concept_slug": "exc-system"
   },
   {
     "order_index": 7,
@@ -88,8 +87,7 @@
     "text": "Figure 16.2 Longitudinal section (Diagrammatic)",
     "section_ref": "16.1",
     "page": 2,
-    "concept_slug": "exc-system",
-    "image": "/book-figures/ch16/ch16_figure_16_2.png"
+    "concept_slug": "exc-system"
   },
   {
     "order_index": 10,
@@ -98,8 +96,7 @@
     "text": "Figure 16.3 A diagrammatic representation of a nephron showing blood vessels, duct and tubule",
     "section_ref": "16.1",
     "page": 2,
-    "concept_slug": "exc-system",
-    "image": "/book-figures/ch16/ch16_figure_16_3.png"
+    "concept_slug": "exc-system"
   },
   {
     "order_index": 11,
@@ -135,8 +132,7 @@
     "text": "Figure 16.4 Malpighian body (renal corpuscle)",
     "section_ref": "16.1",
     "page": 3,
-    "concept_slug": "exc-system",
-    "image": "/book-figures/ch16/ch16_figure_16_4.png"
+    "concept_slug": "exc-system"
   },
   {
     "order_index": 15,
@@ -271,8 +267,7 @@
     "text": "Figure 16.5 Reabsorption and secretion of major substances at different parts of",
     "section_ref": "16.3",
     "page": 5,
-    "concept_slug": "exc-tubule",
-    "image": "/book-figures/ch16/ch16_figure_16_5.png"
+    "concept_slug": "exc-tubule"
   },
   {
     "order_index": 30,
@@ -326,8 +321,7 @@
     "text": "Figure 16.6 Diagrammatic representation of a nephron and vasa recta showing",
     "section_ref": "16.4",
     "page": 6,
-    "concept_slug": "exc-concentration",
-    "image": "/book-figures/ch16/ch16_figure_16_6.png"
+    "concept_slug": "exc-concentration"
   },
   {
     "order_index": 36,

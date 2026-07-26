@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { apiGet, apiPost, ApiError } from "@/lib/api";
 import { Shell } from "@/components/Shell";
-import { Spinner, Stat, Badge } from "@/components/ui";
+import { Badge, PageHeader, Spinner, Stat } from "@/components/ui";
 
 export default function AdminPage() {
   return (
@@ -55,8 +55,11 @@ function Admin() {
   }
 
   return (
-    <div className="space-y-6">
-      <h1 className="text-2xl font-semibold">Content Operations</h1>
+    <div className="animate-fade-up space-y-6">
+      <PageHeader
+        title="Content Operations"
+        subtitle="The human QA gate. Nothing reaches a student until it is reviewed here."
+      />
 
       {stats.data && (
         <div className="grid grid-cols-2 gap-4 md:grid-cols-4">

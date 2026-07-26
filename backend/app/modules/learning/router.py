@@ -58,6 +58,37 @@ class ConversationDetailOut(ConversationOut):
 
 class SendMessageIn(BaseModel):
     content: str = Field(min_length=1, max_length=4000)
+    # Teaching stance. "auto" (default) infers from the message; the student can
+    # force "direct" (just explain) or "socratic" (keep guiding me). (panel A1)
+    mode: str = Field(default="auto", pattern="^(auto|socratic|direct)$")
+
+
+# Phrases that signal the student wants the answer handed to them, not a guiding
+# question. Kept explicit and cheap so the default Socratic stance only yields
+# when the student actually asks.
+_DIRECT_REQUEST_MARKERS = (
+    "just tell me",
+    "just give me the answer",
+    "tell me the answer",
+    "give me the answer",
+    "explain fully",
+    "explain it fully",
+    "full explanation",
+    "stop asking",
+    "don't ask",
+    "dont ask",
+    "no questions",
+)
+
+
+def _resolve_tutor_mode(requested_mode: str, message: str) -> str:
+    """Map the request + message text to a concrete tutor stance."""
+    if requested_mode in ("socratic", "direct"):
+        return requested_mode
+    lowered = message.lower()
+    if any(marker in lowered for marker in _DIRECT_REQUEST_MARKERS):
+        return "direct"
+    return "socratic"
 
 
 class CreateConversationIn(BaseModel):
@@ -188,6 +219,7 @@ async def send_message(
             mastery_on_topic=mastery_on_topic,
             conversation_summary=convo.summary,
             top_misconception=top_misconception,
+            mode=_resolve_tutor_mode(body.mode, body.content),
         ),
         history=history,
     )

@@ -105,8 +105,7 @@
     "text": "Figure 15.1 Diagrammatic representation of formed elements in blood",
     "section_ref": "15.1.1",
     "page": 1,
-    "concept_slug": "circ-blood",
-    "image": "/book-figures/ch15/ch15_figure_15_1.png"
+    "concept_slug": "circ-blood"
   },
   {
     "order_index": 12,
@@ -169,8 +168,7 @@
     "text": "TABLE 15.1 Blood Groups and Donor Compatibility",
     "section_ref": "15.1.3",
     "page": 2,
-    "concept_slug": "circ-blood-groups",
-    "image": "/book-figures/ch15/ch15_table_15_1.png"
+    "concept_slug": "circ-blood-groups"
   },
   {
     "order_index": 19,
@@ -296,8 +294,7 @@
     "text": "Figure 15.2 Section of a human heart",
     "section_ref": "15.3.1",
     "page": 5,
-    "concept_slug": "circ-heart",
-    "image": "/book-figures/ch15/ch15_figure_15_2.png"
+    "concept_slug": "circ-heart"
   },
   {
     "order_index": 33,
@@ -387,8 +384,7 @@
     "text": "Figure 15.3), a patient is connected to the machine with three electrical leads (one to each wrist and to the left ankle) that continuously monitor the heart activity. For a detailed evaluation of the heart's function, multiple leads are attached to the chest region. Here, we will talk only about a standard ECG.",
     "section_ref": "15.3.3",
     "page": 8,
-    "concept_slug": "circ-cardiac-cycle",
-    "image": "/book-figures/ch15/ch15_figure_15_3.png"
+    "concept_slug": "circ-cardiac-cycle"
   },
   {
     "order_index": 43,
@@ -406,8 +402,7 @@
     "text": "Figure 15.3 Diagrammatic presentation of a",
     "section_ref": "15.3.3",
     "page": 8,
-    "concept_slug": "circ-cardiac-cycle",
-    "image": "/book-figures/ch15/ch15_figure_15_3.png"
+    "concept_slug": "circ-cardiac-cycle"
   },
   {
     "order_index": 45,
@@ -488,8 +483,7 @@
     "text": "Figure 15.4 Schematic plan of blood circulation in human",
     "section_ref": "15.4",
     "page": 9,
-    "concept_slug": "circ-double",
-    "image": "/book-figures/ch15/ch15_figure_15_4.png"
+    "concept_slug": "circ-double"
   },
   {
     "order_index": 54,

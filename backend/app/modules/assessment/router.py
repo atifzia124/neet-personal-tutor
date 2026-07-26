@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import uuid
-from datetime import datetime, time, timezone
+from datetime import date, datetime, time, timezone
 from uuid import UUID
 
 from fastapi import APIRouter, Depends
@@ -13,11 +13,13 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
 from app.core.config import Settings
+from app.core.container import Container
 from app.core.errors import DomainRuleError, NotFoundError, RateLimitError
 from app.db.models import (
     Attempt,
     Chapter,
     Concept,
+    ConceptMastery,
     MockAttemptStatus,
     MockTest,
     MockTestAttempt,
@@ -29,7 +31,14 @@ from app.db.models import (
     Subject,
 )
 from app.modules.assessment.service import AssessmentService
-from app.shared.deps import CurrentUser, get_current_student, get_session, get_settings_dep
+from app.shared.deps import (
+    CurrentUser,
+    get_container,
+    get_current_student,
+    get_session,
+    get_settings_dep,
+)
+from app.shared.learning_model import LearningModelService
 
 router = APIRouter(tags=["assessment"])
 
@@ -52,11 +61,15 @@ class QuestionOut(BaseModel):
     id: UUID
     q_type: str
     difficulty: str
+    bloom_level: str | None = None
     stem: str
     passage: str | None
     options: list[OptionOut]
     estimated_seconds: int | None
     concept_id: UUID
+    # A short, proactive "watch out for X" surfaced when the student has a recurring
+    # misconception on this question's concept (panel B7). None when there's none.
+    preemptive_hint: str | None = None
 
 
 class SessionOut(BaseModel):
@@ -136,17 +149,41 @@ class MockResultOut(BaseModel):
     status: str
 
 
-def _question_out(q: Question) -> QuestionOut:
+def _question_out(q: Question, preemptive_hint: str | None = None) -> QuestionOut:
     return QuestionOut(
         id=q.id,
         q_type=q.q_type.value,
         difficulty=q.difficulty.value,
+        bloom_level=q.bloom_level,
         stem=q.stem,
         passage=q.passage,
         options=[OptionOut(id=o.id, label=o.label, text=o.text) for o in q.options],
         estimated_seconds=q.estimated_seconds,
         concept_id=q.concept_id,
+        preemptive_hint=preemptive_hint,
     )
+
+
+async def _preemptive_hint(
+    session: AsyncSession, student_id: uuid.UUID, concept_id: uuid.UUID
+) -> str | None:
+    """B7: if the student has a recurring misconception on this concept, surface a
+    short heads-up BEFORE they answer - turning the error profile from a
+    post-hoc diagnosis into proactive teaching."""
+    mastery = (
+        await session.execute(
+            select(ConceptMastery).where(
+                ConceptMastery.student_id == student_id,
+                ConceptMastery.concept_id == concept_id,
+            )
+        )
+    ).scalar_one_or_none()
+    if mastery is None:
+        return None
+    top = mastery.top_misconception
+    if not top:
+        return None
+    return f"Heads-up: you've slipped on '{top}' here before - watch for it."
 
 
 # ----------------------------------------------------------------- practice
@@ -169,14 +206,20 @@ async def start_session(
     session.add(practice)
     await session.flush()
     service = AssessmentService(session)
-    question = await service.next_question(practice, principal.student_profile.id)
+    student_id = principal.student_profile.id
+    question = await service.next_question(practice, student_id)
+    hint = (
+        await _preemptive_hint(session, student_id, question.concept_id)
+        if question
+        else None
+    )
     return SessionOut(
         id=practice.id,
         mode=practice.mode.value,
         status=practice.status.value,
         question_count=practice.question_count,
         correct_count=practice.correct_count,
-        question=_question_out(question) if question else None,
+        question=_question_out(question, hint) if question else None,
     )
 
 
@@ -210,6 +253,9 @@ async def submit_attempt(
 
     correct_option = next((o for o in question.options if o.is_correct), None)
     next_q = await service.next_question(practice, student_id)
+    next_hint = (
+        await _preemptive_hint(session, student_id, next_q.concept_id) if next_q else None
+    )
     return EvaluationOut(
         attempt_id=attempt.id,
         is_correct=evaluation.is_correct,
@@ -218,7 +264,7 @@ async def submit_attempt(
         misconception=await service.misconception_name(evaluation.misconception_id),
         feedback=evaluation.feedback_text or "",
         correct_option_id=correct_option.id if correct_option else None,
-        next_question=_question_out(next_q) if next_q else None,
+        next_question=_question_out(next_q, next_hint) if next_q else None,
     )
 
 
@@ -248,6 +294,184 @@ async def complete_session(
             else None
         ),
         avg_time_seconds=round(float(avg_time), 2) if avg_time is not None else None,
+    )
+
+
+# -------------------------------------------------------------- free recall
+class FreeRecallIn(BaseModel):
+    concept_id: UUID
+    answer: str = Field(min_length=1, max_length=4000)
+
+
+class FreeRecallOut(BaseModel):
+    concept_id: UUID
+    coverage: float
+    quality: int
+    recalled: list[str]
+    missed: list[str]
+    misconceptions: list[str]
+    feedback: str
+    citations: list[dict]
+    next_revision_at: date
+    mastery_score: float
+
+
+@router.post("/practice/free-recall", response_model=FreeRecallOut)
+async def grade_free_recall(
+    body: FreeRecallIn,
+    principal: CurrentUser = Depends(get_current_student),
+    session: AsyncSession = Depends(get_session),
+    container: Container = Depends(get_container),
+) -> FreeRecallOut:
+    """Free-recall practice (panel A2): the student writes everything they know
+    about a concept from memory; the grounded grader scores coverage against NCERT
+    and the result feeds the spaced-repetition model like any recall attempt.
+
+    Free recall forces effortful retrieval (not mere recognition), which both
+    teaches and diagnoses more strongly than MCQs - a deliberate-practice lever no
+    generic chatbot schedules against the student's own model.
+    """
+    assert principal.student_profile is not None
+    student_id = principal.student_profile.id
+
+    concept = await session.get(Concept, body.concept_id)
+    if concept is None or concept.deleted_at is not None:
+        raise NotFoundError("Concept not found", code="concept_not_found")
+
+    grade = await container.ai.grade_free_recall(
+        session, concept_id=str(body.concept_id), student_answer=body.answer
+    )
+
+    # Route the recall quality through the same SM-2 spaced-repetition update the
+    # revision engine uses, so free recall reschedules the concept correctly.
+    model = LearningModelService(session)
+    schedule = await model.review_concept(
+        student_id=student_id, concept_id=body.concept_id, quality=grade.quality
+    )
+    await model.touch_streak(student_id)
+
+    return FreeRecallOut(
+        concept_id=body.concept_id,
+        coverage=grade.coverage,
+        quality=grade.quality,
+        recalled=grade.recalled,
+        missed=grade.missed,
+        misconceptions=grade.misconceptions,
+        feedback=grade.feedback,
+        citations=[
+            {"title": c.title, "source_type": c.source_type, "snippet": c.snippet}
+            for c in grade.citations
+        ],
+        next_revision_at=schedule.next_revision_at,
+        mastery_score=float(schedule.mastery_score),
+    )
+
+
+# ---------------------------------------------------------- onboarding diagnostic
+class DiagnosticStartIn(BaseModel):
+    subject_id: UUID | None = None
+    question_count: int = Field(default=8, ge=3, le=20)
+
+
+class DiagnosticStartOut(BaseModel):
+    session_id: UUID
+    questions: list[QuestionOut]
+
+
+class DiagnosticResultOut(BaseModel):
+    session_id: UUID
+    answered: int
+    correct: int
+    seeded_concepts: int
+    weak_concepts: list[str]
+    message: str
+
+
+@router.post("/practice/diagnostic/start", response_model=DiagnosticStartOut, status_code=201)
+async def start_diagnostic(
+    body: DiagnosticStartIn,
+    principal: CurrentUser = Depends(get_current_student),
+    session: AsyncSession = Depends(get_session),
+) -> DiagnosticStartOut:
+    """Day-one adaptive placement test (panel B5). Samples breadth across the
+    syllabus so the student model, first plan and score estimate start warm."""
+    assert principal.student_profile is not None
+    practice = PracticeSession(
+        student_id=principal.student_profile.id,
+        mode=SessionMode.adaptive,
+        subject_id=body.subject_id,
+    )
+    session.add(practice)
+    await session.flush()
+
+    service = AssessmentService(session)
+    questions = await service.diagnostic_questions(
+        subject_id=body.subject_id, limit=body.question_count
+    )
+    return DiagnosticStartOut(
+        session_id=practice.id,
+        questions=[_question_out(q) for q in questions],
+    )
+
+
+@router.post("/practice/diagnostic/{session_id}/submit", response_model=DiagnosticResultOut)
+async def submit_diagnostic(
+    session_id: UUID,
+    body: MockSubmitIn,
+    principal: CurrentUser = Depends(get_current_student),
+    session: AsyncSession = Depends(get_session),
+) -> DiagnosticResultOut:
+    """Grade the diagnostic, seed per-concept mastery, and mark onboarding done."""
+    assert principal.student_profile is not None
+    student = principal.student_profile
+    practice = await _owned_session(session_id, student.id, session)
+
+    service = AssessmentService(session)
+    correct = 0
+    seeded: set[uuid.UUID] = set()
+    for answer in body.answers:
+        _, evaluation, question, _ = await service.evaluate_attempt(
+            student_id=student.id,
+            question_id=answer.question_id,
+            practice_session_id=practice.id,
+            selected_option_id=answer.selected_option_id,
+            time_taken_seconds=answer.time_taken_seconds,
+        )
+        seeded.add(question.concept_id)
+        if evaluation.is_correct:
+            correct += 1
+    practice.question_count = len(body.answers)
+    practice.correct_count = correct
+    await service.complete_session(practice)
+
+    # Seeding the model IS the point of onboarding; flip the flag so the app stops
+    # cold-starting plans/predictions for this student.
+    student.onboarding_completed = True
+    await session.flush()
+
+    weak = (
+        await session.execute(
+            select(Concept.title)
+            .join(ConceptMastery, ConceptMastery.concept_id == Concept.id)
+            .where(
+                ConceptMastery.student_id == student.id,
+                ConceptMastery.is_weak.is_(True),
+            )
+            .order_by(ConceptMastery.mastery_score)
+            .limit(5)
+        )
+    ).scalars().all()
+
+    return DiagnosticResultOut(
+        session_id=practice.id,
+        answered=len(body.answers),
+        correct=correct,
+        seeded_concepts=len(seeded),
+        weak_concepts=list(weak),
+        message=(
+            "Your starting profile is set. Your plan and score estimate now reflect "
+            "these results - we'll sharpen them with every session."
+        ),
     )
 
 

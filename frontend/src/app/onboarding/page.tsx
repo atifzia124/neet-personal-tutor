@@ -36,7 +36,7 @@ export default function OnboardingPage() {
         preferred_study_time: form.preferred_study_time,
       });
       await refreshUser();
-      router.push("/dashboard");
+      router.push("/today");
     } catch (err: any) {
       setError(err.message || "Could not save");
     } finally {

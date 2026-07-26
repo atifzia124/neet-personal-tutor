@@ -28,18 +28,18 @@ figure-dependent and duplicate questions. Prints a validation report.
 
 ### 2. Tag questions to concepts + difficulty → app-ready dataset
 ```bash
-python content_pipeline/build_dataset.py \
+python content_pipeline/build_biotechnology.py \
   content_pipeline/biotechnology \
   content_pipeline/biotechnology/biotech_dataset.json \
   content_pipeline/biotechnology/biotech_seed.json
 ```
 Defines the concept taxonomy (summaries, objectives, keywords, grounding text)
-in `build_dataset.py`, tags every usable question to a concept by keyword match
+in `build_biotechnology.py`, tags every usable question to a concept by keyword match
 (with an honest per-chapter overview bucket for general questions), infers a
 difficulty band, and applies a small rule-based misconception layer.
 
 Then the seed-ready JSON is copied to `app/db/biotech.json`, loaded by
-`app/db/biotech_seed_data.py`, and merged into `SYLLABUS` / `NCERT_TEXT` in
+`app/db/biotechnology_seed_data.py`, and merged into `SYLLABUS` / `NCERT_TEXT` in
 `app/db/seed_data.py`. Running `python -m app.db.seed` loads the whole unit.
 
 ## Files
@@ -47,7 +47,7 @@ Then the seed-ready JSON is copied to `app/db/biotech.json`, loaded by
 ```
 content_pipeline/
   import_question_bank.py     # step 1 — PDF -> questions JSON (reusable)
-  build_dataset.py            # step 2 — questions -> concept-tagged dataset
+  build_biotechnology.py            # step 2 — questions -> concept-tagged dataset
   biotechnology/
     ch09_questions.json       # parsed questions (raw structured)
     ch10_questions.json
@@ -59,7 +59,7 @@ content_pipeline/
 
 1. Run step 1 on that unit's question-bank PDFs.
 2. Add the unit's concept taxonomy (keywords, grounding, objectives) in a copy of
-   `build_dataset.py`, run step 2.
+   `build_biotechnology.py`, run step 2.
 3. Copy the seed JSON into `app/db/`, point a loader at it, extend `SYLLABUS`.
 4. `python -m app.db.seed`.
 
@@ -67,7 +67,7 @@ content_pipeline/
 
 `enrich_questions.py` calls your configured OpenAI-compatible endpoint to add,
 per question: a tightened concept tag, a one-line rationale for each wrong
-option, and a misconception name where one applies. `build_dataset.py`
+option, and a misconception name where one applies. `build_biotechnology.py`
 automatically uses `chNN_enriched.json` when present.
 
 ```bash
@@ -90,7 +90,7 @@ python content_pipeline/enrich_questions.py \
     content_pipeline/biotechnology/ch10_enriched.json
 
 # 3. rebuild the dataset (now picks up the enrichment) and re-seed
-python content_pipeline/build_dataset.py content_pipeline/biotechnology \
+python content_pipeline/build_biotechnology.py content_pipeline/biotechnology \
     content_pipeline/biotechnology/biotech_dataset.json \
     content_pipeline/biotechnology/biotech_seed.json
 cp content_pipeline/biotechnology/biotech_seed.json app/db/biotech.json

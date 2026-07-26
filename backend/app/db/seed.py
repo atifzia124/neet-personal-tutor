@@ -14,6 +14,8 @@ from app.core.config import get_settings
 from app.core.database import Database
 from app.core.security import hash_password
 from app.db.base import Base
+from app.db.biology_catalogue import ALL_CHAPTERS
+from app.db.exam_patterns_seed_data import EXAM_PATTERNS
 from app.db.models import (
     AccountStatus,
     AppUser,
@@ -23,6 +25,8 @@ from app.db.models import (
     ConceptRelation,
     ConceptRelationType,
     Difficulty,
+    ExamMode,
+    ExamPattern,
     LearningObjective,
     Misconception,
     MockTest,
@@ -260,6 +264,39 @@ async def seed() -> None:
                 publish=True,
             )
 
+        # ---- exam patterns (CBT blueprints as versioned config) ----
+        for pattern_def in EXAM_PATTERNS:
+            existing_pattern = (
+                await session.execute(
+                    select(ExamPattern).where(
+                        ExamPattern.code == pattern_def["code"],
+                        ExamPattern.version == pattern_def["version"],
+                    )
+                )
+            ).scalar_one_or_none()
+            if existing_pattern is not None:
+                continue
+            session.add(
+                ExamPattern(
+                    code=pattern_def["code"],
+                    version=pattern_def["version"],
+                    label=pattern_def["label"],
+                    mode=ExamMode(pattern_def["mode"]),
+                    duration_minutes=pattern_def["duration_minutes"],
+                    total_questions=pattern_def["total_questions"],
+                    total_marks=pattern_def["total_marks"],
+                    marks_correct=pattern_def["marks_correct"],
+                    marks_incorrect=pattern_def["marks_incorrect"],
+                    sections=pattern_def["sections"],
+                    navigation=pattern_def["navigation"],
+                    is_provisional=pattern_def["is_provisional"],
+                    is_default=pattern_def["is_default"],
+                    source_note=pattern_def["source_note"],
+                    is_active=True,
+                )
+            )
+        await session.flush()
+
         # ---- mock tests ----
         for mock_def in MOCKS:
             existing = (
@@ -324,16 +361,9 @@ async def seed() -> None:
         from app.db.models import ReadingBlock
 
         reading_dir = _Path(__file__).parent / "reading_data"
-        reading_manifest = [
-            ("biotechnology-principles-and-processes", "ch09_blocks.json"),
-            ("biotechnology-and-its-applications", "ch10_blocks.json"),
-            ("breathing-and-exchange-of-gases", "ch14_blocks.json"),
-            ("body-fluids-and-circulation", "ch15_blocks.json"),
-            ("excretory-products-and-their-elimination", "ch16_blocks.json"),
-            ("locomotion-and-movement", "ch17_blocks.json"),
-            ("neural-control-and-coordination", "ch18_blocks.json"),
-            ("chemical-coordination-and-integration", "ch19_blocks.json"),
-        ]
+        # Every Biology chapter in the catalogue, not a hand-maintained list —
+        # adding a chapter is now a catalogue entry plus a pipeline run.
+        reading_manifest = [(c.slug, c.blocks_file) for c in ALL_CHAPTERS]
         from sqlalchemy import delete as _delete
 
         for chap_slug, fname in reading_manifest:
@@ -374,7 +404,6 @@ async def seed() -> None:
                         page=blk.get("page"),
                         section_ref=blk.get("section_ref"),
                         concept_id=concepts_map.get(blk.get("concept_slug")),
-                        meta={"image": blk["image"]} if blk.get("image") else None,
                     )
                 )
 

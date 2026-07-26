@@ -132,8 +132,7 @@
     "text": "Figure 17.1 Diagrammatic cross sectional view of a muscle showing muscle bundles",
     "section_ref": "17.2",
     "page": 2,
-    "concept_slug": "loco-muscle",
-    "image": "/book-figures/ch17/ch17_figure_17_1.png"
+    "concept_slug": "loco-muscle"
   },
   {
     "order_index": 15,
@@ -169,8 +168,7 @@
     "text": "Figure 17.2 Diagrammatic representation of (a) anatomy of a muscle fibre showing",
     "section_ref": "17.2",
     "page": 3,
-    "concept_slug": "loco-muscle",
-    "image": "/book-figures/ch17/ch17_figure_17_2.png"
+    "concept_slug": "loco-muscle"
   },
   {
     "order_index": 19,
@@ -215,8 +213,7 @@
     "text": "Figure 17.3 (a) An actin (thin) filament (b) Myosin monomer (Meromyosin)",
     "section_ref": "17.2.1",
     "page": 4,
-    "concept_slug": "loco-muscle",
-    "image": "/book-figures/ch17/ch17_figure_17_3.png"
+    "concept_slug": "loco-muscle"
   },
   {
     "order_index": 24,
@@ -252,8 +249,7 @@
     "text": "Figure 17.4 Stages in cross bridge formation, rotation of head and breaking of",
     "section_ref": "17.2.2",
     "page": 5,
-    "concept_slug": "loco-contraction",
-    "image": "/book-figures/ch17/ch17_figure_17_4.png"
+    "concept_slug": "loco-contraction"
   },
   {
     "order_index": 28,
@@ -280,8 +276,7 @@
     "text": "Figure 17.5 Sliding-filament theory of muscle contraction (movement of the thin",
     "section_ref": "17.2.2",
     "page": 6,
-    "concept_slug": "loco-contraction",
-    "image": "/book-figures/ch17/ch17_figure_17_5.png"
+    "concept_slug": "loco-contraction"
   },
   {
     "order_index": 31,
@@ -425,8 +420,7 @@
     "text": "Figure 17.6 Diagrammatic view of human skull",
     "section_ref": "17.3",
     "page": 7,
-    "concept_slug": "loco-skeleton",
-    "image": "/book-figures/ch17/ch17_figure_17_6.png"
+    "concept_slug": "loco-skeleton"
   },
   {
     "order_index": 47,
@@ -453,8 +447,7 @@
     "text": "Figure 17.7 Vertebral column (right lateral view)",
     "section_ref": "17.3",
     "page": 8,
-    "concept_slug": "loco-skeleton",
-    "image": "/book-figures/ch17/ch17_figure_17_7.png"
+    "concept_slug": "loco-skeleton"
   },
   {
     "order_index": 50,
@@ -481,8 +474,7 @@
     "text": "Figure 17.8 Ribs and rib cage",
     "section_ref": "17.3",
     "page": 8,
-    "concept_slug": "loco-skeleton",
-    "image": "/book-figures/ch17/ch17_figure_17_8.png"
+    "concept_slug": "loco-skeleton"
   },
   {
     "order_index": 53,
@@ -509,8 +501,7 @@
     "text": "Figure 17.9 Right pectoral girdle and upper",
     "section_ref": "17.3",
     "page": 9,
-    "concept_slug": "loco-skeleton",
-    "image": "/book-figures/ch17/ch17_figure_17_9.png"
+    "concept_slug": "loco-skeleton"
   },
   {
     "order_index": 56,

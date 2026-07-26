@@ -53,6 +53,16 @@ from app.db.models.engagement import (
     NotificationStatus,
     ScorePrediction,
 )
+from app.db.models.exam import (
+    DEFAULT_NAVIGATION,
+    AttemptAnswerState,
+    AttemptEvent,
+    AttemptEventType,
+    CbtReport,
+    ExamMode,
+    ExamPattern,
+    PaletteState,
+)
 from app.db.models.identity import (
     AccountStatus,
     AppUser,
@@ -83,6 +93,7 @@ from app.db.models.reading import (
 )
 
 __all__ = [
+    "DEFAULT_NAVIGATION",
     "Annotation",
     "ReadingBlock",
     "ReadingProgress",
@@ -90,9 +101,13 @@ __all__ = [
     "AnalyticsSnapshot",
     "AppUser",
     "Attempt",
+    "AttemptAnswerState",
+    "AttemptEvent",
+    "AttemptEventType",
     "AuditLog",
     "AuthSession",
     "BioBranch",
+    "CbtReport",
     "Chapter",
     "Concept",
     "ConceptMastery",
@@ -104,6 +119,8 @@ __all__ = [
     "ContentVersion",
     "Difficulty",
     "Evaluation",
+    "ExamMode",
+    "ExamPattern",
     "Feedback",
     "FeedbackRating",
     "FeedbackStatus",
@@ -121,6 +138,7 @@ __all__ = [
     "Notification",
     "NotificationChannel",
     "NotificationStatus",
+    "PaletteState",
     "ParentProfile",
     "ParentStudentLink",
     "PlanItemStatus",

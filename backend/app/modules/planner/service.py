@@ -17,6 +17,7 @@ from app.db.models import (
     Concept,
     ConceptMastery,
     Notification,
+    PlanItemStatus,
     PlanItemType,
     PlanStatus,
     RevisionSchedule,
@@ -230,4 +231,55 @@ class PlannerService:
                 )
             ).scalars().all()
         )
+
+    async def next_best_action(self, student: StudentProfile) -> dict:
+        """The single highest-value next action (panel B6).
+
+        A passive tutor that waits to be opened loses ~85% of students
+        (Khanmigo's own data). This collapses today's plan into ONE proactive
+        "do this now" instruction the dashboard/notification can lead with, so the
+        product tells the student what to do instead of asking them to decide.
+        """
+        plan = await self.get_or_generate_today(student)
+        items = await self.load_items(plan)
+
+        # First not-yet-done item in priority order = the next best action. The
+        # plan is already ordered due-revisions -> weak practice -> new learning,
+        # so "the first thing you haven't finished" is the right next move.
+        open_statuses = {PlanItemStatus.pending, PlanItemStatus.in_progress}
+        next_item = next((i for i in items if i.status in open_statuses), None)
+        if next_item is None:
+            next_item = items[0] if items else None
+
+        total = len(items)
+        done = sum(1 for i in items if i.status == PlanItemStatus.completed)
+        if next_item is None:
+            return {
+                "has_action": False,
+                "headline": "You're all caught up for today.",
+                "detail": "Start a quick free-recall or a mock to stay sharp.",
+                "item_type": None,
+                "item_id": None,
+                "concept_id": None,
+                "minutes": 0,
+                "progress": {"done": done, "total": total},
+            }
+
+        verb = {
+            "revision": "Revise now",
+            "practice": "Practice now",
+            "learn_concept": "Learn now",
+            "mock_test": "Take a mock",
+        }.get(next_item.item_type.value, "Start now")
+        return {
+            "has_action": True,
+            "headline": next_item.title or verb,
+            "detail": f"{verb} - about {next_item.estimated_minutes or 15} min. "
+            "One focused block moves your weakest area the most.",
+            "item_type": next_item.item_type.value,
+            "item_id": str(next_item.id),
+            "concept_id": str(next_item.concept_id) if next_item.concept_id else None,
+            "minutes": next_item.estimated_minutes or 15,
+            "progress": {"done": done, "total": total},
+        }
 

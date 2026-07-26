@@ -60,8 +60,7 @@
     "text": "Figure 14.1 Diagrammatic view of human respiratory system (sectional view of the left lung is also shown)",
     "section_ref": "14.1.1",
     "page": 3,
-    "concept_slug": "resp-organs",
-    "image": "/book-figures/ch14/ch14_figure_14_1.png"
+    "concept_slug": "resp-organs"
   },
   {
     "order_index": 7,
@@ -187,8 +186,7 @@
     "text": "Figure 14.2 Mechanism of breathing showing :",
     "section_ref": "14.2",
     "page": 5,
-    "concept_slug": "resp-breathing",
-    "image": "/book-figures/ch14/ch14_figure_14_2.png"
+    "concept_slug": "resp-breathing"
   },
   {
     "order_index": 21,
@@ -314,8 +312,7 @@
     "text": "TABLE 14.1 Partial Pressures (in mm Hg) of Oxygen and Carbon dioxide at Different",
     "section_ref": "14.3",
     "page": 6,
-    "concept_slug": "resp-gas-exchange",
-    "image": "/book-figures/ch14/ch14_table_14_1.png"
+    "concept_slug": "resp-gas-exchange"
   },
   {
     "order_index": 35,
@@ -324,8 +321,7 @@
     "text": "Figure 14.3 Diagrammatic representation of exchange of gases at the alveolus and the body tissues with blood and transport of oxygen and carbon dioxide",
     "section_ref": "14.3",
     "page": 7,
-    "concept_slug": "resp-gas-exchange",
-    "image": "/book-figures/ch14/ch14_figure_14_3.png"
+    "concept_slug": "resp-gas-exchange"
   },
   {
     "order_index": 36,
@@ -352,8 +348,7 @@
     "text": "Figure 14.4 A Diagram of a section of an alveolus with a pulmonary capillary.",
     "section_ref": "14.3",
     "page": 7,
-    "concept_slug": "resp-gas-exchange",
-    "image": "/book-figures/ch14/ch14_figure_14_4.png"
+    "concept_slug": "resp-gas-exchange"
   },
   {
     "order_index": 39,
@@ -416,8 +411,7 @@
     "text": "Figure 14.5 Oxygen dissociation curve",
     "section_ref": "14.4.1",
     "page": 8,
-    "concept_slug": "resp-gas-transport",
-    "image": "/book-figures/ch14/ch14_figure_14_5.png"
+    "concept_slug": "resp-gas-transport"
   },
   {
     "order_index": 46,

@@ -177,8 +177,7 @@
     "text": "Figure 10.1 Cotton boll: (a) destroyed by bollworms; (b) a fully mature",
     "section_ref": "10.1",
     "page": 3,
-    "concept_slug": "bt-agriculture",
-    "image": "/book-figures/ch10/ch10_figure_10_1.png"
+    "concept_slug": "bt-agriculture"
   },
   {
     "order_index": 20,
@@ -214,8 +213,7 @@
     "text": "Figure 10.2 Host plant-generated dsRNA triggers protection against nematode infestation: (a) Roots of a typical control plants; (b) transgenic plant roots 5 days after deliberate infection of nematode but protected through novel mechanism.",
     "section_ref": "10.1",
     "page": 4,
-    "concept_slug": "bt-agriculture",
-    "image": "/book-figures/ch10/ch10_figure_10_2.png"
+    "concept_slug": "bt-agriculture"
   },
   {
     "order_index": 24,
@@ -287,8 +285,7 @@
     "text": "Figure 10.3 Maturation of",
     "section_ref": "10.2.1",
     "page": 5,
-    "concept_slug": "bt-medicine",
-    "image": "/book-figures/ch10/ch10_figure_10_3.png"
+    "concept_slug": "bt-medicine"
   },
   {
     "order_index": 32,

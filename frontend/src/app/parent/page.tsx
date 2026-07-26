@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { apiGet, apiPost } from "@/lib/api";
 import { Shell } from "@/components/Shell";
-import { Spinner, Stat, Badge } from "@/components/ui";
+import { Badge, PageHeader, Spinner, Stat } from "@/components/ui";
 
 export default function ParentPage() {
   return (
@@ -33,8 +33,11 @@ function Parent() {
   }
 
   return (
-    <div className="space-y-6">
-      <h1 className="text-2xl font-semibold">Your children</h1>
+    <div className="animate-fade-up space-y-6">
+      <PageHeader
+        title="Your children"
+        subtitle="A weekly view of effort and progress. Deliberately read-only and scoped — reassurance and early warning, not surveillance."
+      />
 
       <form onSubmit={link} className="card flex flex-wrap items-end gap-3">
         <div className="flex-1">

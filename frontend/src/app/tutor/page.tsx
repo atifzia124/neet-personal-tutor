@@ -4,7 +4,28 @@ import { useState, useRef, useEffect } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { apiGet, apiPost, ApiError } from "@/lib/api";
 import { Shell } from "@/components/Shell";
-import { Spinner, Badge } from "@/components/ui";
+import { Badge, Icon, PageHeader, Spinner } from "@/components/ui";
+
+/** Thumbs up/down for tutor-answer feedback — an icon, not an emoji, so it
+ *  inherits colour and renders identically on every platform. */
+function ThumbIcon({ down = false }: { down?: boolean }) {
+  return (
+    <svg
+      width="15"
+      height="15"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.7"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={down ? "rotate-180" : ""}
+      aria-hidden="true"
+    >
+      <path d="M7 11v9H4a1 1 0 01-1-1v-7a1 1 0 011-1h3zm0 0l4.2-7.6a1.6 1.6 0 013 .8V9h4.4a1.8 1.8 0 011.76 2.2l-1.4 6.4A2 2 0 0117 19H7" />
+    </svg>
+  );
+}
 
 export default function TutorPage() {
   return (
@@ -35,52 +56,67 @@ function Tutor() {
   }
 
   return (
-    <div className="grid gap-4 animate-fade-up md:grid-cols-[240px_1fr]">
-      <div className="card h-fit">
-        <button className="btn-primary mb-3 w-full" onClick={() => newChat()}>
-          + New chat
-        </button>
-        <div className="scrollbar-thin max-h-[50vh] space-y-1 overflow-y-auto">
-          {convos.data?.map((c: any) => (
-            <button
-              key={c.id}
-              onClick={() => setActiveId(c.id)}
-              className={`block w-full truncate rounded-xl px-3 py-2 text-left text-sm transition ${
-                activeId === c.id ? "bg-brand-50 font-medium text-brand-700" : "text-slate-600 hover:bg-slate-50"
-              }`}
-            >
-              {c.title || "New conversation"}
-            </button>
-          ))}
-          {!convos.data?.length && <p className="px-1 text-xs text-slate-400">No conversations yet.</p>}
-        </div>
-      </div>
-      {activeId ? (
-        <Conversation
-          id={activeId}
-          pendingPrompt={pendingPrompt}
-          onPendingConsumed={() => setPendingPrompt(null)}
-        />
-      ) : (
-        <div className="card flex flex-col items-center justify-center py-16 text-center">
-          <div className="mb-3 grid h-14 w-14 place-items-center rounded-2xl bg-brand-50 text-2xl">💬</div>
-          <p className="text-lg font-semibold text-slate-900">Ask your NEET doubt</p>
-          <p className="mt-1 max-w-sm text-sm text-slate-500">
-            Every answer is grounded in your NCERT syllabus, with citations you can check.
-          </p>
-          <div className="mt-5 grid w-full max-w-md gap-2">
-            {SUGGESTIONS.map((s) => (
+    <div className="animate-fade-up space-y-5">
+      <PageHeader
+        eyebrow="Learn"
+        title="AI Tutor"
+        subtitle="Every answer is composed from your NCERT syllabus and cited back to it. If nothing grounds your question, the tutor says so rather than inventing an answer."
+      />
+      <div className="grid gap-4 md:grid-cols-[15rem_1fr]">
+        <div className="card h-fit">
+          <button className="btn-primary mb-3 w-full" onClick={() => newChat()}>
+            <Icon name="plus" size={15} />
+            New chat
+          </button>
+          <div className="scrollbar-thin max-h-[50vh] space-y-1 overflow-y-auto">
+            {convos.data?.map((c: any) => (
               <button
-                key={s}
-                onClick={() => newChat(s)}
-                className="rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-left text-sm text-slate-600 transition hover:border-brand-300 hover:bg-brand-50/50"
+                key={c.id}
+                onClick={() => setActiveId(c.id)}
+                className={`block w-full truncate rounded-xl px-3 py-2 text-left text-sm transition ${
+                  activeId === c.id
+                    ? "bg-brand-50 font-medium text-brand-700"
+                    : "text-slate-600 hover:bg-slate-50"
+                }`}
               >
-                {s}
+                {c.title || "New conversation"}
               </button>
             ))}
+            {!convos.data?.length && (
+              <p className="px-1 text-xs text-slate-400">No conversations yet.</p>
+            )}
           </div>
         </div>
-      )}
+
+        {activeId ? (
+          <Conversation
+            id={activeId}
+            pendingPrompt={pendingPrompt}
+            onPendingConsumed={() => setPendingPrompt(null)}
+          />
+        ) : (
+          <div className="card flex flex-col items-center justify-center py-16 text-center">
+            <div className="mb-3 grid h-14 w-14 place-items-center rounded-2xl bg-brand-50 text-brand-600">
+              <Icon name="chat" size={24} />
+            </div>
+            <p className="t-title">Ask your NEET doubt</p>
+            <p className="mt-1.5 max-w-sm t-body">
+              Start with one of these, or type anything you&apos;re stuck on.
+            </p>
+            <div className="mt-5 grid w-full max-w-md gap-2">
+              {SUGGESTIONS.map((s) => (
+                <button
+                  key={s}
+                  onClick={() => newChat(s)}
+                  className="rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-left text-sm text-slate-600 transition hover:border-brand-300 hover:bg-brand-50/50"
+                >
+                  {s}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
     </div>
   );
 }
@@ -155,7 +191,8 @@ function Conversation({
                   <div className="mt-2 flex flex-wrap gap-1">
                     {m.citations.map((c: any, i: number) => (
                       <Badge key={i} tone="brand">
-                        📖 {c.title}
+                        <Icon name="read" size={12} />
+                        {c.title}
                       </Badge>
                     ))}
                   </div>
@@ -224,11 +261,11 @@ function MessageFeedback({ messageId }: { messageId: string }) {
 
   return (
     <div className="mt-2 flex items-center gap-2 text-xs text-slate-400">
-      <button onClick={() => rate("up")} className="hover:text-emerald-600" title="Helpful">
-        👍
+      <button onClick={() => rate("up")} className="rounded p-1 hover:bg-success-50 hover:text-success-600" title="Helpful" aria-label="Helpful">
+        <ThumbIcon />
       </button>
-      <button onClick={() => rate("down")} className="hover:text-rose-600" title="Not helpful">
-        👎
+      <button onClick={() => rate("down")} className="rounded p-1 hover:bg-danger-50 hover:text-danger-600" title="Not helpful" aria-label="Not helpful">
+        <ThumbIcon down />
       </button>
       <button onClick={() => setReporting(!reporting)} className="hover:text-slate-700">
         Report

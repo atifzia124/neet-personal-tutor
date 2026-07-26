@@ -27,6 +27,7 @@ function Notebook() {
   return (
     <div className="space-y-6 animate-fade-up">
       <PageHeader
+        eyebrow="Practise"
         title="Notebook"
         subtitle="Every wrong answer lands here automatically. Re-attempt it correctly and it clears itself — that's how toppers study."
       />
@@ -50,7 +51,7 @@ function Notebook() {
         </div>
       ) : tab === "mistakes" ? (
         <EmptyState
-          icon="🎉"
+          icon="check"
           title="No mistakes to fix"
           message="Your notebook is clean. Wrong answers from practice and mocks will appear here automatically."
           action={
@@ -61,7 +62,7 @@ function Notebook() {
         />
       ) : (
         <EmptyState
-          icon="⭐"
+          icon="book"
           title="No bookmarks yet"
           message="Tap the star on any practice question to save it here for quick revisits."
         />

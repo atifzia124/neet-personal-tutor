@@ -106,10 +106,11 @@ def create_app(settings: Settings | None = None) -> FastAPI:
 
 
 def _register_routers(app: FastAPI, settings: Settings) -> None:
-    from app.modules.admin.ops import router as admin_ops_router
+    from app.modules.admin.ops_router import router as admin_ops_router
     from app.modules.admin.router import router as admin_router
     from app.modules.analytics.router import router as analytics_router
-    from app.modules.assessment.notebook import router as notebook_router
+    from app.modules.assessment.cbt_router import router as cbt_router
+    from app.modules.assessment.notebook_router import router as notebook_router
     from app.modules.assessment.router import router as assessment_router
     from app.modules.auth.router import router as auth_router
     from app.modules.content.interface.router import router as content_router
@@ -130,6 +131,7 @@ def _register_routers(app: FastAPI, settings: Settings) -> None:
         content_router,
         tutor_router,
         assessment_router,
+        cbt_router,
         notebook_router,
         revision_router,
         planner_router,

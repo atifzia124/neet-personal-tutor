@@ -42,7 +42,8 @@ function Planner() {
   return (
     <div className="space-y-6 animate-fade-up">
       <PageHeader
-        title="Today's Study Plan"
+        eyebrow="Track"
+        title="Study Plan"
         subtitle={`${p?.plan_date ?? ""} · built from your exam countdown, weak areas and due revisions`}
         action={
           <button className="btn-ghost" onClick={regenerate}>
@@ -60,7 +61,7 @@ function Planner() {
             <span className="text-slate-400">{Math.round((done / total) * 100)}%</span>
           </div>
           <Bar value={done / total} color={done === total ? "bg-emerald-500" : "bg-brand-500"} />
-          {done === total && <p className="mt-2 text-sm font-medium text-emerald-600">All done for today — brilliant. 🎉</p>}
+          {done === total && <p className="mt-2 text-sm font-medium text-emerald-600">All done for today — brilliant. </p>}
         </div>
       )}
 

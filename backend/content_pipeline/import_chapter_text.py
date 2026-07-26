@@ -16,7 +16,6 @@ Usage:
 from __future__ import annotations
 
 import json
-import os
 import re
 import sys
 import unicodedata
@@ -53,7 +52,7 @@ SECTION_CONCEPT = {
         "10.2.1": "bt-medicine", "10.2.2": "bt-medicine", "10.2.3": "bt-medicine",
         "10.3": "bt-transgenic-animals", "10.4": "bt-ethics-biosafety",
     },
-    # Human Physiology unit (Class 11) — mirrors build_dataset_hp.SECTION_CONCEPT
+    # Human Physiology unit (Class 11) — mirrors build_human_physiology.SECTION_CONCEPT
     14: {
         "14.1": "resp-organs", "14.1.1": "resp-organs", "14.2": "resp-breathing",
         "14.3": "resp-gas-exchange", "14.4": "resp-gas-transport",
@@ -168,9 +167,10 @@ def _looks_like_toc(text: str) -> bool:
 TABLE_RE = re.compile(r"^(Table\s+\d{1,2}\.\d{1,2})\b[:.]?\s*(.*)", re.I)
 NAME_RE = re.compile(r"^[A-Z][a-z]+(?:\s+[A-Z][a-z.]+){1,2}$")  # stray "Alfonso Corti"
 
-# Set by main() when figures/tables should be rendered to disk.
-FIGDIR: str | None = None
-FIGURL: str = "/book-figures"
+# Figure/table images are no longer rendered: the reader shows the real NCERT
+# PDF page, so a second, lower-fidelity copy of every diagram was dead weight
+# (62 MB of PNGs) and a second thing to keep in sync. Captions are still emitted
+# as typed blocks so search and the concept mapping know a figure is there.
 
 
 def _chapter_title(chapter: int) -> str:
@@ -189,73 +189,6 @@ def _caption_kind(text: str):
         ref = re.search(r"\d{1,2}\.\d{1,2}", m.group(1))
         return ("table", ref.group(0)) if ref else None
     return None
-
-
-def _page_shapes(page) -> list:
-    """Vector-drawing + non-background image rects — the visual extent of figures."""
-    pw, ph = page.rect.width, page.rect.height
-    rects = [d["rect"] for d in page.get_drawings()]
-    for im in page.get_images(full=True):
-        for r in page.get_image_rects(im[0]):
-            if r.width * r.height < 0.80 * pw * ph:  # skip full-page backgrounds
-                rects.append(r)
-    return [r for r in rects if r.width > 4 and r.height > 4]
-
-
-def _caption_region(page, cap, kind, shapes, body, texts, x_lo, x_hi):
-    """Clip rect for a figure/table: grow OUT from the caption through visually
-    contiguous shapes (stopping at any whitespace gap), so the region hugs the
-    figure/table and never swallows the body paragraphs around it."""
-    crect = fitz.Rect(cap[0], cap[1], cap[2], cap[3])
-    cy0, cy1 = cap[1], cap[3]
-    REACH = 60  # how far from the caption to find the figure/table's first shape
-    BRIDGE = 22  # whitespace to bridge once inside the figure/table
-
-    def in_col(r):
-        return r.x1 > x_lo - 14 and r.x0 < x_hi + 14
-
-    def grow(direction: int, items):
-        reg = fitz.Rect(crect)
-        idx = [i for i, r in enumerate(items) if in_col(r) and r.height > 3]
-        used: set[int] = set()
-        changed = True
-        while changed:
-            changed = False
-            gap = BRIDGE if reg.height > crect.height + 1 else REACH
-            for i in idx:
-                if i in used:
-                    continue
-                r = items[i]
-                if direction > 0 and cy1 - 3 <= r.y0 <= reg.y1 + gap:
-                    reg |= r; used.add(i); changed = True
-                elif direction < 0 and reg.y0 - gap <= r.y1 <= cy0 + 3:
-                    reg |= r; used.add(i); changed = True
-        return reg
-
-    prefer = 1 if kind == "table" else -1  # tables sit below their caption, figures above
-    reg = grow(prefer, shapes)
-    if reg.height <= crect.height + 6:  # nothing that side — try the other
-        reg = grow(-prefer, shapes)
-    if reg.height <= crect.height + 6:  # borderless table: grow through text rows
-        txt = [fitz.Rect(t[0], t[1], t[2], t[3]) for t in texts
-               if not _caption_kind(_clean_block(t[4]))]
-        reg = grow(prefer, txt) if kind == "table" else grow(-prefer, txt)
-    reg.x0 = max(reg.x0 - 5, x_lo - 10)
-    reg.x1 = min(reg.x1 + 5, x_hi + 10)
-    reg.y0 -= 4
-    reg.y1 += 4
-    return reg
-
-
-def _render(page, reg, chapter, kind, ref) -> str | None:
-    if not FIGDIR or reg.height < 24 or reg.width < 50:
-        return None
-    pix = page.get_pixmap(matrix=fitz.Matrix(2, 2), clip=reg)
-    fn = f"ch{chapter:02d}_{kind}_{ref.replace('.', '_')}.png"
-    # write bytes (truncate in place) rather than pix.save(), which unlinks first
-    with open(os.path.join(FIGDIR, fn), "wb") as fh:
-        fh.write(pix.tobytes("png"))
-    return f"{FIGURL}/{fn}"
 
 
 def build(path: str, chapter: int) -> tuple[list[dict], dict]:
@@ -279,56 +212,11 @@ def build(path: str, chapter: int) -> tuple[list[dict], dict]:
         raw_blocks = [b for b in page.get_text("blocks") if b[6] == 0 and b[4].strip()]
         raw_blocks.sort(key=lambda b: (round(b[1]), round(b[0])))  # reading order
 
-        # ---- pass 1: render figures/tables, collect caption + suppression info ----
-        x_lo = min((b[0] for b in raw_blocks), default=0)
-        x_hi = max((b[2] for b in raw_blocks), default=page.rect.width)
-        content_w = x_hi - x_lo
-        body = [b for b in raw_blocks
-                if (b[2] - b[0]) > 0.45 * content_w and len(b[4].split()) > 12
-                and not _caption_kind(_clean_block(b[4]))]
-        shapes = _page_shapes(page)
-        cap_img: dict[int, tuple] = {}   # id(block) -> (kind, ref, image_url)
-        regions: list[tuple] = []        # (Rect, kind) for text suppression
-        # Only isolate + suppress figure/table regions when we are actually
-        # rendering images (FIGDIR set). Otherwise NOTHING is removed — every
-        # paragraph is kept so the text stays complete, exactly like NCERT.
-        if FIGDIR:
-            for b in raw_blocks:
-                ck = _caption_kind(_clean_block(b[4]))
-                if not ck:
-                    continue
-                kind, ref = ck
-                reg = _caption_region(page, b, kind, shapes, body, raw_blocks, x_lo, x_hi)
-                cap_img[id(b)] = (kind, ref, _render(page, reg, chapter, kind, ref))
-                regions.append((reg, kind))
-
-        def suppressed(b) -> bool:
-            cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
-            for reg, kind in regions:
-                if reg.x0 <= cx <= reg.x1 and reg.y0 <= cy <= reg.y1:
-                    if kind == "table" or len(b[4].split()) <= 14:  # labels/cells only
-                        return True
-            return False
-
-        # ---- pass 2: classify ----
+        # ---- classify each block ----
         for b in raw_blocks:
             block_raw = b[4]
-            if id(b) in cap_img:  # figure/table caption -> image block
-                kind, ref, url = cap_img[id(b)]
-                cap_text = re.sub(
-                    r"\b((?:Figure|Table)\s+\d+\.\d+)\b(?:\s+\1\b)+", r"\1",
-                    _clean_block(block_raw), flags=re.I,
-                )
-                blocks.append({
-                    "order_index": order, "type": kind, "level": None,
-                    "text": cap_text, "section_ref": current_section,
-                    "page": pi, "concept_slug": concept_map.get(current_section or ""),
-                    "image": url,
-                })
-                order += 1
-                continue
             ck = _caption_kind(_clean_block(block_raw))
-            if ck:  # figure/table caption with no rendered image (figures deferred)
+            if ck:  # figure/table caption -> a typed block; the PDF shows the art
                 kind, ref = ck
                 cap_text = re.sub(
                     r"\b((?:Figure|Table)\s+\d+\.\d+)\b(?:\s+\1\b)+", r"\1",
@@ -337,11 +225,9 @@ def build(path: str, chapter: int) -> tuple[list[dict], dict]:
                 blocks.append({
                     "order_index": order, "type": kind, "level": None,
                     "text": cap_text, "section_ref": current_section, "page": pi,
-                    "concept_slug": concept_map.get(current_section or ""), "image": None,
+                    "concept_slug": concept_map.get(current_section or ""),
                 })
                 order += 1
-                continue
-            if suppressed(b):  # figure label / table cell now inside the image
                 continue
             if _looks_like_toc(block_raw):
                 continue
@@ -353,7 +239,9 @@ def build(path: str, chapter: int) -> tuple[list[dict], dict]:
             residual = re.sub(r"(?i)\bchapter\s+\d+\b", "", text).strip()
             if re.search(r"\bCHAPTER\s+\d+\b", text, re.I) and residual and _is_allcaps(residual):
                 continue
-            if re.match(r"^[A-Z][A-Z.'\- ]{4,},.*\bborn\b", text) or re.fullmatch(r"\(\d{4}\s*[–\-]\s*\d{4}\)", text):
+            if re.match(r"^[A-Z][A-Z.'\- ]{4,},.*\bborn\b", text) or re.fullmatch(
+                r"\(\d{4}\s*[–\-]\s*\d{4}\)", text
+            ):
                 continue
             if _is_allcaps(text) and text.upper() in CHAPTER_HEADER.get(chapter, "").upper():
                 continue
@@ -407,7 +295,9 @@ def build(path: str, chapter: int) -> tuple[list[dict], dict]:
     for i, b in enumerate(blocks):
         b["order_index"] = i
 
-    kept_words = sum(len(b["text"].split()) for b in blocks if b["type"] in ("paragraph", "heading"))
+    kept_words = sum(
+        len(b["text"].split()) for b in blocks if b["type"] in ("paragraph", "heading")
+    )
     report = {
         "pdf_pages": doc.page_count,
         "blocks": len(blocks),
@@ -415,7 +305,6 @@ def build(path: str, chapter: int) -> tuple[list[dict], dict]:
         "paragraphs": sum(1 for b in blocks if b["type"] == "paragraph"),
         "figures": sum(1 for b in blocks if b["type"] == "figure"),
         "tables": sum(1 for b in blocks if b["type"] == "table"),
-        "images_rendered": sum(1 for b in blocks if b.get("image")),
         "raw_words": raw_words,
         "kept_words": kept_words,
         "coverage_pct": round(100 * kept_words / max(1, raw_words), 1),
@@ -424,14 +313,7 @@ def build(path: str, chapter: int) -> tuple[list[dict], dict]:
 
 
 def main():
-    global FIGDIR, FIGURL
     path, chapter, out = sys.argv[1], int(sys.argv[2]), sys.argv[3]
-    # optional: python import_chapter_text.py <pdf> <ch> <out.json> <figdir> [figurl]
-    if len(sys.argv) > 4:
-        FIGDIR = sys.argv[4]
-        os.makedirs(FIGDIR, exist_ok=True)
-    if len(sys.argv) > 5:
-        FIGURL = sys.argv[5].rstrip("/")
     blocks, report = build(path, chapter)
     json.dump(blocks, open(out, "w"), ensure_ascii=False, indent=2)
     print("FILE:", path.split("/")[-1])
@@ -443,8 +325,7 @@ def main():
     print("\n--- first 6 blocks ---")
     for b in blocks[:6]:
         tag = f"[{b['type']}{('/L'+str(b['level'])) if b['level'] is not None else ''}]"
-        img = "  🖼" if b.get("image") else ""
-        print(f"  {tag} {b['text'][:76]}{img}")
+        print(f"  {tag} {b['text'][:76]}")
 
 
 if __name__ == "__main__":
