@@ -61,6 +61,14 @@ export type CbtReportData = {
   palette_jumps: number;
   findings: Finding[];
   score?: number | null;
+  guess_audit?: {
+    guesses: number;
+    correct: number;
+    accuracy: number | null;
+    marks_from_guessing: number;
+    minutes_spent: number;
+    verdict: { code: string; severity: string; title: string; detail: string } | null;
+  } | null;
 };
 
 const SEVERITY: Record<string, { ring: string; dot: string; tone: string; label: string }> = {
@@ -170,6 +178,49 @@ export function CbtReport({ report }: { report: CbtReportData }) {
           </>
         )}
       </section>
+
+      {/* ---------------- what guessing cost on this paper ----------------------------- */}
+      {report.guess_audit && report.guess_audit.guesses > 0 && (
+        <section className="card">
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <h2 className="font-semibold text-slate-900">What guessing cost you</h2>
+            <span className="text-xs text-slate-400">
+              under +4/−1 you need 20% just to break even
+            </span>
+          </div>
+          <div className="mt-4 flex flex-wrap items-end gap-6">
+            <div>
+              <div
+                className={`text-4xl font-bold tracking-tight ${
+                  report.guess_audit.marks_from_guessing < 0 ? "text-rose-600" : "text-emerald-600"
+                }`}
+              >
+                {report.guess_audit.marks_from_guessing > 0 ? "+" : ""}
+                {report.guess_audit.marks_from_guessing}
+              </div>
+              <div className="text-xs text-slate-500">net marks from guessing</div>
+            </div>
+            <div className="flex gap-4 text-sm">
+              <LedgerCell value={report.guess_audit.guesses} label="guessed" tone="text-slate-700" />
+              <LedgerCell
+                value={report.guess_audit.correct}
+                label="of them right"
+                tone="text-emerald-600"
+              />
+              <LedgerCell
+                value={report.guess_audit.minutes_spent}
+                label="minutes spent"
+                tone="text-slate-500"
+              />
+            </div>
+          </div>
+          {report.guess_audit.verdict && (
+            <p className="mt-3 text-sm leading-relaxed text-slate-600">
+              {report.guess_audit.verdict.detail}
+            </p>
+          )}
+        </section>
+      )}
 
       {/* ---------------- pacing ------------------------------------------------------- */}
       <section className="grid gap-4 sm:grid-cols-3">

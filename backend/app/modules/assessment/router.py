@@ -26,6 +26,7 @@ from app.db.models import (
     PlanTier,
     PracticeSession,
     Question,
+    QuestionStatus,
     SessionMode,
     SessionStatus,
     Subject,
@@ -187,6 +188,113 @@ async def _preemptive_hint(
 
 
 # ----------------------------------------------------------------- practice
+class PractiseChapterOut(BaseModel):
+    id: UUID
+    title: str
+    subject: str
+    # The NEET paper section (Botany/Zoology for Biology, "not_applicable"
+    # elsewhere). Kept because section-wise scoring needs it — but the UI groups
+    # by NCERT unit, which every subject has.
+    branch: str
+    ncert_class: str
+    chapter_number: int | None
+    unit_number: int | None
+    unit_title: str | None
+    weightage_marks: int | None
+    question_count: int
+    attempted: int
+    accuracy: float | None
+
+
+@router.get("/practice/chapters", response_model=list[PractiseChapterOut])
+async def list_practice_chapters(
+    principal: CurrentUser = Depends(get_current_student),
+    session: AsyncSession = Depends(get_session),
+) -> list[PractiseChapterOut]:
+    """Every chapter with a practisable question count and this student's record.
+
+    The count is the honest one — it applies the same `approved` and not-deleted
+    filter the question picker uses, so a chapter that shows 118 has 118 the
+    session can actually serve. Reporting a chapter the picker would then find
+    empty is how "Start" turns into "No questions available for this selection".
+    """
+    assert principal.student_profile is not None
+    student_id = principal.student_profile.id
+
+    counts = dict(
+        (
+            await session.execute(
+                select(Concept.chapter_id, func.count(Question.id))
+                .join(Question, Question.concept_id == Concept.id)
+                .where(
+                    Concept.deleted_at.is_(None),
+                    Question.status == QuestionStatus.approved,
+                    Question.deleted_at.is_(None),
+                )
+                .group_by(Concept.chapter_id)
+            )
+        ).all()
+    )
+
+    # This student's history per chapter, so the picker can show where they
+    # stand rather than 32 identical rows.
+    history = {
+        chapter_id: (int(n or 0), int(correct or 0))
+        for chapter_id, n, correct in (
+            await session.execute(
+                select(
+                    Concept.chapter_id,
+                    func.count(Attempt.id),
+                    func.count(Attempt.id).filter(Attempt.is_correct.is_(True)),
+                )
+                .select_from(Attempt)
+                .join(Question, Question.id == Attempt.question_id)
+                .join(Concept, Concept.id == Question.concept_id)
+                .where(Attempt.student_id == student_id)
+                .group_by(Concept.chapter_id)
+            )
+        ).all()
+    }
+
+    # Ordered the way the syllabus is read: subject, then Class 11 before Class
+    # 12, then by unit, then by chapter number. The client can group without
+    # re-sorting, and any subject added later lands in the right place for free.
+    rows = (
+        await session.execute(
+            select(Chapter, Subject)
+            .join(Subject, Subject.id == Chapter.subject_id)
+            .where(Chapter.deleted_at.is_(None))
+            .order_by(
+                Subject.name,
+                Chapter.ncert_class,
+                Chapter.unit_number,
+                Chapter.chapter_number,
+            )
+        )
+    ).all()
+
+    out = []
+    for chapter, subject in rows:
+        attempted, correct = history.get(chapter.id, (0, 0))
+        out.append(
+            PractiseChapterOut(
+                id=chapter.id,
+                title=chapter.title,
+                subject=subject.name.value,
+                branch=subject.branch.value,
+                ncert_class=chapter.ncert_class.value,
+                chapter_number=chapter.chapter_number,
+                unit_number=chapter.unit_number,
+                unit_title=chapter.unit_title,
+                weightage_marks=chapter.neet_weightage_marks,
+                question_count=int(counts.get(chapter.id, 0)),
+                attempted=attempted,
+                accuracy=round(correct / attempted, 4) if attempted else None,
+            )
+        )
+    return out
+
+
 @router.post("/practice/sessions", response_model=SessionOut, status_code=201)
 async def start_session(
     body: StartSessionIn,

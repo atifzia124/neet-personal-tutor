@@ -36,9 +36,15 @@ export class ApiError extends Error {
 async function raw(path: string, options: RequestInit, retry = true): Promise<Response> {
   const access = getAccess();
   const headers: Record<string, string> = {
-    "Content-Type": "application/json",
     ...(options.headers as Record<string, string>),
   };
+  // A FormData body must set its own Content-Type, because only the browser
+  // knows the multipart boundary it generated. Forcing application/json here
+  // makes every file upload fail with an unparseable-body error that looks
+  // like a server bug.
+  if (!(options.body instanceof FormData)) {
+    headers["Content-Type"] = headers["Content-Type"] ?? "application/json";
+  }
   if (access) headers["Authorization"] = `Bearer ${access}`;
 
   const res = await fetch(`/api/v1${path}`, { ...options, headers });

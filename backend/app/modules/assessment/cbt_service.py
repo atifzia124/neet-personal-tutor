@@ -22,7 +22,7 @@ from __future__ import annotations
 
 import uuid
 from dataclasses import dataclass
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta
 from typing import Any
 
 from sqlalchemy import func, select
@@ -45,9 +45,12 @@ from app.db.models import (
     PaletteState,
     Question,
     QuestionOption,
+    ScheduledTest,
     Subject,
 )
 from app.modules.assessment.service import AssessmentService
+from app.shared.scheduled_tests import clamp_deadline
+from app.shared.timeutil import as_utc_or_none, utcnow
 
 # A single question's dwell time is clamped before it is trusted: a browser tab
 # left open overnight must not report an eight-hour "time on question 12".
@@ -56,17 +59,6 @@ MAX_DWELL_MS = 60 * 60 * 1000
 # Grace after the deadline during which a late sync is still accepted (network
 # latency is not the student's fault). Answers saved beyond it are rejected.
 LATE_SYNC_GRACE_SECONDS = 20
-
-
-def _now() -> datetime:
-    return datetime.now(timezone.utc)
-
-
-def _aware(value: datetime | None) -> datetime | None:
-    """SQLite hands back naive datetimes; normalise before arithmetic."""
-    if value is None:
-        return None
-    return value if value.tzinfo is not None else value.replace(tzinfo=timezone.utc)
 
 
 def navigation_for(pattern: ExamPattern | None) -> dict[str, Any]:
@@ -129,10 +121,15 @@ class CbtService:
         mock_id: uuid.UUID,
         pattern_code: str | None,
         client_meta: dict[str, Any] | None,
+        scheduled_test: ScheduledTest | None = None,
     ) -> tuple[MockTestAttempt, MockTest, ExamPattern | None, list[Question]]:
         """Open an attempt: stamp the deadline, materialise per-question state,
         and record the opening event. One live attempt per student at a time —
-        two concurrent exam clocks is never what the student meant."""
+        two concurrent exam clocks is never what the student meant.
+
+        `scheduled_test`, when given, has already been checked as startable by
+        `ScheduledTestService.assert_startable`; here it only constrains the
+        deadline, so a sitting can never run past the window it belongs to."""
         existing = await self.active_attempt(student_id)
         if existing is not None:
             raise ConflictError(
@@ -152,14 +149,27 @@ class CbtService:
             raise NotFoundError("Mock test not found", code="mock_not_found")
 
         pattern = await self.resolve_pattern(pattern_code)
-        duration = pattern.duration_minutes if pattern else mock.duration_minutes
+        # **The paper decides how long it takes; the pattern decides the rules.**
+        # A pattern's `duration_minutes` describes a full 180-question NEET
+        # paper, so applying it to every mock gave a 20-question chapter test
+        # three hours on the clock. Marking and navigation still come from the
+        # pattern — those are properties of the exam format, not of one paper.
+        duration = (
+            scheduled_test.duration_minutes
+            if scheduled_test is not None
+            else mock.duration_minutes
+        )
 
-        started = _now()
+        started = utcnow()
+        deadline = started + timedelta(minutes=duration)
+        if scheduled_test is not None:
+            deadline = clamp_deadline(scheduled_test, deadline)
         attempt = MockTestAttempt(
             mock_test_id=mock.id,
             student_id=student_id,
             exam_pattern_id=pattern.id if pattern else None,
-            deadline_at=started + timedelta(minutes=duration),
+            scheduled_test_id=scheduled_test.id if scheduled_test else None,
+            deadline_at=deadline,
             last_seen_at=started,
             client_meta=client_meta,
         )
@@ -211,10 +221,10 @@ class CbtService:
     # ----------------------------------------------------------------- clock
     def remaining_seconds(self, attempt: MockTestAttempt, now: datetime | None = None) -> int:
         """Authoritative time left. Never negative, never client-supplied."""
-        deadline = _aware(attempt.deadline_at)
+        deadline = as_utc_or_none(attempt.deadline_at)
         if deadline is None:
             return 0
-        return max(0, int((deadline - (now or _now())).total_seconds()))
+        return max(0, int((deadline - (now or utcnow())).total_seconds()))
 
     def is_expired(self, attempt: MockTestAttempt, now: datetime | None = None) -> bool:
         return self.remaining_seconds(attempt, now) <= 0
@@ -279,8 +289,8 @@ class CbtService:
         if attempt.status != MockAttemptStatus.in_progress:
             raise DomainRuleError("Exam already submitted", code="exam_closed")
 
-        now = _now()
-        deadline = _aware(attempt.deadline_at)
+        now = utcnow()
+        deadline = as_utc_or_none(attempt.deadline_at)
         accept_writes = deadline is None or now <= deadline + timedelta(
             seconds=LATE_SYNC_GRACE_SECONDS
         )
@@ -451,7 +461,7 @@ class CbtService:
         attempt.accuracy_pct = round(100 * correct / attempted, 2) if attempted else 0.0
         attempt.time_used_seconds = self._elapsed_seconds(attempt)
         attempt.subject_breakdown = per_subject
-        attempt.submitted_at = _now()
+        attempt.submitted_at = utcnow()
         await self._session.flush()
 
         return {
@@ -514,9 +524,9 @@ class CbtService:
 
     # ----------------------------------------------------------------- utils
     def _elapsed_seconds(self, attempt: MockTestAttempt) -> int:
-        started = _aware(attempt.started_at) or _now()
-        deadline = _aware(attempt.deadline_at)
-        elapsed = int((_now() - started).total_seconds())
+        started = as_utc_or_none(attempt.started_at) or utcnow()
+        deadline = as_utc_or_none(attempt.deadline_at)
+        elapsed = int((utcnow() - started).total_seconds())
         if deadline is not None:
             elapsed = min(elapsed, int((deadline - started).total_seconds()))
         return max(0, elapsed)

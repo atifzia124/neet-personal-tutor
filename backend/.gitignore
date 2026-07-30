@@ -21,3 +21,12 @@ eval/reports/
 # macOS / build junk
 .DS_Store
 build/
+
+# Enrichment output is real content and SHOULD be committed once generated
+# with a live key. It is listed here only as a reminder that a --dry-run
+# file contains synthetic placeholder text and must be deleted, not committed.
+
+# Institute-uploaded study material. Customer data — must never be
+# committed, and lives outside the repo in any real deployment
+# (CONTENT_STORAGE_DIR).
+var/

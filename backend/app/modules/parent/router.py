@@ -6,22 +6,21 @@ Privacy: parents see aggregates and trends only — never raw tutor conversation
 
 from __future__ import annotations
 
-from datetime import date, datetime, timedelta, timezone
+from datetime import date
 from uuid import UUID
 
 from fastapi import APIRouter, Depends
 from pydantic import BaseModel
-from sqlalchemy import func, select
+from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.errors import AuthorizationError
 from app.db.models import (
-    Attempt,
     ParentStudentLink,
-    ScorePrediction,
     StudentProfile,
     UserRole,
 )
+from app.modules.parent.insights import child_report
 from app.shared.deps import CurrentUser, get_session, require_role
 
 router = APIRouter(prefix="/parent", tags=["parent"])
@@ -37,19 +36,28 @@ class ChildOut(BaseModel):
 
 
 class ChildSummaryOut(BaseModel):
+    """The parent view.
+
+    `predicted_score` is gone on purpose. It was a single number derived from
+    practice, and it is the number a parent repeats to their child — but NEET
+    2027 normalises across ~20 shifts, so it was never knowable. The band
+    replaces it, and it is the *same* band the student sees: a parent and a
+    child working from different numbers is worse than either number alone.
+    """
+
     student_id: UUID
     full_name: str
-    week_questions_attempted: int
-    week_accuracy: float | None
-    week_active_days: int
-    week_study_minutes: int
+    this_week: dict
+    last_week: dict
+    trend: str | None
     current_streak_days: int
-    predicted_score: int | None
-    predicted_band: list[int] | None
-    prediction_direction: str | None
-    on_track: bool
-    target_score: int | None
     days_to_exam: int | None
+    readiness_band: dict | None
+    topics_to_ask_about: list[dict]
+    upcoming_tests: list[dict]
+    missed_tests: list[dict]
+    results: list[dict]
+    summary: list[str]
 
 
 async def _linked_students(
@@ -93,66 +101,22 @@ async def child_summary(
     principal: CurrentUser = Depends(require_role(UserRole.parent)),
     session: AsyncSession = Depends(get_session),
 ) -> ChildSummaryOut:
+    """A week in the life, in language a parent can act on.
+
+    Aggregates and trends only — never tutor conversations, never individual
+    questions. A parent given a surveillance feed turns the product into
+    something a student learns to route around, and a deleted app measures
+    nothing at all.
+    """
+    student = await _linked_child(principal, session, student_id)
+    return ChildSummaryOut(**await child_report(session, student))
+
+
+async def _linked_child(
+    principal: CurrentUser, session: AsyncSession, student_id: UUID
+) -> StudentProfile:
     students = await _linked_students(principal, session)
     student = next((s for s in students if s.id == student_id), None)
     if student is None:
-        raise AuthorizationError(
-            "You are not linked to this student", code="not_linked"
-        )
-
-    week_ago = datetime.now(timezone.utc) - timedelta(days=7)
-    total, correct, time_sum, active_days = (
-        await session.execute(
-            select(
-                func.count(Attempt.id),
-                func.count(Attempt.id).filter(Attempt.is_correct.is_(True)),
-                func.coalesce(func.sum(Attempt.time_taken_seconds), 0),
-                func.count(func.distinct(func.date(Attempt.created_at))),
-            ).where(Attempt.student_id == student.id, Attempt.created_at >= week_ago)
-        )
-    ).one()
-
-    predictions = (
-        await session.execute(
-            select(ScorePrediction)
-            .where(ScorePrediction.student_id == student.id)
-            .order_by(ScorePrediction.created_at.desc())
-            .limit(2)
-        )
-    ).scalars().all()
-    latest = predictions[0] if predictions else None
-    previous = predictions[1] if len(predictions) > 1 else None
-    direction = None
-    if latest and previous:
-        if latest.predicted_score > previous.predicted_score:
-            direction = "improving"
-        elif latest.predicted_score < previous.predicted_score:
-            direction = "declining"
-        else:
-            direction = "steady"
-
-    on_track = bool(
-        active_days >= 4
-        and (
-            latest is None
-            or student.target_score is None
-            or latest.predicted_score >= student.target_score * 0.6
-            or direction == "improving"
-        )
-    )
-
-    return ChildSummaryOut(
-        student_id=student.id,
-        full_name=student.full_name,
-        week_questions_attempted=int(total),
-        week_accuracy=round(correct / total, 4) if total else None,
-        week_active_days=int(active_days),
-        week_study_minutes=int(time_sum or 0) // 60,
-        current_streak_days=student.current_streak_days,
-        predicted_score=latest.predicted_score if latest else None,
-        predicted_band=[latest.confidence_low, latest.confidence_high] if latest else None,
-        prediction_direction=direction,
-        on_track=on_track,
-        target_score=student.target_score,
-        days_to_exam=(student.exam_date - date.today()).days if student.exam_date else None,
-    )
+        raise AuthorizationError("You are not linked to this student", code="not_linked")
+    return student

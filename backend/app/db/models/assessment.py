@@ -266,6 +266,13 @@ class MockTestQuestion(Base):
 
 class MockTestAttempt(UUIDPrimaryKeyMixin, Base):
     __tablename__ = "mock_test_attempt"
+    __table_args__ = (
+        # One sitting per student per scheduled test. Null scheduled_test_id
+        # rows (self-serve mocks) are exempt, since NULLs don't collide.
+        UniqueConstraint(
+            "scheduled_test_id", "student_id", name="uq_mock_attempt_scheduled_student"
+        ),
+    )
 
     mock_test_id: Mapped[uuid.UUID] = mapped_column(
         GUID(), ForeignKey("mock_test.id", ondelete="RESTRICT"), nullable=False
@@ -305,6 +312,14 @@ class MockTestAttempt(UUIDPrimaryKeyMixin, Base):
     # Device/viewport the attempt ran on. "CBT realism" is only a claim we can
     # make if we know the student actually practised at exam-centre screen size.
     client_meta: Mapped[dict | None] = mapped_column(PortableJSON, nullable=True)
+
+    # Set when this attempt is a sitting of an admin-scheduled test. Nullable
+    # because self-serve mocks are still the common case; a scheduled sitting
+    # reuses this same attempt row so grading, the report, the error notebook
+    # and the learning model all keep working without a parallel path.
+    scheduled_test_id: Mapped[uuid.UUID | None] = mapped_column(
+        GUID(), ForeignKey("scheduled_test.id"), nullable=True
+    )
 
 
 class QuestionBookmark(UUIDPrimaryKeyMixin, Base):

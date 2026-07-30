@@ -26,6 +26,14 @@ if [[ -z "$PYTHON_BIN" ]]; then
   fi
 fi
 
+# Migrations before seed, always. The seed refuses to run against a schema
+# older than the code (it checks alembic_version), and the previous version of
+# this script went straight to seeding — so every new migration surfaced as a
+# failed start that looked like a seed bug rather than a missing upgrade.
+# Alembic is a no-op when the database is already at head.
+echo "→ Applying migrations…"
+"$PYTHON_BIN" -m alembic upgrade head
+
 echo "→ Seeding database (idempotent)…"
 "$PYTHON_BIN" -m app.db.seed
 

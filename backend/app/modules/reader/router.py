@@ -23,6 +23,7 @@ from app.db.models import (
     Subject,
 )
 from app.shared.deps import CurrentUser, get_current_student, get_session
+from app.shared.revision_cards import card_for_annotation
 
 router = APIRouter(prefix="/books", tags=["reader"])
 
@@ -292,6 +293,10 @@ async def create_annotation(
     )
     session.add(a)
     await session.flush()
+    # Highlighting a line is the student saying "this matters" — the strongest
+    # relevance signal in the app. Turn it into a spaced-recall card straight
+    # away rather than leaving it as a coloured mark that does nothing.
+    await card_for_annotation(session, a)
     return _annotation_out(a)
 
 

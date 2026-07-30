@@ -13,15 +13,94 @@ Class 12 chapter 9 is Biotechnology. The old pipeline named its output
 (`c11_ch09`, `c12_ch09`) instead — the eight chapters extracted before this
 change keep their original filenames so nothing is re-extracted needlessly.
 
-**Botany vs Zoology.** NEET splits Biology into two 45-question sections, and
-the product models them as separate subjects. The split below follows the
-standard NEET convention: plant-side and general biology chapters to Botany,
-animal/human-side chapters to Zoology.
+**Botany vs Zoology is a paper split, not a book split.** NEET divides Biology
+into two 45-question sections and the product models them as separate subjects
+so section-wise scoring works. But NCERT itself organises the syllabus into
+*units*, and that is what the UI groups by — see `UNITS`. Physics and Chemistry
+have units too and have no Botany/Zoology equivalent, so unit-based grouping is
+the one that survives a second subject arriving.
 """
 
 from __future__ import annotations
 
 from dataclasses import dataclass
+
+# Typical number of NEET questions drawn from each chapter, averaged over recent
+# years. These are public, widely published approximations — not an NTA figure —
+# and they exist to *rank* the syllabus, not to predict a paper. Being roughly
+# right is enough: the ordering barely moves if a chapter is off by one, and a
+# rough weightage beats the implicit assumption that all 32 chapters matter
+# equally, which is plainly false.
+TYPICAL_QUESTIONS: dict[tuple[str, int], int] = {
+    ("class_11", 1): 1,
+    ("class_11", 2): 3,
+    ("class_11", 3): 2,
+    ("class_11", 4): 3,
+    ("class_11", 5): 3,
+    ("class_11", 6): 2,
+    ("class_11", 7): 2,
+    ("class_11", 8): 4,
+    ("class_11", 9): 3,
+    ("class_11", 10): 2,
+    ("class_11", 11): 3,
+    ("class_11", 12): 2,
+    ("class_11", 13): 2,
+    ("class_11", 14): 2,
+    ("class_11", 15): 2,
+    ("class_11", 16): 2,
+    ("class_11", 17): 2,
+    ("class_11", 18): 2,
+    ("class_11", 19): 3,
+    ("class_12", 1): 4,
+    ("class_12", 2): 3,
+    ("class_12", 3): 2,
+    ("class_12", 4): 5,
+    ("class_12", 5): 5,
+    ("class_12", 6): 3,
+    ("class_12", 7): 3,
+    ("class_12", 8): 2,
+    ("class_12", 9): 3,
+    ("class_12", 10): 3,
+    ("class_12", 11): 3,
+    ("class_12", 12): 2,
+    ("class_12", 13): 2,
+}
+
+MARKS_PER_QUESTION = 4
+
+
+# The NCERT unit structure, which is how the textbook, the syllabus document and
+# students themselves organise the subject. Kept as ranges rather than repeated
+# on all 32 chapter lines: units are contiguous by construction, so a range is
+# both shorter and impossible to make internally inconsistent.
+#
+# This is the grouping the product uses, in preference to Botany/Zoology. That
+# split is a property of the NEET *paper* (two 45-question sections), not of the
+# books, and it has no counterpart in Physics or Chemistry — so building the UI
+# on it would have meant rebuilding the UI the day a second subject arrived.
+UNITS: dict[str, list[tuple[int, str, range]]] = {
+    "class_11": [
+        (1, "Diversity in the Living World", range(1, 5)),
+        (2, "Structural Organisation in Plants and Animals", range(5, 8)),
+        (3, "Cell: Structure and Function", range(8, 11)),
+        (4, "Plant Physiology", range(11, 14)),
+        (5, "Human Physiology", range(14, 20)),
+    ],
+    "class_12": [
+        (6, "Reproduction", range(1, 4)),
+        (7, "Genetics and Evolution", range(4, 7)),
+        (8, "Biology in Human Welfare", range(7, 9)),
+        (9, "Biotechnology and its Applications", range(9, 11)),
+        (10, "Ecology", range(11, 14)),
+    ],
+}
+
+
+def unit_for(ncert_class: str, number: int) -> tuple[int | None, str | None]:
+    for unit_number, title, chapters in UNITS.get(ncert_class, []):
+        if number in chapters:
+            return unit_number, title
+    return None, None
 
 
 @dataclass(frozen=True, slots=True)
@@ -30,10 +109,23 @@ class BiologyChapter:
     number: int               # NCERT chapter number *within its class*
     title: str
     slug: str
-    branch: str               # "botany" | "zoology"
+    branch: str               # "botany" | "zoology" — the NEET paper split
     pdf: str                  # filename inside the Data/Biology textbook folder
     header: str               # running-header text to strip during extraction
     file_key: str             # unique key for generated artefacts
+
+    @property
+    def weightage_marks(self) -> int:
+        """Marks this chapter is typically worth in the NEET paper."""
+        return TYPICAL_QUESTIONS.get((self.ncert_class, self.number), 2) * MARKS_PER_QUESTION
+
+    @property
+    def unit_number(self) -> int | None:
+        return unit_for(self.ncert_class, self.number)[0]
+
+    @property
+    def unit_title(self) -> str | None:
+        return unit_for(self.ncert_class, self.number)[1]
 
     @property
     def blocks_file(self) -> str:

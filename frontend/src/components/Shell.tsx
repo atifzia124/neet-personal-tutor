@@ -35,6 +35,10 @@ const STUDENT_NAV: NavGroup[] = [
     group: "Learn",
     items: [
       { href: "/read", label: "Read", icon: "read", match: ["/books"] },
+      // Only meaningful for students enrolled in an institute; the page says so
+      // rather than the nav item disappearing, because a missing item reads as
+      // a bug to a student whose friend has it.
+      { href: "/material", label: "Material", icon: "layers" },
       { href: "/tutor", label: "AI Tutor", icon: "chat" },
     ],
   },
@@ -65,6 +69,11 @@ const PARENT_NAV: NavGroup[] = [
 ];
 const ADMIN_NAV: NavGroup[] = [
   { group: null, items: [{ href: "/admin", label: "Content Ops", icon: "layers" }] },
+];
+// The institute console. A teacher is not a student with extra buttons — they
+// see batches and cohorts, never a syllabus or a practice queue.
+const TEACHER_NAV: NavGroup[] = [
+  { group: null, items: [{ href: "/institute", label: "Batches", icon: "users" }] },
 ];
 
 export function Shell({
@@ -106,7 +115,14 @@ export function Shell({
       </div>
     );
 
-  const groups = user.role === "student" ? STUDENT_NAV : user.role === "parent" ? PARENT_NAV : ADMIN_NAV;
+  const groups =
+    user.role === "student"
+      ? STUDENT_NAV
+      : user.role === "parent"
+      ? PARENT_NAV
+      : user.role === "teacher"
+      ? TEACHER_NAV
+      : ADMIN_NAV;
 
   const isActive = (item: NavItem) =>
     pathname === item.href ||
@@ -227,5 +243,6 @@ function initials(name: string) {
 export function homeFor(role: string) {
   if (role === "parent") return "/parent";
   if (role === "admin") return "/admin";
+  if (role === "teacher") return "/institute";
   return "/today";
 }

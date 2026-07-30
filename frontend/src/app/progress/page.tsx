@@ -83,6 +83,10 @@ function ProgressView() {
 function Overview() {
   const dash = useQuery({ queryKey: ["dashboard"], queryFn: () => apiGet("/analytics/dashboard") });
   const prog = useQuery({ queryKey: ["progress"], queryFn: () => apiGet("/progress") });
+  const readiness = useQuery({
+    queryKey: ["readiness"],
+    queryFn: () => apiGet("/analytics/readiness"),
+  });
 
   if (dash.isLoading || prog.isLoading) return <Spinner label="Loading your progress…" />;
   const d = dash.data;
@@ -137,6 +141,15 @@ function Overview() {
           </p>
         </Section>
       )}
+
+      {readiness.data && <MarksAtRisk data={readiness.data.marks_at_risk} />}
+      {readiness.data && (
+        <ConfidenceQuadrant
+          quadrant={readiness.data.quadrant}
+          concepts={readiness.data.confident_errors_by_concept ?? []}
+        />
+      )}
+      {readiness.data?.guess_audit && <GuessAudit data={readiness.data.guess_audit} />}
 
       <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
         <Stat
@@ -205,6 +218,231 @@ function Overview() {
         )}
       </Section>
     </div>
+  );
+}
+
+/**
+ * Marks at risk — the marks this student would lose if the exam were tomorrow,
+ * ranked by chapter.
+ *
+ * This replaces mastery percentage as the thing to act on. A 60% in a 4-mark
+ * chapter is not the problem an 85% in a 20-mark chapter is, and a percentage
+ * cannot express that. The ordering *is* the feature.
+ */
+function MarksAtRisk({ data }: { data: any }) {
+  if (!data?.chapters?.length) return null;
+  const total = data.total_marks_at_risk ?? 0;
+  const secured = data.secured_marks ?? 0;
+  const weight = data.total_weightage || 1;
+  const worst = data.chapters[0]?.marks_at_risk || 1;
+
+  return (
+    <Section
+      title="Marks at risk"
+      description="What you would lose if the exam were tomorrow — chapters ranked by marks, not by percentage."
+    >
+      <div className="flex flex-wrap items-end gap-6">
+        <div>
+          <div className="text-[2.75rem] font-semibold leading-none tracking-[-0.03em] tabular-nums text-danger-600">
+            {Math.round(total)}
+          </div>
+          <div className="mt-1 t-caption">marks at risk</div>
+        </div>
+        <div>
+          <div className="text-2xl font-semibold tabular-nums text-success-600">
+            {Math.round(secured)}
+          </div>
+          <div className="mt-0.5 t-caption">marks secured</div>
+        </div>
+        <div className="min-w-[10rem] flex-1">
+          <Bar value={secured / weight} color="bg-success-500" />
+          <div className="mt-1.5 text-xs text-slate-400">
+            of {weight} Biology marks covered by these chapters
+          </div>
+        </div>
+      </div>
+
+      <div className="mt-5 space-y-2">
+        {data.chapters.map((c: any) => (
+          <div key={c.chapter_id} className="flex items-center gap-3">
+            <span className="w-11 shrink-0 text-right text-sm font-semibold tabular-nums text-danger-600">
+              {Math.round(c.marks_at_risk)}
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="flex items-baseline justify-between gap-3">
+                <span className="truncate text-sm text-slate-700">{c.title}</span>
+                <span className="shrink-0 text-xs text-slate-400">
+                  {c.weightage_marks} marks · {Math.round(c.mastery * 100)}% mastery
+                </span>
+              </span>
+              <span className="mt-1 block">
+                <Bar value={c.marks_at_risk / worst} color="bg-danger-400" />
+              </span>
+            </span>
+          </div>
+        ))}
+      </div>
+    </Section>
+  );
+}
+
+/**
+ * The confidence quadrant.
+ *
+ * Splitting attempts by whether the student was sure *before* the answer was
+ * revealed turns one accuracy number into four, and only one of them is
+ * urgent: sure-and-wrong. A student never revises what they believe they
+ * already know, so those errors survive every revision pass untouched.
+ */
+function ConfidenceQuadrant({ quadrant: q, concepts }: { quadrant: any; concepts: any[] }) {
+  if (!q) return null;
+
+  if (q.tagged_attempts < q.min_attempts) {
+    return (
+      <Section title="Confidence check">
+        <p className="t-body">
+          Answer {q.min_attempts - q.tagged_attempts} more practice questions using{" "}
+          <b>I&apos;m sure</b> / <b>Not sure</b> and this will show which of your beliefs are
+          wrong — the mistakes that survive every revision because you don&apos;t know you&apos;re
+          making them.
+        </p>
+      </Section>
+    );
+  }
+
+  const cells = [
+    { label: "Sure and right", value: q.sure_correct, note: "Mastered — just revise", tone: "text-success-600", bg: "bg-success-50" },
+    { label: "Sure and wrong", value: q.sure_wrong, note: "Start here", tone: "text-danger-600", bg: "bg-danger-50" },
+    { label: "Unsure but right", value: q.unsure_correct, note: "Fragile, not solid", tone: "text-warning-600", bg: "bg-warning-50" },
+    { label: "Unsure and wrong", value: q.unsure_wrong, note: "A plain gap", tone: "text-slate-600", bg: "bg-slate-50" },
+  ];
+
+  return (
+    <Section
+      title="What you believe vs what's true"
+      description={`Based on ${q.tagged_attempts} questions where you said how sure you were.`}
+    >
+      {q.insight && (
+        <div className="mb-4">
+          <Callout tone={q.insight.severity === "high" ? "danger" : q.insight.severity === "good" ? "success" : "warning"} title={q.insight.title}>
+            {q.insight.detail}
+          </Callout>
+        </div>
+      )}
+
+      <div className="grid grid-cols-2 gap-3">
+        {cells.map((c) => (
+          <div key={c.label} className={`rounded-xl px-4 py-3 ${c.bg}`}>
+            <div className={`text-2xl font-semibold tabular-nums ${c.tone}`}>{c.value}</div>
+            <div className="mt-0.5 text-sm font-medium text-slate-700">{c.label}</div>
+            <div className="t-caption">{c.note}</div>
+          </div>
+        ))}
+      </div>
+
+      {/* Attempt strategy: the student's own break-even, not the textbook 20%. */}
+      {(q.expected_marks_when_sure !== null || q.expected_marks_when_unsure !== null) && (
+        <div className="mt-4 rounded-xl border border-slate-200/70 p-4">
+          <p className="t-eyebrow mb-2.5">On exam day, with +4 / −1</p>
+          <div className="space-y-1.5 text-sm">
+            {q.expected_marks_when_sure !== null && (
+              <MetricRow
+                label={`When you're sure (${Math.round(q.sure_accuracy * 100)}% right)`}
+                value={`${q.expected_marks_when_sure > 0 ? "+" : ""}${q.expected_marks_when_sure} marks`}
+              />
+            )}
+            {q.expected_marks_when_unsure !== null && (
+              <MetricRow
+                label={`When you're unsure (${Math.round(q.unsure_accuracy * 100)}% right)`}
+                value={`${q.expected_marks_when_unsure > 0 ? "+" : ""}${q.expected_marks_when_unsure} marks`}
+              />
+            )}
+          </div>
+          <p className="mt-2.5 t-caption">
+            Expected marks per question attempted. Anything above zero is worth attempting;
+            below zero, skipping scores better than guessing.
+          </p>
+        </div>
+      )}
+
+      {concepts.length > 0 && (
+        <div className="mt-4">
+          <p className="t-eyebrow mb-2">Where you were confident and wrong</p>
+          <div className="space-y-1.5">
+            {concepts.map((c) => (
+              <div
+                key={c.concept_id}
+                className="flex items-center justify-between gap-3 rounded-xl bg-slate-50 px-3.5 py-2 text-sm"
+              >
+                <span className="min-w-0">
+                  <span className="block truncate text-slate-700">{c.concept}</span>
+                  <span className="block t-caption">{c.chapter}</span>
+                </span>
+                <Badge tone="red">{c.confident_errors}x</Badge>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+    </Section>
+  );
+}
+
+/**
+ * What guessing cost, in marks and minutes.
+ *
+ * Under +4/−1 a guess only pays above 20% accuracy, and most students guess
+ * well below it — but nothing has ever shown them the bill. The minutes are
+ * usually the bigger loss and are entirely invisible in a score.
+ */
+function GuessAudit({ data }: { data: any }) {
+  if (!data || data.guesses === 0) return null;
+  const net = data.marks_from_guessing;
+  const v = data.verdict;
+
+  return (
+    <Section
+      title="What guessing cost you"
+      description="Questions you answered far faster than they warrant, or flagged as unsure."
+    >
+      {v && (
+        <div className="mb-4">
+          <Callout
+            tone={v.severity === "high" ? "danger" : v.severity === "good" ? "success" : "warning"}
+            title={v.title}
+          >
+            {v.detail}
+          </Callout>
+        </div>
+      )}
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        <div className="rounded-xl bg-slate-50 px-4 py-3">
+          <div className="text-2xl font-semibold tabular-nums text-slate-800">{data.guesses}</div>
+          <div className="t-caption">questions guessed</div>
+        </div>
+        <div className="rounded-xl bg-slate-50 px-4 py-3">
+          <div className="text-2xl font-semibold tabular-nums text-slate-800">
+            {data.accuracy != null ? `${Math.round(data.accuracy * 100)}%` : "—"}
+          </div>
+          <div className="t-caption">of them right (20% breaks even)</div>
+        </div>
+        <div className={`rounded-xl px-4 py-3 ${net < 0 ? "bg-danger-50" : "bg-success-50"}`}>
+          <div
+            className={`text-2xl font-semibold tabular-nums ${net < 0 ? "text-danger-600" : "text-success-600"}`}
+          >
+            {net > 0 ? "+" : ""}
+            {net}
+          </div>
+          <div className="t-caption">net marks</div>
+        </div>
+        <div className="rounded-xl bg-slate-50 px-4 py-3">
+          <div className="text-2xl font-semibold tabular-nums text-slate-800">
+            {data.minutes_spent}
+          </div>
+          <div className="t-caption">minutes spent</div>
+        </div>
+      </div>
+    </Section>
   );
 }
 

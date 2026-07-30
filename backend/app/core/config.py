@@ -44,6 +44,13 @@ class Settings(BaseSettings):
     # MUST be False in production so email verification is enforced.
     auth_auto_verify: bool = True
 
+    # ---- Institute content storage ----
+    # Where uploaded study material lands. Local disk for now, behind
+    # `app.shared.storage.Storage` so object storage is an adapter swap rather
+    # than a rewrite. Keep this OUT of any static mount: files are streamed
+    # through an authenticated route that checks the caller's institute first.
+    content_storage_dir: str = "./var/content"
+
     # ---- Email ----
     email_from: str = "Aarambh <no-reply@aarambh.app>"
     smtp_host: str = ""

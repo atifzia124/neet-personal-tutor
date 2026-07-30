@@ -51,6 +51,13 @@ export const ICONS = {
   trend: <path d="M3 17l6-6 4 4 8-8M15 7h6v6" />,
   layers: <path d="M12 3l9 5-9 5-9-5 9-5zm-9 9l9 5 9-5" />,
   chart: <path d="M4 20V10m6 10V4m6 16v-7m4 7H2" />,
+  users: (
+    <>
+      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+      <circle cx="9" cy="7" r="4" />
+      <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+    </>
+  ),
   monitor: (
     <>
       <rect x="2.5" y="4" width="19" height="13" rx="2" />

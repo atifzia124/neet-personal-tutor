@@ -10,6 +10,12 @@ Shape of the contract, and why:
   POST /exam/attempts/{id}/submit  grades from server state; carries no answers
   GET  /exam/attempts/{id}/report  the behavioural diagnosis
   GET  /exam/reports               recent CBT reports for trend views
+  GET  /exam/papers                the paper catalogue, derived from the syllabus
+  POST /exam/papers/{key}/build    draw a fresh paper; retakes are new questions
+  POST /exam/papers/custom         a paper over exactly the chapters chosen
+  POST /exam/papers/targeted       a paper aimed at where marks are being lost
+  GET  /exam/scheduled             published test series, with window state
+  POST /exam/scheduled/{id}/start  sit one — the window is checked server-side
 
 The submit endpoint deliberately accepts no answers. Everything the student did
 is already on the server, which is what makes a refresh survivable and a
@@ -18,6 +24,7 @@ tampered client pointless.
 
 from __future__ import annotations
 
+import uuid
 from datetime import datetime, timezone
 from typing import Any
 from uuid import UUID
@@ -30,6 +37,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.core.errors import DomainRuleError, NotFoundError
 from app.db.models import (
     CbtReport,
+    Chapter,
     ExamPattern,
     MockAttemptStatus,
     MockTest,
@@ -37,7 +45,12 @@ from app.db.models import (
 )
 from app.modules.assessment.cbt_report import CbtReportBuilder
 from app.modules.assessment.cbt_service import CbtService, SyncAction, navigation_for
+from app.modules.assessment.paper_catalogue import PaperCatalogue, allocate
 from app.shared.deps import CurrentUser, get_current_student, get_session
+from app.shared.guess_audit import guess_audit
+from app.shared.marks_at_risk import chapter_risk
+from app.shared.paper_builder import ChapterDraw, available_by_chapter, build_paper
+from app.shared.scheduled_tests import ScheduledTestService
 
 router = APIRouter(prefix="/exam", tags=["exam-cbt"])
 
@@ -116,6 +129,83 @@ class StartExamIn(BaseModel):
     client_meta: dict[str, Any] | None = None
 
 
+class PaperOut(BaseModel):
+    key: str
+    kind: str  # "full" | "unit" | "chapter"
+    title: str
+    subtitle: str
+    question_count: int
+    duration_minutes: int
+    available: int
+    buildable: bool
+    ncert_class: str | None
+    unit_number: int | None
+
+
+class BuiltPaperOut(BaseModel):
+    mock_test_id: UUID
+    title: str
+    total_questions: int
+    duration_minutes: int
+
+
+class CustomPaperIn(BaseModel):
+    chapter_ids: list[UUID] = Field(min_length=1, max_length=40)
+    question_count: int = Field(default=30, ge=5, le=180)
+    duration_minutes: int | None = Field(default=None, ge=5, le=360)
+    title: str | None = Field(default=None, max_length=200)
+
+
+class TargetedPaperIn(BaseModel):
+    question_count: int = Field(default=30, ge=5, le=180)
+
+
+def _paper_salt(student_id: uuid.UUID, key: str) -> str:
+    """Fresh questions on every build.
+
+    Salting on the moment as well as the student is what makes a retake a new
+    paper. A stable salt would re-serve the same 45 questions and turn the
+    second sitting into a test of memory rather than of biology.
+    """
+    return f"{student_id}:{key}:{datetime.now(timezone.utc).timestamp()}"
+
+
+class ScheduledTestOut(BaseModel):
+    id: UUID
+    title: str
+    description: str | None
+    opens_at: datetime
+    closes_at: datetime
+    duration_minutes: int
+    total_questions: int | None
+    # "upcoming" | "live" | "closed" — decided by the server, never the browser.
+    state: str
+    # This student's standing, so the card can say "sat it" rather than making
+    # them press Start to find out.
+    attempt_id: UUID | None
+    attempt_status: str | None
+    score: int | None
+    sat_count: int
+
+
+def _scheduled_out(row: dict) -> ScheduledTestOut:
+    test, window, attempt = row["test"], row["window"], row["attempt"]
+    return ScheduledTestOut(
+        id=test.id,
+        title=test.title,
+        description=test.description,
+        opens_at=window.opens_at,
+        closes_at=window.closes_at,
+        duration_minutes=test.duration_minutes,
+        total_questions=(test.blueprint or {}).get("total_questions"),
+        state=window.state,
+        attempt_id=attempt.id if attempt else None,
+        attempt_status=attempt.status.value if attempt else None,
+        score=attempt.score if attempt else None,
+        sat_count=row["sat_count"],
+    )
+
+
 class SyncActionIn(BaseModel):
     event_type: str = Field(max_length=40)
     question_id: UUID | None = None
@@ -182,6 +272,9 @@ class ReportOut(BaseModel):
     score: int | None = None
     max_score: int | None = None
     title: str | None = None
+    # Derived at read time from the attempt's own evaluations, so it needs no
+    # column and cannot drift from the scoring rules.
+    guess_audit: dict | None = None
 
 
 def _pattern_out(pattern: ExamPattern | None) -> PatternOut | None:
@@ -277,6 +370,229 @@ async def start_exam(
     return await _attempt_payload(
         session, service, attempt, mock, pattern, questions, resumed=False
     )
+
+
+@router.post(
+    "/scheduled/{scheduled_test_id}/start", response_model=AttemptOut, status_code=201
+)
+async def start_scheduled_exam(
+    scheduled_test_id: UUID,
+    body: StartExamIn,
+    principal: CurrentUser = Depends(get_current_student),
+    session: AsyncSession = Depends(get_session),
+) -> AttemptOut:
+    """Sit a scheduled test.
+
+    Separate from the self-serve start because the rules differ: the window is
+    checked here, and it is checked on the server. A UI that hides a closed test
+    is a courtesy; this is the part that makes "everyone sat it in the same
+    window" true.
+    """
+    assert principal.student_profile is not None
+    student_id = principal.student_profile.id
+    scheduled = ScheduledTestService(session)
+    test = await scheduled.assert_startable(scheduled_test_id, student_id)
+    if test.mock_test_id is None:  # pragma: no cover - publish always sets it
+        raise DomainRuleError("This test has no paper yet.", code="test_has_no_paper")
+
+    service = CbtService(session)
+    attempt, mock, pattern, questions = await service.start(
+        student_id=student_id,
+        mock_id=test.mock_test_id,
+        pattern_code=body.pattern_code,
+        client_meta=body.client_meta,
+        scheduled_test=test,
+    )
+    return await _attempt_payload(
+        session, service, attempt, mock, pattern, questions, resumed=False
+    )
+
+
+@router.get("/papers", response_model=list[PaperOut])
+async def list_papers(
+    _: CurrentUser = Depends(get_current_student),
+    session: AsyncSession = Depends(get_session),
+) -> list[PaperOut]:
+    """Everything a student can sit, derived from the syllabus.
+
+    `available` is computed with the same filter the draw uses, so a paper shown
+    as buildable can always be built — the shortfall is surfaced here instead of
+    after the student presses Start.
+    """
+    templates = await PaperCatalogue(session).templates()
+    return [
+        PaperOut(
+            key=t.key,
+            kind=t.kind,
+            title=t.title,
+            subtitle=t.subtitle,
+            question_count=t.question_count,
+            duration_minutes=t.duration_minutes,
+            available=t.available,
+            buildable=t.is_buildable,
+            ncert_class=t.ncert_class,
+            unit_number=t.unit_number,
+        )
+        for t in templates
+    ]
+
+
+@router.post("/papers/{key}/build", response_model=BuiltPaperOut, status_code=201)
+async def build_catalogue_paper(
+    key: str,
+    principal: CurrentUser = Depends(get_current_student),
+    session: AsyncSession = Depends(get_session),
+) -> BuiltPaperOut:
+    """Draw a fresh paper from the bank and hand back its id to start.
+
+    Built per request rather than seeded, and salted per student and moment, so
+    retaking a unit test is a new paper rather than a memory test of the last
+    one.
+    """
+    assert principal.student_profile is not None
+    template = await PaperCatalogue(session).get(key)
+    if template is None:
+        raise NotFoundError("Paper not found", code="paper_not_found")
+
+    mock = await build_paper(
+        session,
+        title=template.title,
+        draws=template.draws,
+        salt=_paper_salt(principal.student_profile.id, key),
+        duration_minutes=template.duration_minutes,
+        allow_shortfall=True,
+    )
+    await session.commit()
+    return BuiltPaperOut(
+        mock_test_id=mock.id,
+        title=mock.title,
+        total_questions=mock.total_questions,
+        duration_minutes=mock.duration_minutes,
+    )
+
+
+@router.post("/papers/custom", response_model=BuiltPaperOut, status_code=201)
+async def build_custom_paper(
+    body: CustomPaperIn,
+    principal: CurrentUser = Depends(get_current_student),
+    session: AsyncSession = Depends(get_session),
+) -> BuiltPaperOut:
+    """A paper over exactly the chapters the student chose.
+
+    Questions are spread across the chosen chapters by NEET weightage, not
+    evenly — picking Ecology and The Living World together should not give them
+    equal airtime when NEET does not.
+    """
+    assert principal.student_profile is not None
+    caps = await available_by_chapter(session)
+    rows = (
+        await session.execute(
+            select(Chapter).where(
+                Chapter.id.in_(body.chapter_ids), Chapter.deleted_at.is_(None)
+            )
+        )
+    ).scalars().all()
+    if not rows:
+        raise NotFoundError("No such chapters", code="chapters_not_found")
+
+    weights = {c.id: (c.neet_weightage_marks or 4) for c in rows}
+    alloc = allocate(weights, body.question_count, caps)
+    if not alloc:
+        raise DomainRuleError(
+            "Those chapters have no questions yet.", code="empty_paper"
+        )
+
+    mock = await build_paper(
+        session,
+        title=body.title or f"Custom paper · {len(rows)} chapters",
+        draws=[ChapterDraw(cid, n) for cid, n in alloc.items()],
+        salt=_paper_salt(principal.student_profile.id, "custom"),
+        duration_minutes=body.duration_minutes or sum(alloc.values()),
+        allow_shortfall=True,
+    )
+    await session.commit()
+    return BuiltPaperOut(
+        mock_test_id=mock.id,
+        title=mock.title,
+        total_questions=mock.total_questions,
+        duration_minutes=mock.duration_minutes,
+    )
+
+
+@router.post("/papers/targeted", response_model=BuiltPaperOut, status_code=201)
+async def build_targeted_paper(
+    body: TargetedPaperIn,
+    principal: CurrentUser = Depends(get_current_student),
+    session: AsyncSession = Depends(get_session),
+) -> BuiltPaperOut:
+    """A paper aimed at where this student is losing the most marks.
+
+    Chapters are ranked by marks at risk — NEET weightage multiplied by how much
+    of it the student is currently getting wrong — rather than by raw accuracy.
+    A 60% in a 4-mark chapter is not the problem an 85% in a 20-mark chapter is,
+    and a test built on accuracy alone would keep sending them to the former.
+
+    A student with no history yet gets the heaviest chapters instead, which is
+    the right place to start when nothing is known.
+    """
+    assert principal.student_profile is not None
+    student_id = principal.student_profile.id
+
+    ranked = await chapter_risk(session, student_id)
+    chapter_ids = [uuid.UUID(r["chapter_id"]) for r in ranked[:8]]
+
+    if not chapter_ids:
+        chapter_ids = list(
+            (
+                await session.execute(
+                    select(Chapter.id)
+                    .where(Chapter.deleted_at.is_(None))
+                    .order_by(Chapter.neet_weightage_marks.desc().nullslast())
+                    .limit(8)
+                )
+            ).scalars().all()
+        )
+    rows = (
+        await session.execute(select(Chapter).where(Chapter.id.in_(chapter_ids)))
+    ).scalars().all()
+
+    caps = await available_by_chapter(session)
+    weights = {c.id: (c.neet_weightage_marks or 4) for c in rows}
+    alloc = allocate(weights, body.question_count, caps)
+    if not alloc:
+        raise DomainRuleError("No questions available yet.", code="empty_paper")
+
+    mock = await build_paper(
+        session,
+        title="Weak areas — targeted paper",
+        draws=[ChapterDraw(cid, n) for cid, n in alloc.items()],
+        salt=_paper_salt(student_id, "targeted"),
+        duration_minutes=sum(alloc.values()),
+        allow_shortfall=True,
+    )
+    await session.commit()
+    return BuiltPaperOut(
+        mock_test_id=mock.id,
+        title=mock.title,
+        total_questions=mock.total_questions,
+        duration_minutes=mock.duration_minutes,
+    )
+
+
+@router.get("/scheduled", response_model=list[ScheduledTestOut])
+async def list_scheduled_tests(
+    principal: CurrentUser = Depends(get_current_student),
+    session: AsyncSession = Depends(get_session),
+) -> list[ScheduledTestOut]:
+    """Every published test with its window state and this student's standing.
+
+    Closed tests stay in the list. A student who missed one should see that it
+    happened rather than find a gap, and one who sat it needs the way back to
+    their report.
+    """
+    assert principal.student_profile is not None
+    rows = await ScheduledTestService(session).list_for_student(principal.student_profile.id)
+    return [_scheduled_out(r) for r in rows]
 
 
 # ------------------------------------------------------------------- resume
@@ -404,7 +720,11 @@ async def get_report(
         )
     report = await CbtReportBuilder(session).build(attempt)
     mock = await session.get(MockTest, attempt.mock_test_id)
-    return _report_out(report, attempt=attempt, title=mock.title if mock else None)
+    out = _report_out(report, attempt=attempt, title=mock.title if mock else None)
+    out.guess_audit = await guess_audit(
+        session, principal.student_profile.id, mock_attempt_id=attempt.id
+    )
+    return out
 
 
 @router.get("/reports", response_model=list[ReportOut])

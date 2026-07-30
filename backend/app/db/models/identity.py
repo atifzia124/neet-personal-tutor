@@ -32,6 +32,9 @@ class UserRole(str, enum.Enum):
     student = "student"
     parent = "parent"
     admin = "admin"
+    # An institute's teacher or owner. Scoped to one organisation and able to
+    # see students only through batches in it — see `app/shared/tenancy.py`.
+    teacher = "teacher"
 
 
 class AccountStatus(str, enum.Enum):

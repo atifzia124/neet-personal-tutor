@@ -88,7 +88,12 @@ EXAM_PATTERNS: list[dict[str, Any]] = [
         },
         "is_provisional": False,
         "is_default": False,
-        "source_note": "The outgoing pen-and-paper pattern, kept for droppers sitting NEET 2026.",
+        # Inactive: NEET 2026 has been and gone, so everyone using this product
+        # is training for the 2027 computer-based paper. Offering an OMR mode
+        # alongside it only invites a student to practise the wrong interface.
+        # The row stays so past attempts keep resolving their pattern.
+        "is_active": False,
+        "source_note": "The outgoing pen-and-paper pattern. Retired — NEET 2027 is computer-based.",
     },
     {
         "code": "neet_cbt_sectional",

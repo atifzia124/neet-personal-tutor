@@ -277,3 +277,84 @@ DEFAULT_NAVIGATION: dict = {
     "autosave_seconds": 10,
     "warn_minutes_remaining": [30, 10, 5],
 }
+
+
+class ScheduledTestStatus(str, enum.Enum):
+    """Lifecycle of an admin-authored test.
+
+    `draft` is separate from `published` on purpose: building a paper and
+    committing to a date are different decisions, and a half-built paper
+    appearing on students' screens is the failure mode worth designing out.
+    `cancelled` is kept rather than deleted so a student who already sat it
+    still has their result.
+    """
+
+    draft = "draft"
+    published = "published"
+    cancelled = "cancelled"
+
+
+class ScheduledTest(UUIDPrimaryKeyMixin, TimestampMixin, Base):
+    """An admin-scheduled test that opens and closes at a fixed time.
+
+    This is the virtual equivalent of the mock exam a coaching centre runs on a
+    Sunday morning: everyone sits the same paper in the same window, so the
+    resulting scores are comparable in a way that self-serve practice never is.
+    That comparability is the entire point — it is why the window is enforced on
+    the server (see `ScheduledTestService`) rather than merely hidden in the UI.
+
+    The paper is built once at publish time from the seeded question bank
+    according to `blueprint`, then frozen into `MockTestQuestion` rows. Building
+    per-student would be a different exam for each of them; building at publish
+    time means a leaked screenshot is a leak of the real paper, which is the
+    same risk a physical centre carries and the same one invigilation addresses.
+    """
+
+    __tablename__ = "scheduled_test"
+
+    title: Mapped[str] = mapped_column(String(200), nullable=False)
+    description: Mapped[str | None] = mapped_column(Text, nullable=True)
+
+    # The paper. Created when the test is published.
+    mock_test_id: Mapped[uuid.UUID | None] = mapped_column(
+        GUID(), ForeignKey("mock_test.id", ondelete="RESTRICT"), nullable=True
+    )
+    exam_pattern_id: Mapped[uuid.UUID | None] = mapped_column(
+        GUID(), ForeignKey("exam_pattern.id"), nullable=True
+    )
+
+    # How to draw the paper from the bank:
+    #   {"chapters": [{"chapter_id": "...", "count": 20}, ...], "difficulty_mix": {...}}
+    # Kept as data so the same test can be rebuilt, audited, or cloned for the
+    # next batch without anyone re-deriving what was intended.
+    blueprint: Mapped[dict | None] = mapped_column(PortableJSON, nullable=True)
+
+    status: Mapped[ScheduledTestStatus] = mapped_column(
+        Enum(ScheduledTestStatus, name="scheduled_test_status"),
+        default=ScheduledTestStatus.draft,
+        nullable=False,
+        index=True,
+    )
+
+    # The window. Both are absolute UTC instants; the client renders them in
+    # local time but never decides whether they have passed.
+    opens_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, index=True)
+    closes_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    # Minutes allowed once started. Separate from the window: a 180-minute paper
+    # in a 240-minute window lets students choose when to start, while still
+    # guaranteeing everyone gets the same time on the clock.
+    duration_minutes: Mapped[int] = mapped_column(SmallInteger, nullable=False)
+
+    # Null means platform-wide. Set means the test belongs to one institute and
+    # is offered only to its batches — two institutes' series never mix.
+    organisation_id: Mapped[uuid.UUID | None] = mapped_column(
+        GUID(), ForeignKey("organisation.id", ondelete="CASCADE"), nullable=True
+    )
+    batch_id: Mapped[uuid.UUID | None] = mapped_column(
+        GUID(), ForeignKey("batch.id", ondelete="CASCADE"), nullable=True
+    )
+
+    created_by_id: Mapped[uuid.UUID | None] = mapped_column(
+        GUID(), ForeignKey("app_user.id", ondelete="SET NULL"), nullable=True
+    )
+    published_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)

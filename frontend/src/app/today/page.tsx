@@ -49,6 +49,7 @@ function Dashboard() {
   const weekly = useQuery({ queryKey: ["weekly"], queryFn: () => apiGet("/analytics/weekly") });
   const plan = useQuery({ queryKey: ["plan-today"], queryFn: () => apiGet("/planner/today") });
   const notebook = useQuery({ queryKey: ["notebook-summary"], queryFn: () => apiGet("/notebook/summary") });
+  const readiness = useQuery({ queryKey: ["readiness"], queryFn: () => apiGet("/analytics/readiness") });
 
   if (profile.isLoading || dash.isLoading) return <Spinner label="Loading your day…" />;
 
@@ -121,11 +122,29 @@ function Dashboard() {
         </Callout>
       )}
 
+      {/* A confident wrong answer outranks everything else on this page: the
+          student will not revise it, because they do not know it is wrong. */}
+      {readiness.data?.quadrant?.insight?.code === "dangerous_misconceptions" && (
+        <Callout
+          tone="danger"
+          title={readiness.data.quadrant.insight.title}
+          action={
+            <Link href="/progress" className="btn-ghost btn-sm">
+              See which
+            </Link>
+          }
+        >
+          {readiness.data.quadrant.insight.detail}
+        </Callout>
+      )}
+
       {/* --------------------------- 2. what needs you -------------------- */}
       <NeedsYou
         revisions={d?.revisions_due ?? 0}
         mistakes={notebook.data?.mistakes ?? 0}
         weakCount={d?.weak_concepts?.length ?? 0}
+        marksAtRisk={readiness.data?.marks_at_risk?.total_marks_at_risk ?? 0}
+        topChapter={readiness.data?.marks_at_risk?.chapters?.[0] ?? null}
       />
 
       {/* --------------------------- 3. today's plan ---------------------- */}
@@ -235,12 +254,26 @@ function NeedsYou({
   revisions,
   mistakes,
   weakCount,
+  marksAtRisk,
+  topChapter,
 }: {
   revisions: number;
   mistakes: number;
   weakCount: number;
+  marksAtRisk: number;
+  topChapter: { title: string; marks_at_risk: number } | null;
 }) {
   const items = [
+    // Ranked first because it is the only one that says what to *do* next
+    // rather than how much is outstanding.
+    marksAtRisk > 0 &&
+      topChapter && {
+        href: "/progress",
+        icon: "trend" as IconName,
+        count: Math.round(marksAtRisk),
+        label: `marks at risk · start with ${topChapter.title}`,
+        tone: "text-danger-600",
+      },
     revisions > 0 && {
       href: "/revision",
       icon: "refresh" as IconName,
@@ -257,7 +290,7 @@ function NeedsYou({
     },
     weakCount > 0 && {
       href: "/progress",
-      icon: "trend" as IconName,
+      icon: "spark" as IconName,
       count: weakCount,
       label: `weak concept${weakCount === 1 ? "" : "s"} flagged`,
       tone: "text-warning-600",
@@ -273,7 +306,7 @@ function NeedsYou({
   if (!items.length) return null;
 
   return (
-    <div className="grid gap-3 sm:grid-cols-3">
+    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
       {items.map((it) => (
         <Link key={it.href} href={it.href} className="card card-hover flex items-center gap-3.5">
           <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-slate-50 text-slate-400">

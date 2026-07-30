@@ -88,6 +88,18 @@ class Chapter(UUIDPrimaryKeyMixin, TimestampMixin, SoftDeleteMixin, Base):
     chapter_number: Mapped[int | None] = mapped_column(SmallInteger, nullable=True)
     description: Mapped[str | None] = mapped_column(Text, nullable=True)
     display_order: Mapped[int] = mapped_column(SmallInteger, default=0, nullable=False)
+    # The NCERT unit this chapter belongs to ("Unit III — Cell: Structure and
+    # Function"). Every NCERT science textbook groups its chapters into units,
+    # so this is the one heading students, teachers and the syllabus document
+    # all share — unlike Botany/Zoology, which is a NEET paper split rather than
+    # a textbook one and has no counterpart in Physics or Chemistry.
+    unit_number: Mapped[int | None] = mapped_column(SmallInteger, nullable=True)
+    unit_title: Mapped[str | None] = mapped_column(String(200), nullable=True)
+    # Marks this chapter is typically worth in NEET. Drives "marks at risk",
+    # which ranks the syllabus by what the student stands to lose rather than by
+    # mastery percentage — a 60% in a 4-mark chapter is not the problem an 85%
+    # in a 20-mark chapter is. Approximate and editable; see biology_catalogue.
+    neet_weightage_marks: Mapped[int | None] = mapped_column(SmallInteger, nullable=True)
 
     subject: Mapped[Subject] = relationship(back_populates="chapters")
     concepts: Mapped[list[Concept]] = relationship(

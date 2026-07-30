@@ -102,7 +102,12 @@ type Phase = "loading" | "launcher" | "instructions" | "running" | "result" | "r
 function Cbt() {
   const [phase, setPhase] = useState<Phase>("loading");
   const [attempt, setAttempt] = useState<Attempt | null>(null);
-  const [pendingStart, setPendingStart] = useState<{ mockId: string; patternCode: string } | null>(null);
+  // Either a self-serve paper or a scheduled sitting. Both go through the same
+  // instructions screen — a scheduled test is not a different exam, it just has
+  // a different door.
+  const [pendingStart, setPendingStart] = useState<
+    { startPath: string; scheduled: boolean } | null
+  >(null);
   const [result, setResult] = useState<any>(null);
   const [report, setReport] = useState<CbtReportData | null>(null);
   const [error, setError] = useState("");
@@ -146,8 +151,8 @@ function Cbt() {
   if (phase === "instructions" && pendingStart)
     return (
       <Instructions
-        mockId={pendingStart.mockId}
-        patternCode={pendingStart.patternCode}
+        startPath={pendingStart.startPath}
+        scheduled={pendingStart.scheduled}
         onCancel={() => setPhase("launcher")}
         onStarted={(a) => {
           setAttempt(a);
@@ -190,142 +195,300 @@ function Cbt() {
         setReport(r);
         setPhase("report");
       }}
-      onLaunch={(mockId, patternCode) => {
-        setPendingStart({ mockId, patternCode });
+      onLaunch={(mockId) => {
+        setPendingStart({ startPath: `/exam/mocks/${mockId}/start`, scheduled: false });
+        setPhase("instructions");
+      }}
+      onLaunchScheduled={(testId) => {
+        setPendingStart({ startPath: `/exam/scheduled/${testId}/start`, scheduled: true });
         setPhase("instructions");
       }}
     />
   );
 }
 
-/* =============================== launcher ============================ */
+/* ================================ lobby ============================== */
 
+type ScheduledTest = {
+  id: string;
+  title: string;
+  description: string | null;
+  opens_at: string;
+  closes_at: string;
+  duration_minutes: number;
+  total_questions: number | null;
+  state: "upcoming" | "live" | "closed";
+  attempt_id: string | null;
+  attempt_status: string | null;
+  score: number | null;
+  sat_count: number;
+};
+
+type Paper = {
+  key: string;
+  kind: "full" | "unit" | "chapter";
+  title: string;
+  subtitle: string;
+  question_count: number;
+  duration_minutes: number;
+  available: number;
+  buildable: boolean;
+  ncert_class: string | null;
+  unit_number: number | null;
+};
+
+type BuiltPaper = { mock_test_id: string; title: string; total_questions: number };
+
+const CLASS_LABEL: Record<string, string> = { class_11: "Class 11", class_12: "Class 12" };
+const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
+
+const DATE_FMT: Intl.DateTimeFormatOptions = {
+  weekday: "short",
+  day: "numeric",
+  month: "short",
+  hour: "2-digit",
+  minute: "2-digit",
+};
+
+function relative(iso: string, suffix: string): string {
+  const ms = new Date(iso).getTime() - Date.now();
+  const mins = Math.round(Math.abs(ms) / 60000);
+  if (mins < 60) return `${mins}m ${suffix}`;
+  const hours = Math.floor(mins / 60);
+  if (hours < 24) return `${hours}h ${mins % 60}m ${suffix}`;
+  const days = Math.round(hours / 24);
+  return `${days} day${days === 1 ? "" : "s"} ${suffix}`;
+}
+
+/**
+ * The exam lobby.
+ *
+ * Two things drove this layout. First, **a full-length paper is the point.** A
+ * student who has never sat 90 questions in 90 minutes does not know whether
+ * they can, and no number of 20-question chapter tests answers that question —
+ * so it is the first thing on the screen, not the last.
+ *
+ * Second, **nothing here is a hand-written list.** The old screen offered three
+ * papers because three had been written into the seed, and two of them happened
+ * to be Biotechnology and Human Physiology. Everything below is derived from
+ * the syllabus and the bank, so a chapter gaining questions gains a paper.
+ *
+ * The exam-pattern selector is gone. NEET 2027 is computer-based; offering an
+ * OMR mode alongside it only invited practice on an interface that will not
+ * exist. Each paper now carries its own length and clock, at the real exam's
+ * one-minute-per-question pace.
+ */
 function Launcher({
   onLaunch,
+  onLaunchScheduled,
   onOpenReport,
   error,
   onError,
 }: {
-  onLaunch: (mockId: string, patternCode: string) => void;
+  onLaunch: (mockId: string) => void;
+  onLaunchScheduled: (testId: string) => void;
   onOpenReport: (report: CbtReportData) => void;
   error: string;
   onError: (e: string) => void;
 }) {
-  const patterns = useQuery({ queryKey: ["exam-patterns"], queryFn: () => apiGet<Pattern[]>("/exam/patterns") });
-  const mocks = useQuery({ queryKey: ["mocks"], queryFn: () => apiGet<any[]>("/mocks") });
+  const [busy, setBusy] = useState("");
+  const [showChapters, setShowChapters] = useState(false);
+  const [building, setBuilding] = useState(false);
+
+  const papers = useQuery({ queryKey: ["exam-papers"], queryFn: () => apiGet<Paper[]>("/exam/papers") });
   const reports = useQuery({ queryKey: ["cbt-reports"], queryFn: () => apiGet<CbtReportData[]>("/exam/reports") });
-  // Inherited from the old Mock Tests page when it folded into this one — a
-  // student's score history must survive the merge.
   const history = useQuery({ queryKey: ["mock-history"], queryFn: () => apiGet<any[]>("/mock-attempts") });
+  const scheduled = useQuery({
+    queryKey: ["scheduled-tests"],
+    queryFn: () => apiGet<ScheduledTest[]>("/exam/scheduled"),
+    // The window moves whether or not the tab does, so a lobby left open must
+    // not keep offering a test that has since closed.
+    refetchInterval: 60_000,
+  });
   const reportByAttempt = new Map((reports.data ?? []).map((r) => [r.mock_attempt_id, r]));
 
-  const [patternCode, setPatternCode] = useState<string>("");
-  const active = patterns.data?.find((p) => p.code === patternCode) ?? patterns.data?.find((p) => p.is_default);
-
-  useEffect(() => {
-    if (!patternCode && patterns.data?.length) {
-      setPatternCode((patterns.data.find((p) => p.is_default) ?? patterns.data[0]).code);
+  /** Build a paper, then hand the mock id to the instructions screen. */
+  async function build(path: string, body: any, tag: string) {
+    onError("");
+    setBusy(tag);
+    setBuilding(true);
+    try {
+      const built = await apiPost<BuiltPaper>(path, body);
+      onLaunch(built.mock_test_id);
+    } catch (err) {
+      onError(err instanceof ApiError ? err.message : "Could not build that paper");
+    } finally {
+      setBusy("");
+      setBuilding(false);
     }
-  }, [patterns.data, patternCode]);
+  }
+
+  const all = papers.data ?? [];
+  const full = all.filter((p) => p.kind === "full");
+  const units = all.filter((p) => p.kind === "unit");
+  const chapters = all.filter((p) => p.kind === "chapter");
+
+  const tests = scheduled.data ?? [];
+  const live = tests.filter((t) => t.state === "live" && !t.attempt_id);
+  const upcoming = tests.filter((t) => t.state === "upcoming");
+  const closed = tests.filter((t) => t.state === "closed" || t.attempt_id);
 
   return (
     <div className="animate-fade-up space-y-6">
       <PageHeader
         eyebrow="Practise"
         title="Exams"
-        subtitle="NEET-UG moves to computer-based testing. This is the exam interface — the same rules, the same palette, and the same trap where selecting an option isn't the same as saving it."
+        subtitle="NEET 2027 is computer-based. Every paper here runs in the real interface, at the real pace — one minute per question."
       />
 
       {error && <Callout tone="danger">{error}</Callout>}
 
-      {/* ---- pattern selector: the blueprint is config, and we say so ---- */}
-      <Section
-        title="Exam pattern"
-        description="The blueprint is versioned configuration, not hard-coded — so a change from NTA is a settings change."
-        action={active?.is_provisional ? <Badge tone="amber">provisional</Badge> : undefined}
-      >
-        {patterns.isLoading ? (
-          <Spinner />
-        ) : (
-          <>
-            <div className="grid gap-2 sm:grid-cols-2">
-              {patterns.data?.map((p) => {
-                const on = active?.code === p.code;
-                return (
-                  <button
-                    key={p.code}
-                    onClick={() => setPatternCode(p.code)}
-                    aria-pressed={on}
-                    className={`rounded-xl border px-3.5 py-3 text-left transition ${
-                      on
-                        ? "border-brand-500 bg-brand-50/70 ring-1 ring-brand-200"
-                        : "border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50"
-                    }`}
-                  >
-                    <div className="text-sm font-medium text-slate-900">{p.label}</div>
-                    <div className="mt-0.5 t-caption">
-                      {p.total_questions} Q · {p.duration_minutes} min · +{p.marks_correct}/
-                      {p.marks_incorrect} · {p.mode.toUpperCase()}
-                    </div>
-                  </button>
-                );
-              })}
-            </div>
-            {active?.source_note && (
-              <p className="mt-3 rounded-xl bg-warning-50 px-3.5 py-2.5 text-xs leading-relaxed text-warning-700 ring-1 ring-inset ring-warning-200/70">
-                {active.source_note}
-              </p>
-            )}
-          </>
-        )}
-      </Section>
-
-      {/* ---- papers ---- */}
-      <Section title="Available papers" variant="plain">
-        {mocks.isLoading ? (
-          <Spinner />
-        ) : mocks.data?.length ? (
-          <div className="grid gap-4 md:grid-cols-2">
-            {mocks.data.map((m: any) => (
-              <div key={m.id} className="card card-hover flex flex-col">
-                <div className="flex items-start justify-between gap-2">
-                  <h3 className="t-heading">{m.title}</h3>
-                  <Badge tone="purple">{m.mock_type}</Badge>
-                </div>
-                <p className="mt-1 t-caption">
-                  {m.total_questions} questions · delivered under{" "}
-                  {active?.label ?? "the default pattern"}
-                </p>
-                <div className="mt-4 flex items-center gap-3">
-                  <button
-                    className="btn-primary"
-                    onClick={() => {
-                      onError("");
-                      onLaunch(m.id, active?.code ?? "");
-                    }}
-                  >
-                    Start
-                    <Icon name="arrowRight" size={15} />
-                  </button>
-                  <span className="text-xs text-slate-400">instructions screen first</span>
-                </div>
-              </div>
+      {/* ---- 1. scheduled: the only thing with a deadline ---- */}
+      {(live.length > 0 || upcoming.length > 0) && (
+        <Section
+          title="Test series"
+          description="Scheduled papers — everyone sits the same questions in the same window."
+        >
+          <div className="grid gap-3 md:grid-cols-2">
+            {live.map((t) => (
+              <ScheduledCard key={t.id} test={t} onStart={() => onLaunchScheduled(t.id)} />
+            ))}
+            {upcoming.map((t) => (
+              <ScheduledCard key={t.id} test={t} />
             ))}
           </div>
+        </Section>
+      )}
+
+      {/* ---- 2. full length: the paper that actually answers "am I ready" ---- */}
+      <Section
+        title="Full length"
+        description="The whole syllabus, weighted the way NEET weights it. This is the one that tells you where you stand."
+      >
+        {papers.isLoading ? (
+          <Spinner />
         ) : (
-          <EmptyState icon="monitor" title="No papers available yet" message="Check back soon." />
+          <div className="grid gap-3 md:grid-cols-2">
+            {full.map((p) => (
+              <button
+                key={p.key}
+                disabled={!!busy || !p.buildable}
+                onClick={() => build(`/exam/papers/${p.key}/build`, {}, p.key)}
+                className="flex flex-col items-start rounded-xl border border-brand-200 bg-gradient-to-br from-white to-brand-50/60 px-4 py-4 text-left transition hover:border-brand-400 disabled:opacity-50"
+              >
+                <span className="flex w-full items-start justify-between gap-2">
+                  <span className="t-heading">{p.title}</span>
+                  <Badge tone="brand">
+                    {p.question_count} Q · {p.duration_minutes} min
+                  </Badge>
+                </span>
+                <span className="mt-1 t-caption">{p.subtitle}</span>
+                <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-brand-700">
+                  {busy === p.key ? "Building…" : "Start"}
+                  <Icon name="arrowRight" size={15} />
+                </span>
+              </button>
+            ))}
+
+            {/* Targeted sits beside full-length because it is the other paper
+                worth taking without thinking about it. */}
+            <button
+              disabled={!!busy}
+              onClick={() => build("/exam/papers/targeted", { question_count: 30 }, "targeted")}
+              className="flex flex-col items-start rounded-xl border border-slate-200 bg-white px-4 py-4 text-left transition hover:border-brand-300 hover:bg-brand-50/40 disabled:opacity-50"
+            >
+              <span className="flex w-full items-start justify-between gap-2">
+                <span className="t-heading">Target my weak areas</span>
+                <Badge>30 Q · 30 min</Badge>
+              </span>
+              <span className="mt-1 t-caption">
+                Built from the chapters costing you the most marks — weightage against mastery,
+                not raw accuracy.
+              </span>
+              <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-brand-700">
+                {busy === "targeted" ? "Building…" : "Start"}
+                <Icon name="arrowRight" size={15} />
+              </span>
+            </button>
+          </div>
         )}
       </Section>
 
-      {/* ---- past attempts: technique should improve across attempts ---- */}
-      {!!history.data?.length && (
+      {/* ---- 3. unit tests ---- */}
+      {units.length > 0 && (
+        <Section title="Unit tests" description="One per NCERT unit, sized to what the unit is worth in NEET.">
+          <div className="space-y-4">
+            {["class_11", "class_12"].map((cls) => {
+              const rows = units.filter((u) => u.ncert_class === cls);
+              if (!rows.length) return null;
+              return (
+                <div key={cls}>
+                  <div className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-400">
+                    {CLASS_LABEL[cls] ?? cls}
+                  </div>
+                  <div className="grid gap-2 sm:grid-cols-2">
+                    {rows.map((p) => (
+                      <PaperRow
+                        key={p.key}
+                        paper={p}
+                        badge={p.unit_number ? `Unit ${ROMAN[p.unit_number] ?? p.unit_number}` : undefined}
+                        busy={busy === p.key || !!busy}
+                        loading={busy === p.key}
+                        onStart={() => build(`/exam/papers/${p.key}/build`, {}, p.key)}
+                      />
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </Section>
+      )}
+
+      {/* ---- 4. chapter tests + custom ---- */}
+      <Section
+        title="Chapter tests"
+        description="Twenty questions on one chapter — the right thing to take straight after revising it."
+        action={
+          <button className="link-action text-xs" onClick={() => setShowChapters((v) => !v)}>
+            {showChapters ? "Hide" : `Show all ${chapters.length}`}
+          </button>
+        }
+      >
+        <div className="grid gap-2 sm:grid-cols-2">
+          {(showChapters ? chapters : chapters.slice(0, 4)).map((p) => (
+            <PaperRow
+              key={p.key}
+              paper={p}
+              busy={!!busy}
+              loading={busy === p.key}
+              onStart={() => build(`/exam/papers/${p.key}/build`, {}, p.key)}
+            />
+          ))}
+        </div>
+        <CustomPaperBuilder busy={!!busy} onBuild={(body) => build("/exam/papers/custom", body, "custom")} />
+      </Section>
+
+      {/* ---- 5. results ---- */}
+      {(!!history.data?.length || closed.length > 0) && (
         <Section
-          title="Past attempts"
+          title="Your results"
           description="Exam technique is a skill with a learning curve — these sit side by side on purpose."
           variant="flush"
         >
           <div>
-            {history.data.map((h: any) => {
+            {closed.map((t) => (
+              <div key={t.id} className="row">
+                <div className="flex min-w-0 items-center gap-2.5">
+                  <span className="truncate text-sm font-medium text-slate-900">{t.title}</span>
+                  {t.attempt_id ? <Badge tone="green">sat it</Badge> : <Badge tone="amber">missed</Badge>}
+                </div>
+                <span className="shrink-0 t-caption">
+                  {new Date(t.closes_at).toLocaleDateString(undefined, { day: "numeric", month: "short" })}
+                </span>
+              </div>
+            ))}
+            {history.data?.map((h: any) => {
               const report = reportByAttempt.get(h.id);
               return (
                 <div key={h.id} className="row">
@@ -348,11 +511,7 @@ function Launcher({
                       </Badge>
                     )}
                     {report && (
-                      <button
-                        className="link-action text-xs"
-                        onClick={() => onOpenReport(report)}
-                        type="button"
-                      >
+                      <button className="link-action text-xs" onClick={() => onOpenReport(report)} type="button">
                         Report
                       </button>
                     )}
@@ -363,6 +522,169 @@ function Launcher({
           </div>
         </Section>
       )}
+
+      {building && (
+        <p className="text-center text-xs text-slate-400">Drawing questions from the bank…</p>
+      )}
+    </div>
+  );
+}
+
+function PaperRow({
+  paper,
+  badge,
+  busy,
+  loading,
+  onStart,
+}: {
+  paper: Paper;
+  badge?: string;
+  busy: boolean;
+  loading: boolean;
+  onStart: () => void;
+}) {
+  return (
+    <button
+      disabled={busy || !paper.buildable}
+      onClick={onStart}
+      className="group flex items-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 text-left transition hover:border-brand-300 hover:bg-brand-50/40 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-slate-200 disabled:hover:bg-white"
+    >
+      <span className="min-w-0 flex-1">
+        <span className="block truncate text-sm font-medium text-slate-900">{paper.title}</span>
+        <span className="block t-caption">
+          {badge ? `${badge} · ` : ""}
+          {paper.buildable
+            ? `${paper.question_count} Q · ${paper.duration_minutes} min`
+            : `only ${paper.available} questions available`}
+        </span>
+      </span>
+      <span className="shrink-0 text-xs font-medium text-brand-600 group-hover:underline">
+        {loading ? "Building…" : "Start"}
+      </span>
+    </button>
+  );
+}
+
+/**
+ * Pick any chapters, choose a length. Exists because revision doesn't respect
+ * unit boundaries — a student who spent the week on Genetics and Ecology wants
+ * one paper over both, and no fixed catalogue can anticipate that pairing.
+ */
+function CustomPaperBuilder({
+  busy,
+  onBuild,
+}: {
+  busy: boolean;
+  onBuild: (body: { chapter_ids: string[]; question_count: number }) => void;
+}) {
+  const [open, setOpen] = useState(false);
+  const [picked, setPicked] = useState<string[]>([]);
+  const [count, setCount] = useState(30);
+
+  const chapters = useQuery<any[]>({
+    queryKey: ["practice-chapters"],
+    queryFn: () => apiGet("/practice/chapters"),
+    enabled: open,
+  });
+
+  if (!open) {
+    return (
+      <button className="mt-3 link-action text-sm" onClick={() => setOpen(true)}>
+        Or build your own paper
+      </button>
+    );
+  }
+
+  const rows = (chapters.data ?? []).filter((c) => c.question_count > 0);
+  return (
+    <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50/60 p-4">
+      <div className="mb-3 flex items-center justify-between">
+        <h4 className="text-sm font-semibold text-slate-900">Build your own paper</h4>
+        <button className="link-action text-xs" onClick={() => setOpen(false)}>
+          Close
+        </button>
+      </div>
+
+      {chapters.isLoading ? (
+        <Spinner />
+      ) : (
+        <>
+          <div className="max-h-56 space-y-1 overflow-y-auto rounded-lg border border-slate-200 bg-white p-2">
+            {rows.map((c) => (
+              <label key={c.id} className="flex cursor-pointer items-center gap-2 rounded px-2 py-1 text-sm hover:bg-slate-50">
+                <input
+                  type="checkbox"
+                  checked={picked.includes(c.id)}
+                  onChange={(e) =>
+                    setPicked((p) => (e.target.checked ? [...p, c.id] : p.filter((x) => x !== c.id)))
+                  }
+                />
+                <span className="min-w-0 flex-1 truncate text-slate-700">{c.title}</span>
+                <span className="shrink-0 text-xs text-slate-400">{c.question_count}</span>
+              </label>
+            ))}
+          </div>
+
+          <div className="mt-3 flex flex-wrap items-center gap-3">
+            <label className="flex items-center gap-2 text-sm text-slate-600">
+              Questions
+              <input
+                type="number"
+                min={5}
+                max={180}
+                value={count}
+                onChange={(e) => setCount(Number(e.target.value))}
+                className="w-20 rounded-lg border border-slate-200 px-2 py-1 text-sm"
+              />
+            </label>
+            <span className="t-caption">{picked.length} chapters selected · {count} min</span>
+            <button
+              className="btn-primary ml-auto"
+              disabled={busy || picked.length === 0}
+              onClick={() => onBuild({ chapter_ids: picked, question_count: count })}
+            >
+              Build and start
+              <Icon name="arrowRight" size={15} />
+            </button>
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
+function ScheduledCard({ test, onStart }: { test: ScheduledTest; onStart?: () => void }) {
+  const isLive = test.state === "live";
+  return (
+    <div
+      className={`flex flex-col rounded-xl border px-4 py-3.5 ${
+        isLive ? "border-brand-300 bg-brand-50/50" : "border-slate-200 bg-white"
+      }`}
+    >
+      <div className="flex items-start justify-between gap-2">
+        <h3 className="t-heading">{test.title}</h3>
+        {isLive ? <Badge tone="green">live now</Badge> : <Badge>scheduled</Badge>}
+      </div>
+      {test.description && <p className="mt-1 t-caption">{test.description}</p>}
+      <p className="mt-1 t-caption">
+        {test.total_questions ? `${test.total_questions} questions · ` : ""}
+        {test.duration_minutes} min
+      </p>
+      <p className="mt-2 text-xs text-slate-500">
+        {isLive ? (
+          <>Closes {relative(test.closes_at, "from now")}</>
+        ) : (
+          <>Opens {new Date(test.opens_at).toLocaleString(undefined, DATE_FMT)}</>
+        )}
+      </p>
+      {onStart && (
+        <div className="mt-3">
+          <button className="btn-primary" onClick={onStart}>
+            Start now
+            <Icon name="arrowRight" size={15} />
+          </button>
+        </div>
+      )}
     </div>
   );
 }
@@ -370,13 +692,13 @@ function Launcher({
 /* ============================= instructions ========================== */
 
 function Instructions({
-  mockId,
-  patternCode,
+  startPath,
+  scheduled,
   onCancel,
   onStarted,
 }: {
-  mockId: string;
-  patternCode: string;
+  startPath: string;
+  scheduled: boolean;
   onCancel: () => void;
   onStarted: (a: Attempt) => void;
 }) {
@@ -388,8 +710,13 @@ function Instructions({
     setBusy(true);
     setError("");
     try {
-      const attempt = await apiPost<Attempt>(`/exam/mocks/${mockId}/start`, {
-        pattern_code: patternCode || null,
+      // The window is re-checked here, on the server, at the moment the clock
+      // would start — not when the lobby was rendered. A student who read the
+      // instructions past the closing time is refused, and told why.
+      const attempt = await apiPost<Attempt>(startPath, {
+        // No pattern is sent: the server resolves the default (CBT) one for
+        // marking and navigation, and the paper itself carries the clock.
+        pattern_code: null,
         client_meta: {
           viewport: `${window.innerWidth}x${window.innerHeight}`,
           screen: `${window.screen?.width}x${window.screen?.height}`,
@@ -409,6 +736,13 @@ function Instructions({
         title="General instructions"
         subtitle="The real exam shows this screen before the clock starts. Read it once properly — the rules below are where first-time CBT candidates lose marks."
       />
+
+      {scheduled && (
+        <Callout tone="warning">
+          This is a scheduled test. You get <b>one attempt</b>, and it must finish before the
+          window closes — if you start late, you get the time that is left, not the full duration.
+        </Callout>
+      )}
 
       <div className="card space-y-4 text-sm leading-relaxed text-slate-700">
         <Rule n={1} title="Selecting an option does not save it">
@@ -521,6 +855,11 @@ function ExamRunner({
   const q = questions[idx];
   const startedAtRef = useRef(Date.now() - (attempt.duration_minutes * 60 - attempt.remaining_seconds) * 1000);
   const enteredAtRef = useRef(Date.now());
+  // Mirrors `idx` so the submit path can read the current question without
+  // taking `idx` as a dependency — auto-submit fires from a timer effect, and a
+  // stale closure there would attribute the last question's time to whichever
+  // one happened to be open when the callback was created.
+  const idxRef = useRef(0);
   const queueRef = useRef<Action[]>([]);
   const submittedRef = useRef(false);
   const warnedRef = useRef<Set<number>>(new Set());
@@ -580,6 +919,15 @@ function ExamRunner({
       if (submittedRef.current) return;
       submittedRef.current = true;
       setSubmitting(true);
+      // Close the open question first. `question_left` is only emitted when
+      // navigating, so the question a student is *on* when they submit would
+      // otherwise contribute no dwell at all — its time silently lost from the
+      // pacing report, and from the study minutes a parent is shown.
+      push({
+        event_type: "question_left",
+        question_id: questions[idxRef.current]?.id,
+        dwell_ms: Date.now() - enteredAtRef.current,
+      });
       push({ event_type: "submit_requested", payload: { reason } });
       try {
         const batch = queueRef.current.splice(0, queueRef.current.length);
@@ -648,6 +996,7 @@ function ExamRunner({
         section_key: target.section_key,
       });
       enteredAtRef.current = Date.now();
+      idxRef.current = clamped;
       setIdx(clamped);
       setPending(null); // unsaved selections are discarded, as in the real interface
       setVisited((v) => new Set(v).add(target.id));

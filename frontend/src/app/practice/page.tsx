@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { apiGet, apiPost, api, ApiError } from "@/lib/api";
 import { Shell } from "@/components/Shell";
-import { Badge, PageHeader, BookmarkButton } from "@/components/ui";
+import { Badge, PageHeader, BookmarkButton, Spinner } from "@/components/ui";
 
 export default function PracticePage() {
   return (
@@ -31,6 +31,7 @@ function Practice() {
   const [session, setSession] = useState<any>(null);
   const [q, setQ] = useState<Q | null>(null);
   const [selected, setSelected] = useState<string | null>(null);
+  const [lastConfidence, setLastConfidence] = useState<"sure" | "unsure" | null>(null);
   const [result, setResult] = useState<any>(null);
   const [stats, setStats] = useState({ done: 0, correct: 0 });
   const [startedAt, setStartedAt] = useState(Date.now());
@@ -50,12 +51,14 @@ function Practice() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  async function start(mode: string, subjectId?: string, conceptId?: string) {
+  async function start(mode: string, subjectId?: string, conceptId?: string, chapterId?: string) {
     setError("");
     setBusy(true);
     try {
       const s = await apiPost("/practice/sessions", conceptId
         ? { mode: "concept", concept_id: conceptId }
+        : chapterId
+        ? { mode: "chapter", chapter_id: chapterId }
         : { mode: subjectId ? "custom" : mode, subject_id: subjectId ?? null });
       setSession(s);
       setQ(s.question);
@@ -72,15 +75,27 @@ function Practice() {
     }
   }
 
-  async function submit() {
+  /**
+   * `confidence` is asked BEFORE the answer is revealed, which is the only
+   * moment it means anything. It splits every attempt four ways, and the
+   * quadrant that matters most is sure-and-wrong: the student believes
+   * something false and has no idea. That is invisible inside an accuracy
+   * percentage, and it is the highest-value signal the product collects.
+   *
+   * Mapped onto the 1-5 `self_confidence` scale the API already accepts:
+   * "sure" = 5, "unsure" = 2. The evaluator treats <= 2 as low confidence.
+   */
+  async function submit(confidence: "sure" | "unsure") {
     if (!q || !session) return;
     setBusy(true);
+    setLastConfidence(confidence);
     try {
       const time = Math.round((Date.now() - startedAt) / 1000);
       const r = await apiPost(`/practice/sessions/${session.id}/attempts`, {
         question_id: q.id,
         selected_option_id: selected,
         time_taken_seconds: time,
+        self_confidence: confidence === "sure" ? 5 : 2,
       });
       setResult(r);
       setStats((s) => ({ done: s.done + 1, correct: s.correct + (r.is_correct ? 1 : 0) }));
@@ -95,6 +110,7 @@ function Practice() {
     if (!result?.next_question) return finish();
     setQ(result.next_question);
     setSelected(null);
+    setLastConfidence(null);
     setResult(null);
     setStartedAt(Date.now());
   }
@@ -183,17 +199,12 @@ function Practice() {
             {busy ? "Starting…" : "Start adaptive session"}
           </button>
         </div>
-        <div className="card">
-          <h2 className="mb-3 font-semibold">Or pick a subject</h2>
-          <div className="flex flex-wrap gap-2">
-            {subjects.data?.map((s: any) => (
-              <button key={s.id} className="btn-ghost capitalize" disabled={busy} onClick={() => start("custom", s.id)}>
-                {s.name}
-                {s.branch !== "not_applicable" ? ` · ${s.branch}` : ""}
-              </button>
-            ))}
-          </div>
-        </div>
+        <ChapterPicker
+          busy={busy}
+          subjects={subjects.data ?? []}
+          onPickSubject={(id) => start("custom", id)}
+          onPickChapter={(id) => start("chapter", undefined, undefined, id)}
+        />
       </div>
     );
   }
@@ -260,7 +271,13 @@ function Practice() {
         {result && (
           <div className={`mt-4 rounded-xl p-4 text-sm ${result.is_correct ? "bg-emerald-50" : "bg-amber-50"}`}>
             <div className="mb-1 flex flex-wrap items-center gap-2 font-semibold">
-              {result.is_correct ? "✅ Correct" : "❌ Not quite"}
+              {result.is_correct ? "Correct" : "Not quite"}
+              {lastConfidence === "sure" && !result.is_correct && (
+                <Badge tone="red">you were sure — worth a proper look</Badge>
+              )}
+              {lastConfidence === "unsure" && result.is_correct && (
+                <Badge tone="amber">right, but unsure — not solid yet</Badge>
+              )}
               {result.is_likely_guess && <Badge tone="amber">guess detected</Badge>}
               {result.misconception && <Badge tone="red">{result.misconception}</Badge>}
             </div>
@@ -270,9 +287,27 @@ function Practice() {
 
         <div className="mt-4 flex justify-end gap-2">
           {!result ? (
-            <button className="btn-primary" disabled={!selected || busy} onClick={submit}>
-              {busy ? "Checking…" : "Submit"}
-            </button>
+            <div className="flex w-full flex-wrap items-center justify-end gap-2">
+              <span className="mr-auto text-xs text-slate-400">
+                How sure are you? This is what makes your report useful.
+              </span>
+              <button
+                className="btn-ghost"
+                disabled={!selected || busy}
+                onClick={() => submit("unsure")}
+                title="You picked one, but you're not confident"
+              >
+                Not sure
+              </button>
+              <button
+                className="btn-primary"
+                disabled={!selected || busy}
+                onClick={() => submit("sure")}
+                title="You're confident this is right"
+              >
+                {busy ? "Checking…" : "I'm sure"}
+              </button>
+            </div>
           ) : (
             <button className="btn-primary" onClick={next}>
               {result.next_question ? "Next question →" : "Finish"}
@@ -281,5 +316,217 @@ function Practice() {
         </div>
       </div>
     </div>
+  );
+}
+
+/* ---------------- chapter picker ---------------- */
+
+type PractiseChapter = {
+  id: string;
+  title: string;
+  subject: string;
+  branch: string;
+  ncert_class: string;
+  chapter_number: number | null;
+  unit_number: number | null;
+  unit_title: string | null;
+  weightage_marks: number | null;
+  question_count: number;
+  attempted: number;
+  accuracy: number | null;
+};
+
+const CLASS_LABEL: Record<string, string> = { class_11: "Class 11", class_12: "Class 12" };
+const BRANCH_LABEL: Record<string, string> = { botany: "Botany", zoology: "Zoology" };
+
+/** A chapter with fewer than this many questions can't sustain a full session. */
+const THIN_BANK = 50;
+
+const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
+
+type UnitGroup = { key: string; number: number | null; title: string | null; chapters: PractiseChapter[] };
+type ClassGroup = { key: string; label: string; units: UnitGroup[] };
+type SubjectGroup = { key: string; label: string; classes: ClassGroup[]; sections: PractiseChapter[] };
+
+/**
+ * Groups the syllabus the way NCERT does: subject, then class, then unit.
+ *
+ * Not by Botany/Zoology. That split belongs to the NEET *paper* — two
+ * 45-question sections — and has no counterpart in Physics or Chemistry, so a
+ * UI built on it would need rebuilding the day a second subject arrives. Units
+ * are the heading the textbook, the syllabus document and students all share,
+ * and every NCERT science subject has them.
+ *
+ * Nothing here names a subject or a unit. The server sends them already sorted
+ * (subject, Class 11 before Class 12, unit, chapter), so adding Physics is a
+ * content change with no code change.
+ */
+function groupSyllabus(chapters: PractiseChapter[]): SubjectGroup[] {
+  const subjects: SubjectGroup[] = [];
+  for (const c of chapters) {
+    let subject = subjects.find((s) => s.key === c.subject);
+    if (!subject) {
+      subject = { key: c.subject, label: c.subject, classes: [], sections: [] };
+      subjects.push(subject);
+    }
+    subject.sections.push(c);
+
+    let cls = subject.classes.find((x) => x.key === c.ncert_class);
+    if (!cls) {
+      cls = { key: c.ncert_class, label: CLASS_LABEL[c.ncert_class] ?? c.ncert_class, units: [] };
+      subject.classes.push(cls);
+    }
+
+    // Chapters with no unit mapped yet collect under one "unplaced" group
+    // rather than each spawning a heading of their own.
+    const unitKey = c.unit_number == null ? "none" : String(c.unit_number);
+    let unit = cls.units.find((u) => u.key === unitKey);
+    if (!unit) {
+      unit = { key: unitKey, number: c.unit_number, title: c.unit_title, chapters: [] };
+      cls.units.push(unit);
+    }
+    unit.chapters.push(c);
+  }
+  for (const s of subjects) s.classes.sort((a, b) => a.key.localeCompare(b.key));
+  return subjects;
+}
+
+function ChapterPicker({
+  busy,
+  subjects,
+  onPickSubject,
+  onPickChapter,
+}: {
+  busy: boolean;
+  subjects: any[];
+  onPickSubject: (id: string) => void;
+  onPickChapter: (id: string) => void;
+}) {
+  const chapters = useQuery<PractiseChapter[]>({
+    queryKey: ["practice-chapters"],
+    queryFn: () => apiGet("/practice/chapters"),
+  });
+
+  if (chapters.isLoading) {
+    return (
+      <div className="card">
+        <Spinner label="Loading chapters" />
+      </div>
+    );
+  }
+
+  const groups = groupSyllabus(chapters.data ?? []);
+
+  return (
+    <div className="space-y-6">
+      {groups.map((subject) => {
+        const questions = subject.sections.reduce((n, c) => n + c.question_count, 0);
+        // The NEET paper sections that make up this subject, if it has any.
+        // Biology is delivered as Botany + Zoology, so mixed practice over one
+        // of them is still worth offering — as a secondary control, not as the
+        // way the syllabus is laid out.
+        const sections = [...new Set(subject.sections.map((c) => c.branch))]
+          .filter((b) => b !== "not_applicable")
+          .map((branch) => ({
+            branch,
+            label: BRANCH_LABEL[branch] ?? branch,
+            id: subjects.find((s) => s.name === subject.key && s.branch === branch)?.id,
+          }))
+          .filter((s) => s.id);
+
+        return (
+          <section key={subject.key} className="card">
+            <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
+              <div>
+                <h2 className="font-semibold capitalize text-slate-900">{subject.label}</h2>
+                <p className="text-sm text-slate-500">
+                  {subject.sections.length} chapters · {questions.toLocaleString()} questions
+                </p>
+              </div>
+              {sections.length > 0 && (
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span className="t-caption">Mixed practice:</span>
+                  {sections.map((s) => (
+                    <button
+                      key={s.branch}
+                      className="btn-ghost px-2.5 py-1 text-xs"
+                      disabled={busy}
+                      onClick={() => onPickSubject(s.id!)}
+                    >
+                      {s.label}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+
+            <div className="space-y-6">
+              {subject.classes.map((cls) => (
+                <div key={cls.key}>
+                  <div className="mb-3 border-b border-slate-100 pb-1.5 text-xs font-semibold uppercase tracking-wide text-slate-500">
+                    {cls.label}
+                  </div>
+                  <div className="space-y-4">
+                    {cls.units.map((unit) => (
+                      <div key={unit.key}>
+                        <div className="mb-2 text-xs font-medium text-slate-400">
+                          {unit.number != null
+                            ? `Unit ${ROMAN[unit.number] ?? unit.number} · ${unit.title ?? ""}`
+                            : "Other chapters"}
+                        </div>
+                        <div className="grid gap-2 sm:grid-cols-2">
+                          {unit.chapters.map((c) => (
+                            <ChapterButton key={c.id} c={c} busy={busy} onPick={onPickChapter} />
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        );
+      })}
+    </div>
+  );
+}
+
+function ChapterButton({
+  c,
+  busy,
+  onPick,
+}: {
+  c: PractiseChapter;
+  busy: boolean;
+  onPick: (id: string) => void;
+}) {
+  const empty = c.question_count === 0;
+  const thin = !empty && c.question_count < THIN_BANK;
+  return (
+    <button
+      disabled={busy || empty}
+      onClick={() => onPick(c.id)}
+      className="group flex items-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 text-left transition hover:border-brand-300 hover:bg-brand-50/40 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-slate-200 disabled:hover:bg-white"
+    >
+      <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-slate-100 text-sm font-semibold text-slate-500 group-hover:bg-brand-100 group-hover:text-brand-700">
+        {c.chapter_number ?? "—"}
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block truncate text-sm font-medium text-slate-900">{c.title}</span>
+        <span className="block text-xs text-slate-500">
+          {c.weightage_marks ? `~${c.weightage_marks} marks` : "weightage n/a"}
+          {" · "}
+          {empty ? "no questions yet" : `${c.question_count} questions`}
+          {c.attempted > 0 && (
+            <span className="text-slate-400">
+              {" · "}
+              {c.attempted} done, {Math.round((c.accuracy ?? 0) * 100)}%
+            </span>
+          )}
+        </span>
+      </span>
+      {thin && <Badge tone="amber">thin</Badge>}
+    </button>
   );
 }

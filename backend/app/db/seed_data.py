@@ -346,37 +346,14 @@ SYLLABUS[("biology", "zoology")].extend(chapters_for("zoology"))
 NCERT_TEXT.update(GENERATED_NCERT_TEXT)
 
 
-# Mock tests reference questions by (concept_slug, index-in-concept) resolved at seed time.
-MOCKS = [
-    {
-        "title": "NEET Mixed Mini-Mock (Foundational)",
-        "mock_type": "custom",
-        "duration_minutes": 15,
-        "negative_marking": 1.0,
-        "select": "first_per_concept",  # one question from each seeded concept
-    },
-    {
-        "title": "Physics — Laws of Motion Sectional",
-        "mock_type": "subject",
-        "duration_minutes": 12,
-        "negative_marking": 1.0,
-        "select": "subject:physics",
-    },
-    {
-        "title": "Biotechnology — Full Unit Mock (Ch 9 & 10)",
-        "mock_type": "chapter",
-        "duration_minutes": 45,
-        "negative_marking": 1.0,
-        "count": 45,
-        "select": "concepts_prefix:bt-",  # balanced across all Biotechnology concepts
-    },
-    {
-        "title": "Human Physiology — Full Unit Mock (Ch 14-19)",
-        "mock_type": "chapter",
-        "duration_minutes": 60,
-        "negative_marking": 1.0,
-        "count": 60,
-        # balanced across all Human Physiology concepts (6 chapter prefixes)
-        "select": "concepts_prefix:resp-,circ-,exc-,loco-,neuro-,endo-",
-    },
-]
+# Papers are no longer seeded. They are drawn from the bank on demand — see
+# `app/modules/assessment/paper_catalogue.py`.
+#
+# The three that used to live here (a mini-mock, a Biotechnology unit and a
+# Human Physiology unit) were written when those were the only two units with
+# any content. With 8,482 questions across all 32 chapters, a hand-written list
+# can only ever be a stale subset of what the bank can actually offer — and it
+# was: students saw three papers and asked, reasonably, why only two units
+# existed. Deriving the catalogue means a chapter gaining questions gains a
+# paper with no code change.
+MOCKS: list[dict] = []

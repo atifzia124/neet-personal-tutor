@@ -7,7 +7,7 @@ import { apiGet, apiPost, setTokens, clearTokens, getAccess } from "./api";
 export type User = {
   id: string;
   email: string;
-  role: "student" | "parent" | "admin";
+  role: "student" | "parent" | "admin" | "teacher";
   tier: "free" | "plus" | "pro";
   full_name?: string | null;
   onboarding_completed?: boolean | null;

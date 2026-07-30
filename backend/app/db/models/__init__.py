@@ -62,6 +62,8 @@ from app.db.models.exam import (
     ExamMode,
     ExamPattern,
     PaletteState,
+    ScheduledTest,
+    ScheduledTestStatus,
 )
 from app.db.models.identity import (
     AccountStatus,
@@ -73,6 +75,15 @@ from app.db.models.identity import (
     PlanTier,
     StudentProfile,
     UserRole,
+)
+from app.db.models.institute import (
+    Batch,
+    BatchMembership,
+    ContentKind,
+    InstituteContent,
+    MembershipStatus,
+    Organisation,
+    TeacherProfile,
 )
 from app.db.models.learning import (
     ConceptMastery,
@@ -90,9 +101,18 @@ from app.db.models.reading import (
     Annotation,
     ReadingBlock,
     ReadingProgress,
+    RecallItem,
+    RevisionCard,
 )
 
 __all__ = [
+    "ContentKind",
+    "InstituteContent",
+    "TeacherProfile",
+    "Organisation",
+    "MembershipStatus",
+    "BatchMembership",
+    "Batch",
     "DEFAULT_NAVIGATION",
     "Annotation",
     "ReadingBlock",
@@ -152,8 +172,12 @@ __all__ = [
     "QuestionOrigin",
     "QuestionStatus",
     "QuestionType",
+    "RecallItem",
+    "RevisionCard",
     "RevisionSchedule",
     "ScorePrediction",
+    "ScheduledTest",
+    "ScheduledTestStatus",
     "SessionMode",
     "SessionStatus",
     "SourceType",

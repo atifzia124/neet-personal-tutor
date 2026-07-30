@@ -7,14 +7,16 @@ Run:  python -m app.db.seed
 from __future__ import annotations
 
 import asyncio
+from pathlib import Path
 
-from sqlalchemy import select
+from sqlalchemy import select, text
 
 from app.core.config import get_settings
 from app.core.database import Database
 from app.core.security import hash_password
 from app.db.base import Base
 from app.db.biology_catalogue import ALL_CHAPTERS
+from app.db.biology_catalogue import BY_SLUG as CATALOGUE_BY_SLUG
 from app.db.exam_patterns_seed_data import EXAM_PATTERNS
 from app.db.models import (
     AccountStatus,
@@ -46,11 +48,56 @@ from app.db.seed_data import MOCKS, NCERT_TEXT, SUBJECTS, SYLLABUS
 from app.modules.ai.ingestion import ingest_chapter_text
 
 
+class PendingMigrationsError(RuntimeError):
+    """The database schema is older than the code trying to seed it."""
+
+
+def _head_revision() -> str | None:
+    """The newest migration on disk, or None if they can't be read."""
+    from alembic.config import Config
+    from alembic.script import ScriptDirectory
+
+    try:
+        cfg = Config(str(Path(__file__).resolve().parents[2] / "alembic.ini"))
+        cfg.set_main_option(
+            "script_location", str(Path(__file__).resolve().parents[2] / "migrations")
+        )
+        return ScriptDirectory.from_config(cfg).get_current_head()
+    except Exception:  # pragma: no cover - never block seeding on introspection
+        return None
+
+
+async def _check_migrations(db: Database) -> None:
+    """Fail with one readable line when the schema is behind the code.
+
+    Without this the first missing column surfaces 300 lines into an asyncpg
+    traceback as `column chapter.neet_weightage_marks does not exist`, which
+    reads like a bug in the seed rather than a migration that was never run.
+    """
+    head = _head_revision()
+    if head is None:
+        return
+    async with db.engine.connect() as conn:
+        applied = (
+            await conn.execute(text("SELECT version_num FROM alembic_version"))
+        ).scalar_one_or_none()
+    if applied == head:
+        return
+    where = f"at {applied}" if applied else "with no migrations applied"
+    raise PendingMigrationsError(
+        f"Database is {where}; the code expects {head}.\n"
+        f"    Run:  alembic upgrade head\n"
+        f"    then: python -m app.db.seed"
+    )
+
+
 async def _create_schema(db: Database) -> None:
     # Alembic migrations own the schema on PostgreSQL (`alembic upgrade head`).
     # `create_all` is a SQLite dev/beta convenience only — on Postgres we assume
-    # migrations have already run so seeding never diverges from the versioned schema.
+    # migrations have already run, so we verify that assumption rather than let
+    # it fail later as an undefined column.
     if db.engine.dialect.name != "sqlite":
+        await _check_migrations(db)
         return
     async with db.engine.begin() as conn:
         await conn.run_sync(Base.metadata.create_all)
@@ -92,6 +139,18 @@ async def seed() -> None:
     async with db.session() as session:
         # ---- demo users ----
         await _ensure_user(session, "admin@aarambh.app", "admin", "Admin1234")
+        # A student and a parent so every role is reachable on a fresh database
+        # without registering three accounts first. The student is deliberately
+        # left with no practice history — the empty states are the ones most
+        # likely to be wrong, and they should be the first thing anyone sees.
+        await _ensure_user(session, "student@aarambh.app", "student", "Student1234")
+        await _ensure_user(session, "parent@aarambh.app", "parent", "Parent1234")
+        await _link_demo_parent(session)
+        # A demo institute, so the teacher console is reachable on a fresh
+        # database without hand-writing rows. Deliberately empty of students:
+        # the CSV import is the first thing to demo, and a pre-populated roster
+        # would hide whether it works.
+        await _ensure_demo_institute(session)
         # ---- subjects (respect the product scope guard) ----
         subjects_by_key: dict[tuple[str, str], Subject] = {}
         for s in SUBJECTS:
@@ -149,6 +208,14 @@ async def seed() -> None:
                     )
                     session.add(chapter)
                     await session.flush()
+                # Refreshed on every run: weightage and the NCERT unit live in
+                # the catalogue, so a correction reaches the DB with a re-seed
+                # rather than needing a migration.
+                catalogue_entry = CATALOGUE_BY_SLUG.get(ch["slug"])
+                if catalogue_entry is not None:
+                    chapter.neet_weightage_marks = catalogue_entry.weightage_marks
+                    chapter.unit_number = catalogue_entry.unit_number
+                    chapter.unit_title = catalogue_entry.unit_title
 
                 for order, c in enumerate(ch["concepts"]):
                     concept = (
@@ -275,6 +342,10 @@ async def seed() -> None:
                 )
             ).scalar_one_or_none()
             if existing_pattern is not None:
+                # Activation is refreshed on every run: retiring a pattern
+                # should take effect on a re-seed rather than needing a
+                # migration or a manual UPDATE.
+                existing_pattern.is_active = pattern_def.get("is_active", True)
                 continue
             session.add(
                 ExamPattern(
@@ -292,7 +363,7 @@ async def seed() -> None:
                     is_provisional=pattern_def["is_provisional"],
                     is_default=pattern_def["is_default"],
                     source_note=pattern_def["source_note"],
-                    is_active=True,
+                    is_active=pattern_def.get("is_active", True),
                 )
             )
         await session.flush()
@@ -354,18 +425,62 @@ async def seed() -> None:
                     )
                 )
 
-        # ---- Reader (Books): full-text reading blocks ----
         import json as _json
         from pathlib import Path as _Path
 
+        from sqlalchemy import delete as _delete
+        from sqlalchemy import func as _func
+
+        from app.db.models import RecallItem
+
+        # ---- Recall decks: NCERT cloze + exception items ----
+        # Derived content, like the reader blocks: reloaded only when the
+        # generated set changes, so a redeploy never churns rows that students
+        # already have cards against.
+        recall_path = _Path(__file__).parent / "biology_recall_items.json"
+        if recall_path.exists():
+            recall_items = _json.loads(recall_path.read_text(encoding="utf-8"))
+            chapter_ids = {
+                slug: cid
+                for slug, cid in (
+                    await session.execute(select(Chapter.slug, Chapter.id))
+                ).all()
+            }
+            concept_ids = {
+                slug: cid
+                for slug, cid in (
+                    await session.execute(select(Concept.slug, Concept.id))
+                ).all()
+            }
+            existing_recall = (
+                await session.execute(select(_func.count(RecallItem.id)))
+            ).scalar_one()
+            if existing_recall != len(recall_items):
+                await session.execute(_delete(RecallItem))
+                for item in recall_items:
+                    chapter_id = chapter_ids.get(item["chapter_slug"])
+                    if chapter_id is None:
+                        continue
+                    session.add(
+                        RecallItem(
+                            chapter_id=chapter_id,
+                            concept_id=concept_ids.get(item["concept_slug"]),
+                            kind=item["kind"],
+                            prompt=item["prompt"],
+                            answer=item["answer"],
+                            options=item["options"],
+                            source_sentence=item["source_sentence"],
+                        )
+                    )
+                await session.flush()
+
+        # ---- Reader (Books): full-text reading blocks ----
         from app.db.models import ReadingBlock
 
         reading_dir = _Path(__file__).parent / "reading_data"
         # Every Biology chapter in the catalogue, not a hand-maintained list —
         # adding a chapter is now a catalogue entry plus a pipeline run.
         reading_manifest = [(c.slug, c.blocks_file) for c in ALL_CHAPTERS]
-        from sqlalchemy import delete as _delete
-
         for chap_slug, fname in reading_manifest:
             chapter = (
                 await session.execute(select(Chapter).where(Chapter.slug == chap_slug))
@@ -413,6 +528,100 @@ async def seed() -> None:
     print("Seed complete.")
 
 
+async def _ensure_demo_institute(session) -> None:  # type: ignore[no-untyped-def]
+    """One organisation, one batch, one teacher login."""
+    from app.db.models import Batch, Organisation, TeacherProfile, UserRole
+
+    org = (
+        await session.execute(select(Organisation).where(Organisation.slug == "demo-academy"))
+    ).scalar_one_or_none()
+    if org is None:
+        org = Organisation(
+            name="Demo Academy",
+            slug="demo-academy",
+            contact_email="owner@aarambh.app",
+            seats=500,
+            is_active=True,
+        )
+        session.add(org)
+        await session.flush()
+
+    batch = (
+        await session.execute(
+            select(Batch).where(Batch.organisation_id == org.id, Batch.slug == "neet-2027")
+        )
+    ).scalar_one_or_none()
+    if batch is None:
+        session.add(
+            Batch(
+                organisation_id=org.id,
+                name="NEET 2027 — Droppers",
+                slug="neet-2027",
+                target_year=2027,
+            )
+        )
+
+    # Same domain as the demo admin: reserved TLDs like .test are rejected
+    # by email validation, so a seed account using one cannot log in.
+    teacher_email = "teacher@aarambh.app"
+    user = (
+        await session.execute(select(AppUser).where(AppUser.email == teacher_email))
+    ).scalar_one_or_none()
+    if user is None:
+        user = AppUser(
+            email=teacher_email,
+            password_hash=hash_password("Teacher1234"),
+            role=UserRole.teacher,
+            status=AccountStatus.active,
+        )
+        session.add(user)
+        await session.flush()
+        session.add(
+            TeacherProfile(
+                user_id=user.id,
+                organisation_id=org.id,
+                full_name="Demo Teacher",
+                is_owner=True,
+            )
+        )
+    await session.flush()
+
+
+async def _link_demo_parent(session) -> None:  # type: ignore[no-untyped-def]
+    """Link the demo parent to the demo student, so the parent view has a child."""
+    from app.db.models import ParentProfile, ParentStudentLink, StudentProfile
+
+    parent = (
+        await session.execute(
+            select(ParentProfile)
+            .join(AppUser, AppUser.id == ParentProfile.user_id)
+            .where(AppUser.email == "parent@aarambh.app")
+        )
+    ).scalar_one_or_none()
+    student = (
+        await session.execute(
+            select(StudentProfile)
+            .join(AppUser, AppUser.id == StudentProfile.user_id)
+            .where(AppUser.email == "student@aarambh.app")
+        )
+    ).scalar_one_or_none()
+    if parent is None or student is None:
+        return
+    existing = (
+        await session.execute(
+            select(ParentStudentLink).where(
+                ParentStudentLink.parent_id == parent.id,
+                ParentStudentLink.student_id == student.id,
+            )
+        )
+    ).scalar_one_or_none()
+    if existing is None:
+        session.add(
+            ParentStudentLink(parent_id=parent.id, student_id=student.id, status="active")
+        )
+    await session.flush()
+
+
 async def _ensure_user(session, email: str, role: str, password: str) -> None:  # type: ignore[no-untyped-def]
     from app.db.models import ParentProfile, StudentProfile, UserRole
 
@@ -437,4 +646,8 @@ async def _ensure_user(session, email: str, role: str, password: str) -> None:  
 
 
 if __name__ == "__main__":
-    asyncio.run(seed())
+    try:
+        asyncio.run(seed())
+    except PendingMigrationsError as exc:
+        # A stack trace here would bury the one line that says what to do.
+        raise SystemExit(f"\nCannot seed: {exc}\n") from None
