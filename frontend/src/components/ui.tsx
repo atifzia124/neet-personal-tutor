@@ -145,13 +145,13 @@ export function EmptyState({
   action?: ReactNode;
 }) {
   return (
-    <div className="flex flex-col items-center rounded-2xl border border-dashed border-slate-200 bg-white/60 px-6 py-12 text-center">
+    <div className="flex flex-col items-center rounded-2xl border border-dashed border-slate-200 bg-white px-6 py-10 text-center">
       {icon && (
-        <div className="mb-3 grid h-11 w-11 place-items-center rounded-2xl bg-slate-50 text-slate-400">
-          <Icon name={icon} size={20} />
+        <div className="mb-3 grid h-10 w-10 place-items-center rounded-xl bg-slate-50 text-slate-400">
+          <Icon name={icon} size={18} />
         </div>
       )}
-      <p className="t-heading">{title}</p>
+      <p className="text-[0.9375rem] font-semibold text-slate-900">{title}</p>
       {message && <p className="mt-1 max-w-sm t-body">{message}</p>}
       {action && <div className="mt-4">{action}</div>}
     </div>
@@ -170,17 +170,20 @@ export function Callout({
   children?: ReactNode;
   action?: ReactNode;
 }) {
+  // A left rule and a tint, rather than a fully bordered box. A page with three
+  // outlined boxes on it reads as three warnings; a page with three tinted
+  // rules reads as a page with notes on it.
   const tones = {
-    info: "border-brand-200/70 bg-brand-50/70 text-brand-900",
-    warning: "border-warning-200/80 bg-warning-50 text-warning-700",
-    success: "border-success-200/80 bg-success-50 text-success-700",
-    danger: "border-danger-200/80 bg-danger-50 text-danger-700",
+    info: "border-l-brand-500 bg-brand-50 text-slate-700",
+    warning: "border-l-warning-500 bg-warning-50 text-warning-700",
+    success: "border-l-success-500 bg-success-50 text-success-700",
+    danger: "border-l-danger-500 bg-danger-50 text-danger-700",
   } as const;
   return (
     <div
-      className={`flex flex-wrap items-center justify-between gap-3 rounded-2xl border px-4 py-3 ${tones[tone]}`}
+      className={`flex flex-wrap items-center justify-between gap-3 rounded-r-xl border-l-[3px] px-3.5 py-2.5 ${tones[tone]}`}
     >
-      <div className="min-w-0 text-sm leading-relaxed">
+      <div className="min-w-0 text-[0.8125rem] leading-[1.6]">
         {title && <div className="font-semibold">{title}</div>}
         {children}
       </div>
@@ -210,9 +213,11 @@ export function PageHeader({
   return (
     <header className="flex flex-wrap items-end justify-between gap-4">
       <div className="min-w-0">
-        {eyebrow && <p className="t-eyebrow mb-2">{eyebrow}</p>}
+        {eyebrow && <p className="t-eyebrow mb-1">{eyebrow}</p>}
         <h1 className="t-display">{title}</h1>
-        {subtitle && <p className="mt-1.5 max-w-2xl t-body">{subtitle}</p>}
+        {/* One line. A three-line subtitle under every heading is the fastest
+            way to make a product feel like it is explaining itself. */}
+        {subtitle && <p className="mt-1 max-w-2xl t-body">{subtitle}</p>}
       </div>
       {action && <div className="shrink-0">{action}</div>}
     </header>
@@ -249,12 +254,12 @@ export function Section({
   const header = hasHeader && (
     <div
       className={`flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 ${
-        variant === "flush" ? "px-5 pb-3 pt-4" : "mb-3.5"
+        variant === "flush" ? "px-[1.125rem] pb-3 pt-4" : "mb-3"
       }`}
     >
       <div className="min-w-0">
         {title && <h2 className="t-heading">{title}</h2>}
-        {description && <p className="mt-0.5 t-caption">{description}</p>}
+        {description && <p className="mt-0.5 t-body">{description}</p>}
       </div>
       {action ??
         (href && (
@@ -288,7 +293,7 @@ export function Tabs<T extends string>({
   return (
     <div
       role="tablist"
-      className="flex gap-1 overflow-x-auto rounded-xl border border-slate-200/70 bg-white p-1 shadow-e1"
+      className="inline-flex w-fit max-w-full gap-0.5 overflow-x-auto rounded-xl border border-slate-200 bg-white p-[3px] shadow-e1"
     >
       {tabs.map((t) => {
         const active = t.key === value;
@@ -298,10 +303,10 @@ export function Tabs<T extends string>({
             role="tab"
             aria-selected={active}
             onClick={() => onChange(t.key)}
-            className={`inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-2 text-sm font-medium transition ${
+            className={`inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-lg px-[0.9375rem] py-[0.375rem] text-[0.8125rem] font-medium transition ${
               active
-                ? "bg-slate-900 text-white shadow-e1"
-                : "text-slate-500 hover:bg-slate-50 hover:text-slate-800"
+                ? "bg-slate-900 text-white"
+                : "text-slate-600 hover:bg-slate-50 hover:text-slate-900"
             }`}
           >
             {t.icon && <Icon name={t.icon} size={15} />}
@@ -336,9 +341,11 @@ export function Stat({
   } as const;
   return (
     <div className="card">
-      <div className="t-eyebrow">{label}</div>
-      <div className={`mt-2.5 t-metric ${accent ?? (tone ? tones[tone] : "")}`}>{value}</div>
-      {sub && <div className="mt-1.5 t-caption">{sub}</div>}
+      {/* The number leads. A label above it makes the eye read the label
+          first, and the label is never the thing anyone came for. */}
+      <div className={`t-metric ${accent ?? (tone ? tones[tone] : "")}`}>{value}</div>
+      <div className="mt-1 text-[0.75rem] text-slate-600">{label}</div>
+      {sub && <div className="mt-2 t-faint">{sub}</div>}
     </div>
   );
 }
@@ -387,7 +394,7 @@ export function Bar({
 }) {
   const pct = Math.round(Math.max(0, Math.min(1, value)) * 100);
   return (
-    <div className={`h-1.5 w-full overflow-hidden rounded-full bg-slate-100 ${className}`}>
+    <div className={`h-[7px] w-full overflow-hidden rounded-full bg-slate-100 ${className}`}>
       <div
         className={`h-full rounded-full ${color} transition-[width] duration-500 ease-out`}
         style={{ width: `${pct}%` }}
@@ -414,16 +421,16 @@ export function Badge({
 }) {
   const tones: Record<string, string> = {
     slate: "bg-slate-100 text-slate-600",
-    green: "bg-success-50 text-success-700 ring-1 ring-inset ring-success-200/70",
-    red: "bg-danger-50 text-danger-700 ring-1 ring-inset ring-danger-200/70",
-    amber: "bg-warning-50 text-warning-700 ring-1 ring-inset ring-warning-200/70",
-    brand: "bg-brand-50 text-brand-700 ring-1 ring-inset ring-brand-200/70",
-    purple: "bg-purple-50 text-purple-700 ring-1 ring-inset ring-purple-200/70",
+    green: "bg-success-50 text-success-700",
+    red: "bg-danger-50 text-danger-700",
+    amber: "bg-warning-50 text-warning-700",
+    brand: "bg-brand-50 text-brand-700",
+    purple: "bg-violet-50 text-violet-700",
     solid: "bg-slate-900 text-white",
   };
   return (
     <span
-      className={`inline-flex items-center gap-1 whitespace-nowrap rounded-md px-2 py-0.5 text-[0.6875rem] font-medium ${
+      className={`inline-flex items-center gap-1 whitespace-nowrap rounded-lg px-[0.5625rem] py-[0.15625rem] text-[0.71875rem] font-medium ${
         tones[tone] ?? tones.slate
       } ${className}`}
     >
@@ -519,5 +526,177 @@ export function BookmarkButton({
         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
       </svg>
     </button>
+  );
+}
+
+/* ============================== composition ============================== */
+
+/**
+ * A stepper across the top of a multi-stage form.
+ *
+ * Its job is not decoration: it tells someone filling in step 2 how much is
+ * left, which is the difference between a form people finish and a form people
+ * abandon. Completed steps go emerald rather than staying accent, so "done" and
+ * "here" are never the same colour.
+ */
+export function Steps({
+  steps,
+  current,
+}: {
+  steps: string[];
+  /** Zero-based index of the step being worked on. */
+  current: number;
+}) {
+  return (
+    <div className="flex overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-e1">
+      {steps.map((label, i) => {
+        const done = i < current;
+        const here = i === current;
+        return (
+          <div
+            key={label}
+            className={`flex flex-1 items-center gap-2 border-b-2 px-4 py-3 text-[0.8125rem] font-medium ${
+              here
+                ? "border-brand-600 text-brand-700"
+                : done
+                ? "border-transparent text-success-600"
+                : "border-transparent text-slate-400"
+            }`}
+          >
+            <span
+              className={`grid h-5 w-5 shrink-0 place-items-center rounded-full text-[0.6875rem] font-semibold ${
+                here
+                  ? "bg-brand-600 text-white"
+                  : done
+                  ? "bg-success-500 text-white"
+                  : "bg-slate-200 text-slate-600"
+              }`}
+            >
+              {done ? "✓" : i + 1}
+            </span>
+            <span className="truncate">{label}</span>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+/**
+ * A large selectable card — the shape a decision should take when the options
+ * are not comparable at a glance.
+ *
+ * A radio list makes someone read four labels and infer the difference. This
+ * gives each option a sentence and a set of tags, which is what "upload my own
+ * paper" versus "draw from the bank" actually needs: they are different
+ * workflows, not different values of one field.
+ */
+export function SourcePick({
+  icon,
+  title,
+  description,
+  tags,
+  hint,
+  selected,
+  onClick,
+}: {
+  icon: IconName;
+  title: string;
+  description: string;
+  tags?: string[];
+  /** A short line under the tags — "most institutes start here". */
+  hint?: string;
+  selected?: boolean;
+  onClick: () => void;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      aria-pressed={selected}
+      className={`rounded-2xl border p-4 text-left shadow-e1 transition ${
+        selected
+          ? "border-brand-600 bg-brand-50 ring-[3px] ring-brand-100"
+          : "border-slate-200 bg-white hover:border-brand-200 hover:shadow-e3"
+      }`}
+    >
+      <span
+        className={`mb-2.5 grid h-9 w-9 place-items-center rounded-xl ${
+          selected ? "bg-brand-600 text-white" : "bg-brand-50 text-brand-600"
+        }`}
+      >
+        <Icon name={icon} size={17} />
+      </span>
+      <span className="block text-[0.875rem] font-semibold text-slate-900">{title}</span>
+      <span className="mt-1.5 block t-body">{description}</span>
+      {tags && tags.length > 0 && (
+        <span className="mt-2.5 flex flex-wrap gap-1.5">
+          {tags.map((tag) => (
+            <Badge key={tag}>{tag}</Badge>
+          ))}
+        </span>
+      )}
+      {hint && (
+        <span className="mt-2.5 block">
+          <Badge tone="brand">{hint}</Badge>
+        </span>
+      )}
+    </button>
+  );
+}
+
+/**
+ * One line in a "needs attention" list: an icon tile carrying the severity, a
+ * name, and the sentence that says what to do about it.
+ *
+ * The tile is the only place colour appears. A whole row tinted rose reads as
+ * an error the product has made; a rose tile next to a name reads as a fact
+ * about that student, which is what it is.
+ */
+export function FlagRow({
+  tone = "warning",
+  glyph,
+  name,
+  meta,
+  detail,
+  action,
+}: {
+  tone?: "danger" | "warning" | "brand" | "success";
+  glyph: ReactNode;
+  name: ReactNode;
+  meta?: ReactNode;
+  detail: ReactNode;
+  action?: ReactNode;
+}) {
+  const tones = {
+    danger: "bg-danger-50 text-danger-600",
+    warning: "bg-warning-50 text-warning-600",
+    brand: "bg-brand-50 text-brand-600",
+    success: "bg-success-50 text-success-600",
+  } as const;
+  return (
+    <div className="flex items-start gap-3 border-b border-slate-100 px-[1.125rem] py-3 last:border-b-0">
+      <span
+        className={`grid h-[1.875rem] w-[1.875rem] shrink-0 place-items-center rounded-lg text-[0.8125rem] ${tones[tone]}`}
+      >
+        {glyph}
+      </span>
+      <div className="min-w-0 flex-1">
+        <span className="text-[0.8125rem] font-semibold text-slate-900">{name}</span>
+        {meta && <span className="ml-1.5 t-faint">· {meta}</span>}
+        <p className="t-caption">{detail}</p>
+      </div>
+      {action && <div className="shrink-0">{action}</div>}
+    </div>
+  );
+}
+
+/** A table that fills a flush card. Horizontal scroll is on the wrapper so a
+ *  narrow screen scrolls the data rather than squashing it. */
+export function Table({ children }: { children: ReactNode }) {
+  return (
+    <div className="scrollbar-thin overflow-x-auto">
+      <table className="tbl">{children}</table>
+    </div>
   );
 }

@@ -26,7 +26,7 @@ import hashlib
 import uuid
 from dataclasses import dataclass
 
-from sqlalchemy import func, select
+from sqlalchemy import func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.errors import DomainRuleError
@@ -61,7 +61,9 @@ def _key(salt: str, question_id: uuid.UUID) -> str:
     return hashlib.sha1(f"{salt}:{question_id}".encode()).hexdigest()
 
 
-async def available_by_chapter(session: AsyncSession) -> dict[uuid.UUID, int]:
+async def available_by_chapter(
+    session: AsyncSession, organisation_id: uuid.UUID | None = None
+) -> dict[uuid.UUID, int]:
     """Servable questions per chapter — the same filter the draw applies.
 
     Exposed so callers can show honest availability *before* offering a paper,
@@ -74,13 +76,39 @@ async def available_by_chapter(session: AsyncSession) -> dict[uuid.UUID, int]:
             Concept.deleted_at.is_(None),
             Question.status == QuestionStatus.approved,
             Question.deleted_at.is_(None),
+            Question.organisation_id.is_(None)
+            if organisation_id is None
+            else or_(
+                Question.organisation_id.is_(None),
+                Question.organisation_id == organisation_id,
+            ),
         )
         .group_by(Concept.chapter_id)
     )
     return {cid: int(n) for cid, n in rows.all()}
 
 
-async def _pool(session: AsyncSession, chapter_id: uuid.UUID) -> list[Question]:
+async def _pool(
+    session: AsyncSession,
+    chapter_id: uuid.UUID,
+    organisation_id: uuid.UUID | None = None,
+) -> list[Question]:
+    """The questions a draw may take from, for this caller.
+
+    `organisation_id=None` is the platform pool and sees only platform
+    questions. An institute sees the platform pool **plus its own** — never
+    another institute's. That is the whole isolation property of the bank, and
+    it lives here rather than at each call site so no future caller can forget
+    it.
+    """
+    owner = (
+        Question.organisation_id.is_(None)
+        if organisation_id is None
+        else or_(
+            Question.organisation_id.is_(None),
+            Question.organisation_id == organisation_id,
+        )
+    )
     return list(
         (
             await session.execute(
@@ -91,6 +119,7 @@ async def _pool(session: AsyncSession, chapter_id: uuid.UUID) -> list[Question]:
                     Concept.deleted_at.is_(None),
                     Question.status == QuestionStatus.approved,
                     Question.deleted_at.is_(None),
+                    owner,
                 )
                 .order_by(Question.id)
             )
@@ -140,13 +169,14 @@ async def draw_questions(
     *,
     salt: str,
     allow_shortfall: bool = False,
+    organisation_id: uuid.UUID | None = None,
 ) -> list[Question]:
     picked: list[Question] = []
     shortfalls: list[str] = []
     for draw in draws:
         if draw.count <= 0:
             continue
-        pool = await _pool(session, draw.chapter_id)
+        pool = await _pool(session, draw.chapter_id, organisation_id)
         if len(pool) < draw.count:
             if not allow_shortfall:
                 title = await session.scalar(
@@ -174,6 +204,50 @@ async def draw_questions(
     return picked
 
 
+async def fetch_questions_in_order(
+    session: AsyncSession,
+    question_ids: list[uuid.UUID],
+    *,
+    organisation_id: uuid.UUID | None = None,
+) -> list[Question]:
+    """The teacher's own questions, in the order the teacher gave them.
+
+    Deliberately *not* shuffled and *not* difficulty-spread. A teacher who wrote
+    a paper put the easy opener first on purpose; reordering it would be the
+    tool overruling the person who knows their class. The bank draw earns the
+    right to reorder because it composed the paper — this did not.
+
+    Ids that do not resolve are dropped rather than raising, and the caller
+    compares lengths. A single retired question should not make a whole paper
+    un-publishable at 6am on exam day.
+    """
+    if not question_ids:
+        return []
+    owner = (
+        Question.organisation_id.is_(None)
+        if organisation_id is None
+        else or_(
+            Question.organisation_id.is_(None),
+            Question.organisation_id == organisation_id,
+        )
+    )
+    found = {
+        q.id: q
+        for q in (
+            await session.execute(
+                select(Question).where(
+                    Question.id.in_(question_ids),
+                    Question.deleted_at.is_(None),
+                    owner,
+                )
+            )
+        )
+        .scalars()
+        .all()
+    }
+    return [found[qid] for qid in question_ids if qid in found]
+
+
 async def build_paper(
     session: AsyncSession,
     *,
@@ -185,15 +259,39 @@ async def build_paper(
     marks_correct: int = MARKS_CORRECT,
     marks_incorrect: int = MARKS_INCORRECT,
     allow_shortfall: bool = False,
+    organisation_id: uuid.UUID | None = None,
+    question_ids: list[uuid.UUID] | None = None,
 ) -> MockTest:
-    """Draw the questions and persist them as a `MockTest` ready to be started."""
-    questions = await draw_questions(
-        session, draws, salt=salt, allow_shortfall=allow_shortfall
+    """Draw the questions and persist them as a `MockTest` ready to be started.
+
+    Three shapes of paper come through here and the ordering rule differs:
+
+    * **drawn** — chapters only. Interleaved, because a 90-question paper that
+      runs 20 of Ecology then 20 of Genetics does not rehearse the skill the
+      real paper tests.
+    * **the teacher's own** — `question_ids` only. Left exactly as given.
+    * **mixed** — the teacher's questions first, in their order, then the drawn
+      ones interleaved behind. A teacher who contributed 20 questions expects to
+      recognise the opening of the paper.
+    """
+    own = await fetch_questions_in_order(
+        session, question_ids or [], organisation_id=organisation_id
     )
-    # Interleave chapters so a 90-question paper doesn't run 20 questions of
-    # Ecology and then 20 of Genetics. The real paper jumps about, and switching
-    # topic under time pressure is a skill worth rehearsing.
-    questions = _interleave(questions, salt)
+    drawn: list[Question] = []
+    if draws:
+        drawn = await draw_questions(
+            session,
+            draws,
+            salt=salt,
+            allow_shortfall=allow_shortfall,
+            organisation_id=organisation_id,
+        )
+        drawn = _interleave(drawn, salt)
+    elif not own:
+        raise DomainRuleError(
+            "No questions available for this selection.", code="empty_paper"
+        )
+    questions = [*own, *drawn]
 
     minutes = duration_minutes or max(
         1, round(len(questions) * SECONDS_PER_QUESTION / 60)

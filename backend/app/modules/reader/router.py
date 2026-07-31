@@ -254,6 +254,29 @@ def _snippet(text: str, q: str, span: int = 60) -> str:
 
 
 # --------------------------------------------------------------- annotations
+@router.get("/annotations/summary")
+async def annotation_summary(
+    principal: CurrentUser = Depends(get_current_student),
+    session: AsyncSession = Depends(get_session),
+) -> dict[str, int]:
+    """How many highlights the student has made, per chapter.
+
+    Exists so the Material shelf can show a student's own notes beside their
+    institute's, under the same chapter heading. The alternative — fetching
+    annotations chapter by chapter — is 32 requests to render one screen, and
+    would be 100 once Physics and Chemistry land.
+    """
+    assert principal.student_profile is not None
+    rows = (
+        await session.execute(
+            select(Annotation.chapter_id, func.count())
+            .where(Annotation.student_id == principal.student_profile.id)
+            .group_by(Annotation.chapter_id)
+        )
+    ).all()
+    return {str(chapter_id): count for chapter_id, count in rows}
+
+
 @router.get("/chapters/{chapter_id}/annotations", response_model=list[AnnotationOut])
 async def list_annotations(
     chapter_id: UUID,

@@ -80,8 +80,11 @@ from app.db.models.institute import (
     Batch,
     BatchMembership,
     ContentKind,
+    FeeRecord,
+    FeeStatus,
     InstituteContent,
     MembershipStatus,
+    Notice,
     Organisation,
     TeacherProfile,
 )
@@ -107,7 +110,10 @@ from app.db.models.reading import (
 
 __all__ = [
     "ContentKind",
+    "FeeRecord",
+    "FeeStatus",
     "InstituteContent",
+    "Notice",
     "TeacherProfile",
     "Organisation",
     "MembershipStatus",

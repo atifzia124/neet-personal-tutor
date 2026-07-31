@@ -29,7 +29,7 @@ from uuid import UUID
 
 from fastapi import APIRouter, Depends
 from fastapi.responses import PlainTextResponse
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
@@ -366,13 +366,29 @@ class BlueprintChapterIn(BaseModel):
 
 
 class ScheduleTestIn(BaseModel):
+    """A test to run for one batch, from one of three sources.
+
+    * **chapters only** — drawn from the bank by blueprint.
+    * **question_ids only** — the institute's own paper, in its own order.
+    * **both** — their questions on the topics they care about, plus a draw to
+      cover the rest. This is the shape most institutes actually want, and
+      refusing it is how a tool loses to a Word document.
+    """
+
     title: str = Field(min_length=3, max_length=200)
     description: str | None = None
     opens_at: datetime
     closes_at: datetime
     duration_minutes: int = Field(ge=5, le=360)
-    chapters: list[BlueprintChapterIn] = Field(min_length=1)
+    chapters: list[BlueprintChapterIn] = Field(default_factory=list)
+    question_ids: list[UUID] = Field(default_factory=list)
     publish: bool = True
+
+    @model_validator(mode="after")
+    def _has_questions(self) -> ScheduleTestIn:
+        if not self.chapters and not self.question_ids:
+            raise ValueError("Pick chapters to draw from, or your own questions.")
+        return self
 
 
 class BatchTestOut(BaseModel):
@@ -450,7 +466,8 @@ async def schedule_batch_test(
             "chapters": [
                 {"chapter_id": str(c.chapter_id), "count": c.count} for c in body.chapters
             ],
-            "total_questions": sum(c.count for c in body.chapters),
+            "question_ids": [str(q) for q in body.question_ids],
+            "total_questions": sum(c.count for c in body.chapters) + len(body.question_ids),
             "marks_correct": 4,
             "marks_incorrect": -1,
         },

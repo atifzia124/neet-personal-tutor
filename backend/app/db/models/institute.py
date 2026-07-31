@@ -253,6 +253,13 @@ class InstituteContent(UUIDPrimaryKeyMixin, TimestampMixin, SoftDeleteMixin, Bas
     )
     topic: Mapped[str | None] = mapped_column(String(160), nullable=True)
 
+    # A date, not a timestamp. "Due Friday" is how a worksheet is actually set;
+    # inventing a time of day would make a student late at 00:01 for something
+    # their teacher meant to collect in the evening class. Only assignments use
+    # it, but the column is not constrained to them — a reference sheet that is
+    # only relevant until the Sunday mock is a real thing to want.
+    due_on: Mapped[date | None] = mapped_column(Date, nullable=True, index=True)
+
     # Drafts exist so a teacher can stage a week's material and release it on
     # the day, rather than students seeing tomorrow's worksheet tonight.
     is_published: Mapped[bool] = mapped_column(
@@ -266,3 +273,85 @@ class InstituteContent(UUIDPrimaryKeyMixin, TimestampMixin, SoftDeleteMixin, Bas
     @property
     def is_file(self) -> bool:
         return self.storage_key is not None
+
+
+class FeeStatus(str, enum.Enum):
+    due = "due"
+    paid = "paid"
+    waived = "waived"
+
+
+class FeeRecord(UUIDPrimaryKeyMixin, TimestampMixin, SoftDeleteMixin, Base):
+    """One instalment an institute is expecting from one student.
+
+    **This is a ledger the institute keeps, not a payment processor.** Nothing
+    here takes money. Handling payments means PCI scope, refunds, chargebacks
+    and reconciliation — a different business with different regulation, and the
+    institute already has a way to collect. What they do not have is a parent
+    who can see what is due without phoning the front desk, which is the
+    entirety of the problem worth solving.
+
+    So `status` is set by the institute when they have been paid. The number
+    here is only ever as true as the person who typed it, and the screen says
+    so rather than implying a bank feed.
+    """
+
+    __tablename__ = "fee_record"
+
+    organisation_id: Mapped[uuid.UUID] = mapped_column(
+        GUID(), ForeignKey("organisation.id", ondelete="CASCADE"), nullable=False, index=True
+    )
+    student_id: Mapped[uuid.UUID] = mapped_column(
+        GUID(), ForeignKey("student_profile.id", ondelete="CASCADE"), nullable=False, index=True
+    )
+    batch_id: Mapped[uuid.UUID | None] = mapped_column(
+        GUID(), ForeignKey("batch.id", ondelete="SET NULL"), nullable=True
+    )
+
+    title: Mapped[str] = mapped_column(String(200), nullable=False)
+    # Stored in whole rupees. Fractions of a rupee do not exist in this market
+    # and a float here would eventually show a parent ₹24,999.999999.
+    amount: Mapped[int] = mapped_column(Integer, nullable=False)
+    due_on: Mapped[date] = mapped_column(Date, nullable=False, index=True)
+    status: Mapped[FeeStatus] = mapped_column(
+        Enum(FeeStatus, name="fee_status"), default=FeeStatus.due, nullable=False, index=True
+    )
+    paid_on: Mapped[date | None] = mapped_column(Date, nullable=True)
+    note: Mapped[str | None] = mapped_column(Text, nullable=True)
+
+
+class Notice(UUIDPrimaryKeyMixin, TimestampMixin, SoftDeleteMixin, Base):
+    """Something the institute wants families to know.
+
+    Separate from study material on purpose: a holiday announcement and a
+    worksheet are read by different people at different moments, and putting a
+    notice in the chapter shelf buries it while putting a worksheet here
+    interrupts a parent who cannot act on it.
+
+    `audience` decides who sees it. A notice for parents is not automatically a
+    notice for students — "fees are due Friday" is a message to the person
+    paying, and sending it to a sixteen-year-old sitting a mock on Sunday adds
+    pressure that changes nothing.
+    """
+
+    __tablename__ = "notice"
+
+    organisation_id: Mapped[uuid.UUID] = mapped_column(
+        GUID(), ForeignKey("organisation.id", ondelete="CASCADE"), nullable=False, index=True
+    )
+    batch_id: Mapped[uuid.UUID | None] = mapped_column(
+        GUID(), ForeignKey("batch.id", ondelete="CASCADE"), nullable=True, index=True
+    )
+    title: Mapped[str] = mapped_column(String(200), nullable=False)
+    body: Mapped[str] = mapped_column(Text, nullable=False)
+    # "parents" | "students" | "everyone"
+    audience: Mapped[str] = mapped_column(String(20), default="everyone", nullable=False)
+    # Pinned notices stay at the top until unpinned. Used sparingly — an exam
+    # timetable, not a weekly update.
+    is_pinned: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
+    published_at: Mapped[datetime | None] = mapped_column(
+        DateTime(timezone=True), nullable=True
+    )
+    created_by_id: Mapped[uuid.UUID | None] = mapped_column(
+        GUID(), ForeignKey("app_user.id", ondelete="SET NULL"), nullable=True
+    )

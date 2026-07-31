@@ -99,6 +99,7 @@ modules = [
     "app.modules.feedback",
     "app.modules.parent",
     "app.modules.admin",
+    "app.modules.institute",
 ]
 
 [[tool.importlinter.contracts]]
@@ -119,4 +120,5 @@ forbidden_modules = [
     "app.modules.feedback",
     "app.modules.parent",
     "app.modules.admin",
+    "app.modules.institute",
 ]

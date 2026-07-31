@@ -86,8 +86,27 @@ class MockAttemptStatus(str, enum.Enum):
 
 
 class Question(UUIDPrimaryKeyMixin, TimestampMixin, SoftDeleteMixin, Base):
+    """A question. Platform-owned when `organisation_id` is null.
+
+    **The nullable owner is what lets an institute bring its own paper without
+    forking the model.** An institute that has been writing its own questions
+    for eleven years will not adopt a tool that says "use ours instead", so
+    theirs live in the same table, sit under the same concept — and therefore
+    the same chapter — and flow through the same scoring, the same report and
+    the same weak-chapter analytics with no special case anywhere downstream.
+
+    The one rule that must never bend: a question with an owner is drawn *only*
+    for that institute. Every platform-facing pool filters on
+    `organisation_id IS NULL`, because an institute's paper leaking into another
+    student's practice queue is the single worst thing this table could do.
+    """
+
     __tablename__ = "question"
 
+    # Null means the platform wrote it and anyone may be served it.
+    organisation_id: Mapped[uuid.UUID | None] = mapped_column(
+        GUID(), ForeignKey("organisation.id", ondelete="CASCADE"), nullable=True, index=True
+    )
     concept_id: Mapped[uuid.UUID] = mapped_column(
         GUID(), ForeignKey("concept.id", ondelete="RESTRICT"), nullable=False, index=True
     )
