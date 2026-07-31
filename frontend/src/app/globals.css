@@ -3,25 +3,29 @@
 @tailwind utilities;
 
 /* ===========================================================================
-   Design tokens
+   Design system
    ---------------------------------------------------------------------------
-   The product is used daily for one to two years under real exam pressure, so
-   the interface aims to be calm and legible rather than loud. Three rules the
-   rest of the app follows:
+   Rebuilt on Tailwind's palette verbatim, which is the closest thing the
+   industry has to a standard and what most people already read as "looks
+   right". Four rules the whole interface follows:
 
-     1. One accent colour. Blue means "the thing to act on". Every other colour
-        carries meaning (green = correct/mastered, rose = wrong/weak, amber =
-        needs attention) and is never decorative.
-     2. Depth is earned. Elevation separates *interactive* surfaces from the
-        page; grouped content uses a hairline or a sunken panel instead of yet
-        another floating white card.
-     3. A real type scale. Size, weight and colour together signal hierarchy —
-        not size alone.
+     1. **One accent.** Indigo means "the thing to act on". Emerald, amber and
+        rose carry state and nothing else — amber needs attention, rose is
+        costing marks. Nothing is coloured to look nice.
+     2. **A dense, calm scale.** 14px base, 13.5px controls, 11.5px captions.
+        The product is read daily for a year under exam pressure; a 16px base
+        with generous line height looks friendly in a screenshot and means
+        forty per cent less on screen when a teacher is scanning a roster.
+     3. **Depth is earned.** A hairline separates content inside a card; a
+        shadow separates the card from the page. Two shadows stacked is a
+        modal, and an interface where everything floats reads as busy.
+     4. **Size, weight and colour together** signal hierarchy — never size
+        alone.
    ========================================================================= */
 
 :root {
   color-scheme: light;
-  --canvas: #f5f6f8;
+  --canvas: #f8fafc; /* slate-50 */
 }
 
 html {
@@ -30,10 +34,8 @@ html {
 
 body {
   background-color: var(--canvas);
-  @apply text-slate-700 antialiased;
-  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
-    "Helvetica Neue", Arial, "Noto Sans", sans-serif;
-  /* Inter/SF stylistic sets: open '4', plain 'l', straight-tailed 'y'. Inert on
+  @apply text-[0.875rem] leading-[1.55] text-slate-700 antialiased;
+  /* Inter stylistic sets: open '4', plain 'l', straight-tailed 'y'. Inert on
      fonts that don't ship them, so this is safe on every platform. */
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
 }
@@ -44,87 +46,114 @@ body {
 
 /* Keyboard users get a visible ring everywhere; mouse users never see it. */
 :focus-visible {
-  @apply outline-none ring-2 ring-brand-400 ring-offset-2 ring-offset-white;
+  @apply outline-none ring-2 ring-brand-300 ring-offset-2 ring-offset-white;
 }
 
 /* ---------------------------------------------------------------- typography */
 .t-display {
-  @apply text-[1.75rem] font-semibold leading-[1.15] tracking-[-0.022em] text-slate-900;
+  @apply text-[1.5rem] font-semibold leading-[1.2] tracking-[-0.022em] text-slate-900;
 }
 .t-title {
-  @apply text-[1.375rem] font-semibold leading-[1.2] tracking-[-0.018em] text-slate-900;
+  @apply text-[1.125rem] font-semibold leading-[1.25] tracking-[-0.018em] text-slate-900;
 }
 .t-heading {
-  @apply text-[0.9375rem] font-semibold leading-snug tracking-[-0.006em] text-slate-900;
+  @apply text-[1rem] font-semibold leading-snug tracking-[-0.014em] text-slate-900;
 }
 .t-body {
-  @apply text-sm leading-relaxed text-slate-600;
+  @apply text-[0.8125rem] leading-[1.6] text-slate-600;
 }
 .t-caption {
-  @apply text-xs leading-normal text-slate-500;
+  @apply text-[0.75rem] leading-normal text-slate-500;
 }
-/* Small all-caps label above a title or over a group of numbers. */
+.t-faint {
+  @apply text-[0.71875rem] leading-normal text-slate-400;
+}
+/* Small all-caps label above a title. Accent-coloured: it names which of the
+   areas of the product you are standing in. */
 .t-eyebrow {
-  @apply text-[0.6875rem] font-semibold uppercase leading-none tracking-[0.09em] text-slate-400;
+  @apply text-[0.71875rem] font-semibold uppercase leading-none tracking-[0.07em] text-brand-600;
 }
 /* Big numbers: tabular so they stop jittering as values update. */
 .t-metric {
-  @apply text-[1.625rem] font-semibold leading-none tracking-[-0.02em] text-slate-900 tabular-nums;
+  @apply text-[1.6875rem] font-semibold leading-[1.1] tracking-[-0.028em] text-slate-900 tabular-nums;
 }
 
 /* ------------------------------------------------------------------ surfaces */
 .card {
-  @apply rounded-2xl border border-slate-200/70 bg-white p-5 shadow-e1;
+  @apply rounded-2xl border border-slate-200 bg-white p-[1.125rem] shadow-e2;
 }
 /* Grouped content that belongs *inside* something else — no second shadow. */
 .card-muted {
-  @apply rounded-2xl border border-slate-200/60 bg-slate-50/70 p-4;
+  @apply rounded-2xl border border-slate-200 bg-slate-50 p-4;
 }
 /* A card whose children run edge to edge (lists, tables). */
 .card-flush {
-  @apply overflow-hidden rounded-2xl border border-slate-200/70 bg-white shadow-e1;
+  @apply overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-e2;
 }
 .card-hover {
-  @apply transition duration-200 hover:border-slate-300 hover:shadow-e2;
+  @apply transition duration-150 hover:border-slate-300 hover:shadow-e3;
 }
-/* Rows inside a flush card. */
+/* Rows inside a flush card. A hairline, never a border — a full border between
+   every row turns a list into a grid. */
 .row {
-  @apply flex items-center justify-between gap-3 px-5 py-3.5;
+  @apply flex items-center justify-between gap-3 px-[1.125rem] py-3;
 }
 .row + .row {
   @apply border-t border-slate-100;
 }
+.row-link {
+  @apply row transition hover:bg-slate-50;
+}
 
 /* ------------------------------------------------------------------ controls */
 .btn {
-  @apply inline-flex select-none items-center justify-center gap-1.5 whitespace-nowrap rounded-xl px-3.5 py-2 text-sm font-medium transition duration-150 disabled:pointer-events-none disabled:opacity-45;
+  @apply inline-flex select-none items-center justify-center gap-[0.4375rem] whitespace-nowrap rounded-xl px-3.5 py-2 text-[0.8125rem] font-medium transition duration-150 disabled:pointer-events-none disabled:opacity-45;
 }
 .btn-primary {
-  @apply btn bg-brand-600 text-white shadow-e1 hover:bg-brand-700 active:scale-[0.985];
+  @apply btn border border-brand-600 bg-brand-600 text-white hover:border-brand-700 hover:bg-brand-700;
 }
 .btn-ghost {
-  @apply btn border border-slate-200 bg-white text-slate-700 shadow-e1 hover:border-slate-300 hover:bg-slate-50 active:scale-[0.985];
+  @apply btn border border-slate-200 bg-white text-slate-800 shadow-e1 hover:bg-slate-50;
 }
 /* Lowest-emphasis action: looks like text until you reach for it. */
 .btn-quiet {
-  @apply btn text-slate-500 hover:bg-slate-100 hover:text-slate-800;
+  @apply btn border border-transparent text-slate-600 hover:bg-slate-50 hover:text-slate-900;
 }
 .btn-danger {
-  @apply btn bg-rose-600 text-white shadow-e1 hover:bg-rose-700 active:scale-[0.985];
+  @apply btn border border-danger-200 bg-white text-danger-600 shadow-e1 hover:bg-danger-50;
 }
 .btn-sm {
-  @apply px-2.5 py-1.5 text-xs;
+  @apply px-[0.6875rem] py-[0.3125rem] text-[0.78125rem];
 }
 /* Inline "go deeper" link that sits next to a section heading. */
 .link-action {
-  @apply inline-flex items-center gap-1 text-sm font-medium text-brand-600 transition hover:text-brand-700;
+  @apply inline-flex items-center gap-1 text-[0.8125rem] font-medium text-brand-600 transition hover:text-brand-700;
 }
 
 .input {
-  @apply w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-800 outline-none transition placeholder:text-slate-400 focus:border-brand-500 focus:ring-4 focus:ring-brand-100;
+  @apply w-full rounded-xl border border-slate-200 bg-white px-3 py-[0.5625rem] text-[0.84375rem] text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-200;
 }
 .label {
-  @apply mb-1.5 block text-sm font-medium text-slate-700;
+  @apply mb-1.5 block text-[0.78125rem] font-medium text-slate-600;
+}
+
+/* ------------------------------------------------------------------- tables */
+/* A real table, not a stack of flex rows. Uppercase micro-headers keep the
+   header from competing with the data, which is the whole point of a table. */
+.tbl {
+  @apply w-full border-collapse;
+}
+.tbl th {
+  @apply border-b border-slate-200 px-4 py-[0.6875rem] text-left text-[0.71875rem] font-semibold uppercase tracking-[0.03em] text-slate-400;
+}
+.tbl td {
+  @apply border-b border-slate-100 px-4 py-3 text-[0.84375rem] text-slate-700;
+}
+.tbl tr:last-child td {
+  @apply border-b-0;
+}
+.tbl tbody tr:hover {
+  @apply bg-slate-50;
 }
 
 /* ----------------------------------------------------------------- niceties */
@@ -150,7 +179,7 @@ body {
   }
 }
 .animate-fade-up {
-  animation: fade-up 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: fade-up 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 /* Respect the OS setting — motion sensitivity is not a design preference. */
@@ -161,5 +190,22 @@ body {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* Report Cards prints to the institute's own letterhead. Every institute wants
+   a different one and none of them want ours, so the page prints and the
+   chrome does not. */
+@media print {
+  aside,
+  header.topbar {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+  .card,
+  .card-flush {
+    box-shadow: none !important;
   }
 }

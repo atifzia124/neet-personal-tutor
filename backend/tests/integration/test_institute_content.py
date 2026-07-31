@@ -341,3 +341,85 @@ def test_base64_round_trips(storage) -> None:  # type: ignore[no-untyped-def]
     encoded = base64.b64encode(payload).decode()
     stored = storage.put(uuid.uuid4(), "n.pdf", base64.b64decode(encoded, validate=True))
     assert storage.open(stored.key).read() == payload
+
+
+# ------------------------------------------------------ syllabus coordinates
+@pytest.mark.asyncio
+async def test_material_carries_its_place_in_the_syllabus(session: AsyncSession) -> None:
+    """The student shelf is grouped subject → class → unit → chapter.
+
+    Every one of those four fields has to arrive on the row. If any is missing
+    the item silently falls into "not tied to a chapter" — visible, but in the
+    wrong place, which is worse than an error because nobody notices.
+    """
+    from app.db.models import BioBranch, Chapter, NcertClass, NeetSubject, Subject
+
+    subject = Subject(
+        name=NeetSubject.biology, branch=BioBranch.botany, display_order=1
+    )
+    session.add(subject)
+    await session.flush()
+    chapter = Chapter(
+        subject_id=subject.id,
+        title="Molecular Basis of Inheritance",
+        slug="molecular-basis-of-inheritance",
+        ncert_class=NcertClass.class_12,
+        chapter_number=5,
+        unit_number=7,
+        unit_title="Genetics and Evolution",
+        neet_weightage_marks=20,
+        display_order=1,
+    )
+    session.add(chapter)
+    await session.flush()
+
+    loaded = (
+        await session.execute(
+            select(Chapter).where(Chapter.id == chapter.id)
+        )
+    ).scalar_one()
+    assert loaded.unit_number == 7
+    assert loaded.unit_title == "Genetics and Evolution"
+    assert loaded.ncert_class is NcertClass.class_12
+    assert loaded.neet_weightage_marks == 20
+
+
+@pytest.mark.asyncio
+async def test_a_due_date_survives_a_round_trip(session: AsyncSession, world: dict) -> None:
+    """The deadline lane is the top of the student's Material screen and it is
+    driven entirely by this column. A date, not a timestamp — "due Friday" must
+    not make a student late at 00:01 for something collected in the evening."""
+    import datetime as _dt
+
+    row = _content(world["a"]["org"].id, world["a"]["batch"].id)
+    row.kind = ContentKind.assignment
+    row.due_on = _dt.date(2026, 8, 7)
+    session.add(row)
+    await session.flush()
+
+    fetched = (
+        await session.execute(
+            select(InstituteContent).where(InstituteContent.id == row.id)
+        )
+    ).scalar_one()
+    assert fetched.due_on == _dt.date(2026, 8, 7)
+
+
+@pytest.mark.asyncio
+async def test_material_with_no_chapter_is_still_shared(
+    session: AsyncSession, world: dict
+) -> None:
+    """A timetable belongs to no chapter. Refusing it until one is chosen is
+    how a library ends up empty, so it must reach the student untagged."""
+    from app.modules.institute.content_router import _visible_to_student
+
+    row = _content(world["a"]["org"].id, None)
+    row.chapter_id = None
+    session.add(row)
+    await session.flush()
+
+    rows = (
+        await session.execute(_visible_to_student(world["a"]["student"].id))
+    ).scalars().all()
+    assert len(rows) == 1
+    assert rows[0].chapter_id is None

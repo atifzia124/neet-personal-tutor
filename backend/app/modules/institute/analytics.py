@@ -38,18 +38,22 @@ from app.db.models import (
     Chapter,
     Concept,
     ConceptMastery,
-    MockAttemptStatus,
     MockTestAttempt,
     Question,
     ScheduledTest,
     StudentProfile,
 )
+from app.shared.cohort_thresholds import (  # noqa: F401  (re-exported)
+    MIN_ATTEMPTS_FOR_STUDENT_STAT,
+    MIN_STUDENTS_FOR_BATCH_STAT,
+    SAT_STATUSES,
+)
 from app.shared.guess_audit import BREAK_EVEN_ACCURACY, MIN_GUESSES_FOR_VERDICT
 
 # Below this a batch statistic is one or two students, not a cohort.
-MIN_STUDENTS_FOR_BATCH_STAT = 5
+
 # Below this a per-student accuracy is noise.
-MIN_ATTEMPTS_FOR_STUDENT_STAT = 10
+
 # A student who has not sat anything in this long has quietly stopped.
 DORMANT_DAYS = 14
 # A paper counts as "sat" once it is graded. The submit path sets `evaluated`,
@@ -57,7 +61,7 @@ DORMANT_DAYS = 14
 # entire dashboard read as an empty batch while the per-question numbers
 # underneath it were fine. Both terminal states are listed so a future change to
 # either one cannot silently empty the screen again.
-SAT_STATUSES = (MockAttemptStatus.submitted, MockAttemptStatus.evaluated)
+
 
 # `self_confidence` is 1-5; the evaluator treats <= 2 as a guess.
 GUESS_CONFIDENCE = 2

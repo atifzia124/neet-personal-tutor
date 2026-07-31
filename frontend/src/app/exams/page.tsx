@@ -29,6 +29,7 @@ import Link from "next/link";
 import { useQuery } from "@tanstack/react-query";
 import { apiGet, apiPost, ApiError } from "@/lib/api";
 import { Shell } from "@/components/Shell";
+import { useExamLock } from "@/lib/examLock";
 import { Badge, Callout, EmptyState, Icon, PageHeader, Section, Spinner } from "@/components/ui";
 import { CbtReport, CbtReportData } from "@/components/CbtReport";
 
@@ -823,6 +824,11 @@ function ExamRunner({
   attempt: Attempt;
   onFinished: (result: any) => void;
 }) {
+  // The assistant is switched off for as long as this component is mounted.
+  // An assistant inside a scored paper would make every score the institute
+  // holds meaningless — the student's own included.
+  useExamLock(true);
+
   const questions = attempt.questions;
   const nav = attempt.navigation ?? {};
   const sections = attempt.pattern?.sections ?? [];

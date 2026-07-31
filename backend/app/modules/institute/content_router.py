@@ -29,7 +29,7 @@ from __future__ import annotations
 
 import base64
 import binascii
-from datetime import datetime
+from datetime import date, datetime
 from uuid import UUID
 
 from fastapi import APIRouter, Depends, Query
@@ -37,6 +37,7 @@ from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field, field_validator
 from sqlalchemy import or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
+from sqlalchemy.orm import selectinload
 
 from app.core.errors import DomainRuleError, NotFoundError
 from app.db.models import (
@@ -73,6 +74,7 @@ class ContentIn(BaseModel):
     subject_id: UUID | None = None
     chapter_id: UUID | None = None
     topic: str | None = Field(default=None, max_length=160)
+    due_on: date | None = None
     is_published: bool = True
 
     # Exactly one of these.
@@ -103,6 +105,7 @@ class ContentPatch(BaseModel):
     topic: str | None = Field(default=None, max_length=160)
     chapter_id: UUID | None = None
     batch_id: UUID | None = None
+    due_on: date | None = None
     is_published: bool | None = None
 
 
@@ -116,6 +119,7 @@ class ContentOut(BaseModel):
     chapter_id: UUID | None
     chapter_title: str | None
     topic: str | None
+    due_on: date | None
     is_file: bool
     original_filename: str | None
     size_bytes: int | None
@@ -136,6 +140,7 @@ def _out(row: InstituteContent, batch_name: str | None, chapter_title: str | Non
         chapter_id=row.chapter_id,
         chapter_title=chapter_title,
         topic=row.topic,
+        due_on=row.due_on,
         is_file=row.storage_key is not None,
         original_filename=row.original_filename,
         size_bytes=row.size_bytes,
@@ -248,6 +253,7 @@ async def create_content(
         subject_id=body.subject_id,
         chapter_id=body.chapter_id,
         topic=body.topic,
+        due_on=body.due_on,
         is_published=body.is_published,
         uploaded_by_id=teacher.user_id,
         external_url=body.external_url,
@@ -292,7 +298,15 @@ async def update_content(
 
     if body.batch_id is not None:
         await assert_batch_in_org(session, body.batch_id, teacher.organisation_id)
-    for field in ("title", "description", "topic", "chapter_id", "batch_id", "is_published"):
+    for field in (
+        "title",
+        "description",
+        "topic",
+        "chapter_id",
+        "batch_id",
+        "due_on",
+        "is_published",
+    ):
         value = getattr(body, field)
         if value is not None:
             setattr(row, field, value)
@@ -423,7 +437,21 @@ def _visible_to_student(student_id: UUID):  # type: ignore[no-untyped-def]
 
 
 class SharedContentOut(ContentOut):
+    """One item, plus everything the student view needs to file it.
+
+    The syllabus coordinates travel with the row rather than being looked up
+    per item on the client. A student in three institutes across three subjects
+    is otherwise doing three joins in the browser, and the *shape* of that data
+    is exactly what decides whether Physics is a new tab or a rewrite.
+    """
+
     institute_name: str
+    subject: str | None
+    ncert_class: str | None
+    unit_number: int | None
+    unit_title: str | None
+    chapter_number: int | None
+    weightage_marks: int | None
 
 
 @router.get("/content/shared", response_model=list[SharedContentOut])
@@ -459,10 +487,39 @@ async def shared_with_me(
             )
         ).all()
     )
+    # Syllabus coordinates for every chapter referenced, in one query.
+    chapters = {
+        c.id: c
+        for c in (
+            await session.execute(
+                select(Chapter)
+                .options(selectinload(Chapter.subject))
+                .where(Chapter.id.in_([r.chapter_id for r in rows if r.chapter_id] or [None]))
+            )
+        )
+        .scalars()
+        .all()
+    }
     return [
         SharedContentOut(
             **_out(r, batch_names.get(r.batch_id), chapter_titles.get(r.chapter_id)).model_dump(),
             institute_name=org_names.get(r.organisation_id, ""),
+            subject=(
+                chapters[r.chapter_id].subject.name.value
+                if r.chapter_id in chapters
+                else None
+            ),
+            ncert_class=(
+                chapters[r.chapter_id].ncert_class.value if r.chapter_id in chapters else None
+            ),
+            unit_number=chapters[r.chapter_id].unit_number if r.chapter_id in chapters else None,
+            unit_title=chapters[r.chapter_id].unit_title if r.chapter_id in chapters else None,
+            chapter_number=(
+                chapters[r.chapter_id].chapter_number if r.chapter_id in chapters else None
+            ),
+            weightage_marks=(
+                chapters[r.chapter_id].neet_weightage_marks if r.chapter_id in chapters else None
+            ),
         )
         for r in rows
     ]

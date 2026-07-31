@@ -147,9 +147,14 @@ class ScheduledTestService:
         """
         blueprint = test.blueprint or {}
         wanted = blueprint.get("chapters") or []
-        if not wanted:
+        # A teacher's own paper carries an explicit list instead of, or as well
+        # as, chapters to draw from. Their questions keep the order they wrote
+        # them in; see `build_paper`.
+        own = [uuid.UUID(str(q)) for q in (blueprint.get("question_ids") or [])]
+        if not wanted and not own:
             raise DomainRuleError(
-                "The blueprint has no chapters to draw from.", code="empty_blueprint"
+                "The blueprint has no questions and no chapters to draw from.",
+                code="empty_blueprint",
             )
         draws = [
             ChapterDraw(uuid.UUID(str(e["chapter_id"])), int(e.get("count") or 0))
@@ -159,8 +164,10 @@ class ScheduledTestService:
             self._session,
             title=test.title,
             draws=draws,
+            question_ids=own,
             salt=str(test.id),
             duration_minutes=test.duration_minutes,
+            organisation_id=test.organisation_id,
             marks_correct=int(blueprint.get("marks_correct") or 4),
             marks_incorrect=int(blueprint.get("marks_incorrect") or -1),
         )

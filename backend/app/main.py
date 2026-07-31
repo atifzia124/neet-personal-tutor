@@ -117,7 +117,10 @@ def _register_routers(app: FastAPI, settings: Settings) -> None:
     from app.modules.content.interface.router import router as content_router
     from app.modules.feedback.router import admin_router as feedback_admin_router
     from app.modules.feedback.router import router as feedback_router
+    from app.modules.institute.console_router import router as institute_console_router
     from app.modules.institute.content_router import router as institute_content_router
+    from app.modules.institute.notice_router import router as institute_notice_router
+    from app.modules.institute.question_router import router as institute_question_router
     from app.modules.institute.router import router as institute_router
     from app.modules.learning.router import router as tutor_router
     from app.modules.notification.router import router as notification_router
@@ -126,11 +129,13 @@ def _register_routers(app: FastAPI, settings: Settings) -> None:
     from app.modules.progress.router import router as progress_router
     from app.modules.reader.router import router as reader_router
     from app.modules.revision.router import router as revision_router
+    from app.modules.student.insight_router import router as student_insight_router
     from app.modules.student.router import router as student_router
 
     for router in (
         auth_router,
         student_router,
+        student_insight_router,
         content_router,
         tutor_router,
         assessment_router,
@@ -150,6 +155,9 @@ def _register_routers(app: FastAPI, settings: Settings) -> None:
         admin_scheduled_router,
         institute_router,
         institute_content_router,
+        institute_question_router,
+        institute_console_router,
+        institute_notice_router,
     ):
         app.include_router(router, prefix=settings.api_v1_prefix)
 
